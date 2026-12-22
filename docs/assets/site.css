@@ -1368,3 +1368,18 @@ summary.lang-select::marker { display: none; content: none; font-size: 0; }
 .lang-switch { display: flex; border: 1px solid var(--line-strong); }
 .lang-switch button { background: none; border: 0; color: var(--faint); padding: 6px 12px; font: inherit; font-size: 13px; letter-spacing: .1em; cursor: pointer; }
 .lang-switch button[aria-pressed="true"] { background: var(--surface-2); color: var(--ember); }
+
+/* the pictures are 2560 x 1440: give them the width of the window */
+@media (min-width: 1100px) {
+  .hero .hero-grid, .showcase .wrap { max-width: min(1760px, 94vw); }
+  .show-grid { grid-template-columns: 190px minmax(0, 1fr); }
+  .tab { padding: 10px 14px; }
+}
+.window img, .card.wide img { height: auto; }
+.lightbox { padding: 1.5vh 1vw; }
+.lightbox-scroll { display: flex; max-width: 100%; max-height: 100%; }
+.lightbox img { max-height: 97vh; cursor: zoom-in; }
+.lightbox.full { padding: 0; align-items: stretch; justify-content: stretch; }
+.lightbox.full .lightbox-scroll { display: block; overflow: auto; width: 100%; }
+.lightbox.full img { display: block; max-width: none; max-height: none; margin: 0 auto; border-radius: 0; cursor: zoom-out; }
+@media (min-width: 1100px) { .features .card:last-child { grid-column: span 2; } }  /* 16 cards, one of them wide */
