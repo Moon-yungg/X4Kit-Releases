@@ -1,0 +1,276 @@
+{
+  "title": "X4Kit – X4: Foundations için mod yapım aracı",
+  "texts": {
+    "nav.features": "Özellikler",
+    "nav.showcase": "Görüntüler",
+    "nav.how": "Nasıl çalışır",
+    "nav.ai": "Yapay zekâ",
+    "nav.faq": "SSS",
+    "nav.download": "İndir",
+    "hero.free": "ÜCRETSİZ",
+    "hero.badge": "X4: Foundations için mod yapım aracı",
+    "hero.title": "Hep istediğiniz X4'ü <span class=\"grad-text\">kendiniz yapın</span>",
+    "hero.lead": "Malları, gemileri, istasyonları, araştırmaları, işleri, NPC'leri, görevleri ve betikleri formlarda ve 3D olarak değiştirin – elle XML yazmadan. X4Kit, uzantınıza mümkün olan en küçük diff yamalarını yazar, her birini oyuna göre denetler ve katalogları oluşturur.",
+    "hero.windows": "Windows için indir",
+    "hero.linux": "Linux için indir",
+    "hero.tour": "İş başında görün",
+    "hero.portable": "X4: Foundations 8.00 ve 9.00",
+    "hero.readonly": "Oyun klasörüne dokunulmaz",
+    "stats.files": "oyun dosyası değişir – her şey modunuza yazılır",
+    "stats.kinds": "tür oyun verisi, form olarak",
+    "stats.langs": "oyun dili, yerinde çevrilir",
+    "stats.dlc": "DLC yaması 3 saniyede yeniden denetlenir",
+    "features.eyebrow": "Her şey tek yerde",
+    "features.title": "Tek araç. <span class=\"grad-text\">Bütün evren.</span>",
+    "features.lead": "Tek bir fiyat değişikliğinden yeni kümelere, kendi gemilerinize ve kendi yüzünüzü taşıyan NPC'lere kadar – X4Kit, fikirden kurulu uzantıya giden yolun tamamında yanınızda.",
+    "f.forms.title": "XML yerine formlar",
+    "f.forms.text": "Her mal, gemi, silah, kalkan, motor, istasyon modülü, fraksiyon, iş ve oyun başlangıcı, okunaklı alanları olan bir sayfadır. Oyunun kendi değeri sizinkinin yanında durur ve tek tıkla geri gelir; karşılaştırma tablosuyla bir türün tamamını birden düzenlersiniz.",
+    "f.ships.title": "3D gemiler",
+    "f.ships.text": "Her gemi ve modül, oyunun materyalleri, boyası ve ışıklarıyla. Yuvaları motorlar, silahlar, taretler ve kalkanlarla doldurun, sonucu hemen görün. Onlar için yer ekleyin, doğrudan gövde üzerinde taşıyıp döndürün, birçoğunu aynı anda bile.",
+    "f.import.title": "Kendi 3D modelleriniz",
+    "f.import.text": "GLB, glTF, FBX veya OBJ dosyalarından gemiler, istasyon modülleri, silahlar ve taretler. Oyunun model dosyalarını, çarpışmayı, yuvaları ve malı sizin için X4Kit hazırlar.",
+    "f.stations.title": "Bütün istasyonlar",
+    "f.stations.text": "İnşaat planları, ortaya çıkardıkları istasyon olarak gösterilir; her modül kendi yerinde. Modüller, inşaat maliyetleri ve her fraksiyonun istasyonları form olarak elinizin altında.",
+    "f.map.title": "Harita olarak galaksi",
+    "f.map.text": "Altıgen ızgaradaki kümeler; sahibine, güneş ışığına, ekonomiye veya kaynaklara göre renklendirilir. Küme, sektör, geçit ve kaynak alanı ekleyin.",
+    "f.jobs.title": "İşler",
+    "f.jobs.text": "Her fraksiyonun kaç gemi uçurduğu, bunların hangileri olduğu ve ne yaptıkları – her işin ortaya çıkarabildiği gemiler ve paylarıyla birlikte.",
+    "f.npcs.title": "NPC'ler ve kendi yüzünüz",
+    "f.npcs.text": "3D karakterler içe aktarın, NPC'lere yeni bir görünüş verin, web kamerasıyla yüz animasyonu ve dudak senkronu kaydedin. Görüntüler bilgisayarınızdan asla çıkmaz.",
+    "f.anim.title": "Animasyonlar",
+    "f.anim.text": "Mixamo ve başka kaynaklardan GLB, glTF veya FBX beden animasyonları, oyunun iskeletlerine uyarlanır ve oyunun kendi hareket biçiminde yazılır.",
+    "f.texts.title": "Her dil",
+    "f.texts.text": "Her ad ve açıklama, oyunun tüm dillerinde açılır. Birini değiştirin; diğerleri kendi metnini korur. X4Kit'in kendisi de X4'teki 16 dilin tümünü konuşur.",
+    "f.missions.title": "Görevler",
+    "f.missions.text": "Oyunun görevleri, okunabilir bir adım akışı olarak; adımları ekleyin, değiştirin, kaldırın. Yapı taşlarından yeni görevler de kurun: teslim et, eşlik et, yok et, konuş, ödüllendir.",
+    "f.scripts.title": "Betikler",
+    "f.scripts.text": "Oyunda olup bitenler: tetikleyiciler, koşullar ve eylemler, okunabilir adımlar veya kaynak olarak. Her betik, adı geçen gemilere, mallara ve fraksiyonlara bağlantı verir; bunların her biri de kendisini kullanan betikleri gösterir.",
+    "f.research.title": "Araştırma",
+    "f.research.text": "Tüm araştırma menüsü, neyin neyi gerektirdiğini gösteren bir ağaç olarak. Birini diğerinin gereksinimi yapmak için bir çizgi çekin; süresi ve maliyetiyle kendi araştırmalarınızı ekleyin.",
+    "f.ui.title": "Oyunun arayüzü",
+    "f.ui.text": "Tek tek yerlerin renkleri, kendi resimleriniz ve değerleri, düğmeleri olan kendi menüleriniz; hepsi oyunun gösterdiği düzende.",
+    "f.ai.title": "Yapay zekâ asistanlarıyla çalışır",
+    "f.ai.text": "X4Kit bir MCP sunucusudur: Claude, Cursor ve diğerleri oyunda bilgi arayabilir ve modunuzu X4Kit'in araçlarıyla değiştirebilir. Siz de olanları pencerede izlersiniz.",
+    "f.changes.title": "Her değişiklik göz önünde",
+    "f.changes.text": "Modunuz; değişen, yeni ve kaldırılan her şeyin listesi olarak, oyunun değeri sizinkinin yanında. Değişiklikleri tek tek geri alın veya bir şeyleri oyundan çıkarıp sonra geri getirin.",
+    "f.packed.title": "Başkalarının modları",
+    "f.packed.text": "Paketli modları açın, üzerinde çalışmak için paketten çıkarın ve yamalarını yeniden yazmadan ekleme yapın – yazarın yorumları ve sıralaması korunur.",
+    "f.cli.title": "Oyun dosyaları ve komut satırı",
+    "f.cli.text": "Oyunun ve DLC'lerinin her dosyası, oyunun gördüğü gibi birleştirilmiş olarak. Düzenleyicinin yaptığı her şey de önce x4kit-cli içindedir.",
+    "show.eyebrow": "Bir göz atın",
+    "show.title": "Mod yapanlar için, <span class=\"grad-text\">dosya biçimleri için değil</span>",
+    "show.lead": "Elle katalog açmak yok, XPath yok. Oyunun dosya biçimlerini X4Kit bilir, siz modunuzu düşünürsünüz.",
+    "how.eyebrow": "Nasıl çalışır",
+    "how.title": "Fikirden oyuna <span class=\"grad-text\">üç adımda</span>",
+    "how.lead": "Bir mod, kaynak hâlindeki bir klasördür. X4Kit oyunu onunla birlikte okur, değiştirdiklerinizi içine yazar ve oyunun yükleyeceği uzantıyı derler.",
+    "how.1.title": "Bir mod açın veya başlatın",
+    "how.1.text": "Bir klasör ve ad seçin ya da elinizdeki bir modu açın – paketli olanlar bir kez paketten çıkarılır. X4Kit bir sonraki başlatmada onu yeniden açar.",
+    "how.2.title": "Değişikliklerinizi yapın",
+    "how.2.text": "Formlar, 3D görünümler, harita ve yardımcılar hazır. Her şeyi geri alabilir, neyin yazılacağını yazılmadan önce tam olarak görebilirsiniz.",
+    "how.3.title": "Derleyin ve oynayın",
+    "how.3.text": "Denetim sayfası, oyunda neyin sorun çıkaracağını gösterir. “Derle” katalogları oluşturur, “Kur” uzantıyı X4'e yerleştirir.",
+    "safe.eyebrow": "Temelden temiz",
+    "safe.title": "Oyunun <span class=\"grad-text\">kabul edeceği yamalar</span>",
+    "safe.lead": "X4Kit yalnızca sizin değiştirdiğinizi değiştiren <diff> yamaları yazar ve yerleri Egosoft'un kendi DLC'lerindeki gibi belirtir. Bir yama yazılmadan önce bir kez daha uygulanır: sonuç tam olarak sizin düzenlemeniz değilse hiçbir şey yazılmaz.",
+    "safe.1.title": "Oyuna göre denetlenir",
+    "safe.1.text": "Yama motoru RFC'yi değil, oyunu izler – denetimlerinde tüm DLC yamaları yaklaşık üç saniyede sorunsuz uygulanır.",
+    "safe.2.title": "Kopyalar değil, değişiklikler",
+    "safe.2.text": "Uzantınız yalnızca farklı olanı içerir; böylece diğer modların yanında ve oyun güncellemelerinden sonra da çalışmaya devam eder.",
+    "safe.3.title": "Diğer modlarla iyi geçinir",
+    "safe.3.text": "X4Kit, Atölye ögeleri dahil oyunda açtığınız uzantıları okur – ve dilediğinizi yalnızca kendisi için dışarıda bırakabilir.",
+    "ai.copy": "Kopyala",
+    "ai.code": "# Claude Code'u bağlayın (sizin yolunuz X4Kit ayarlarında yazar)",
+    "ai.chat.1": "Tıbbi malzemeleri yaklaşık yüzde 20 pahalılaştır.",
+    "ai.chat.2": "Ortalama fiyatı 66 Cr yerine 80 Cr, en düşük fiyatı 50, en yüksek fiyatı 110 yaptım. Açık pencerede görebilirsiniz; “Modum” bölümünden geri alabilirsiniz.",
+    "ai.chat.3": "Şimdi de bir görev: bir Hatikvah istasyonuna enerji pilleri götürülsün, sonra yük gemisine eve kadar eşlik edilsin.",
+    "ai.eyebrow": "Yapay zekâya hazır",
+    "ai.title": "Ayak işlerini <span class=\"grad-text\">bir asistana bırakın</span>",
+    "ai.lead": "X4Kit'in yerleşik bir MCP sunucusu var. Claude veya Cursor gibi asistanlar oyunda bilgi arar; malları, gemileri, görevleri ve betikleri düzenler, modunuzu denetler – ister her değişikliği izlediğiniz açık pencerenizde, ister kendi başlarına.",
+    "ai.1": "Yamayı yazmadan önce gösterir",
+    "ai.2": "Ağ bağlantı noktası açmadan bilgisayarınızda çalışır",
+    "ai.3": "Kaydedilmemiş işiniz sizde kalır: üzerine başka bir mod açılmaz",
+    "ai.4": "Ayarlardan tek tıkla kapatılır",
+    "ai.how": "Bağlamak için: Ayarlar → Yapay zekâ programları → asistanınızın satırını kopyalayın.",
+    "faq.eyebrow": "Sorular",
+    "faq.title": "Bilmekte <span class=\"grad-text\">fayda var</span>",
+    "faq.1.q": "X4Kit ücretsiz mi?",
+    "faq.1.a": "Evet. İndirin ve başlatın – hesap yok, kurulum programı yok.",
+    "faq.2.q": "Oyunumu değiştirir mi?",
+    "faq.2.a": "Hayır. X4Kit oyun klasörünü yalnızca okur. Çalışmanız modunuzun klasörüne yazılır; ancak “Kur” düğmesine bastığınızda derlenmiş uzantı X4'ün extensions klasörüne girer ve onu aynı yoldan kaldırabilirsiniz.",
+    "faq.3.q": "Neye ihtiyacım var?",
+    "faq.3.a": "X4: Foundations 8.00 veya 9.00 ve 64 bit bir sistem: güncel her Windows'ta bulunan Microsoft Edge WebView2 Runtime ile Windows 10 veya 11 ya da 2022 veya sonrasından bir Linux (glibc 2.35). X4Kit, Linux'ta hem X4'ün Linux sürümüyle hem de Proton altındaki Windows sürümüyle çalışır. DLC'ler isteğe bağlıdır: X4Kit hangilerine sahipseniz onları okur.",
+    "faq.4.q": "XML bilmem gerekiyor mu?",
+    "faq.4.a": "Hayır. Siz formları, haritayı ve 3D görünümleri düzenlersiniz; XML'i X4Kit yazar. İsterseniz her sayfa tam olarak ne yazdığını gösterir.",
+    "faq.5.q": "Başkasının modunu düzenleyebilir miyim?",
+    "faq.5.a": "Evet, yazarı izin verdiği sürece. Paketli modlar bir kez bir çalışma klasörüne açılır; X4Kit yamaları yeniden yazmak yerine onlara ekleme yapar, böylece yorumlar ve sıralama korunur.",
+    "faq.6.q": "Steam Atölyesi modlarıyla çalışır mı?",
+    "faq.6.a": "Evet. X4Kit, Atölye ögelerini ve oyundaki uzantı seçiminizi okur; dilediğinizi yalnızca X4Kit için kapatabilirsiniz.",
+    "faq.8.q": "Yapay zekâ asistanım onu kullanabilir mi?",
+    "faq.8.a": "Evet. X4Kit, Model Context Protocol'ü konuşur; onu Claude Code, Cursor ve diğerlerine ekleyen tek satırı ayarlarda bulursunuz. Açık pencerenizde veya pencere olmadan çalışır, dilerseniz kapatabilirsiniz. X4Kit üzerinden bilgisayarınızdan hiçbir şey çıkmaz; asistanınızın kendi üreticisine ne gönderdiği o asistana bağlıdır.",
+    "faq.9.q": "X4Kit hangi dilleri konuşuyor?",
+    "faq.9.a": "X4'teki her dili: İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca, Portekizce (Brezilya), Lehçe, Çekçe, Rusça, Ukraynaca, Bulgarca, Türkçe, Çince (basitleştirilmiş ve geleneksel), Japonca ve Korece. Sisteminizin dilinde başlar. Oyun metinlerinin dili ayrıca seçilir; böylece gemi ve mal adlarını İngilizce bırakabilirsiniz.",
+    "faq.7.q": "Egosoft tarafından mı yapıldı?",
+    "faq.7.a": "Hayır. X4Kit bir hayran projesidir ve Egosoft ile bir bağı yoktur.",
+    "cta.title": "Evreniniz sizi bekliyor.",
+    "cta.text": "X4Kit'i indirin, bir mod açın veya başlatın ve ilk değişikliğinizi dakikalar içinde yapın.",
+    "cta.start": "Windows: zip dosyasını açın ve X4Kit.exe'yi başlatın. Linux: AppImage'ın program olarak çalışmasına izin verin ve başlatın.",
+    "foot.releases": "Sürümler",
+    "foot.disclaimer": "X4Kit ücretsiz, hayranlar tarafından yapılmış bir mod aracıdır. Egosoft ile bir bağı yoktur; Egosoft onu ne onaylar ne de ona sponsorluk yapar. X4: Foundations ile ilgili tüm adlar ve içerikler, ilgili sahiplerinin ticari markaları veya mülküdür; ekran görüntüleri oyunun içeriğini X4Kit'in gösterdiği biçimde sunar."
+  },
+  "scenes": {
+    "ships": {
+      "label": "3D gemiler",
+      "head": "Her gemi, istediğiniz ekipmanla",
+      "text": "Oyunun modelleri; materyalleri, boyası ve ışıklarıyla. Yuvaları doldurun ve sonucu hemen görün.",
+      "list": [
+        "Yuva başına motor, silah, taret ve kalkan",
+        "Sahibinin boyası ve boya modifikasyonları",
+        "Ekipman setleri ve başlangıç gemileri buradan kaydedilir",
+        "GLB, glTF, FBX veya OBJ dosyalarından kendi gövdeleriniz"
+      ]
+    },
+    "stations": {
+      "label": "İstasyonlar",
+      "head": "Bütün istasyonlar, kurulmuş hâlde",
+      "text": "Bir inşaat planı, ortaya çıkardığı istasyon olarak – her modül planın koyduğu yerde.",
+      "list": [
+        "3D istasyon modülleri",
+        "İnşaat maliyetleri ve şemalar",
+        "Her fraksiyonun başlangıçtaki istasyonları",
+        "Devasa istasyonlarda daha kaba ayrıntı"
+      ]
+    },
+    "map": {
+      "label": "Galaksi haritası",
+      "head": "Evren tek ekranda",
+      "text": "Altıgen ızgaradaki kümeler, oyun başladığında kime aitse onun rengiyle.",
+      "list": [
+        "Sahip, güneş ışığı, ekonomi, güvenlik, kaynaklar",
+        "Yeni kümeler, sektörler ve geçitler",
+        "Sektör başına kaynak alanları",
+        "Bir modun kendi galaksisi de"
+      ]
+    },
+    "jobs": {
+      "label": "İşler",
+      "head": "Kim ne uçuruyor",
+      "text": "Her fraksiyonun her işi form olarak – ve oyunun gemi listelerine göre ortaya çıkarabildiği gemiler.",
+      "list": [
+        "Galaksi, küme ve sektör başına kotalar",
+        "Fraksiyona, türe ve boyuta göre gemi seçimi",
+        "Emirler ve ayarları",
+        "Her geminin payı"
+      ]
+    },
+    "faces": {
+      "label": "Yüz kaydedici",
+      "head": "Bir NPC'de sizin yüzünüz",
+      "text": "Bir web kamerası, bir video veya telefonun yüz kaydı, NPC'nin yüzünü hareket ettirir – söylenen bir replik veya ayrı bir animasyon için.",
+      "list": [
+        "Bilgisayarınızda izlenir, hiçbir yere gönderilmez",
+        "Oyundaki replikler için dudak senkronu",
+        "Sonradan ince ayar yapabileceğiniz eğriler",
+        "glTF veya CSV olarak dışa aktarma"
+      ]
+    },
+    "texts": {
+      "label": "Çeviriler",
+      "head": "Her dil, metnin olduğu yerde",
+      "text": "Herhangi bir adı veya açıklamayı oyunun tüm dillerinde açın ve birini değiştirin.",
+      "list": [
+        "16 oyun dili yan yana",
+        "Diğer diller kendi metnini korur",
+        "Modunuzun metin dosyalarına yazılır",
+        "Eksik metinler işaretlenir"
+      ]
+    },
+    "missions": {
+      "label": "Görevler",
+      "head": "Adım adım görevler",
+      "text": "Her görevin akışı; okuyabileceğiniz, değiştirebileceğiniz, ekleyip kaldırabileceğiniz adımlar olarak. Yapı taşlarından yeni görevler de cabası.",
+      "list": [
+        "Adlar, metinler, ödüller ve zorluk",
+        "Bir adım başka yerde gerekiyorsa söyler",
+        "Betik şemasına göre denetlenir",
+        "Modunuzda kendi görevleriniz"
+      ]
+    },
+    "scripts": {
+      "label": "Betikler",
+      "head": "Ne olur, ne zaman olur",
+      "text": "Tetikleyiciler, koşullar ve eylemler okunabilir adımlar olarak; dokundukları şeylerin adları da bağlantı olarak.",
+      "list": [
+        "Bir olayda, düzenli olarak veya başlangıçta",
+        "Adımlar ve kaynak, tek taslak",
+        "Her gemi, mal ve fraksiyon kendisini kullananları gösterir",
+        "Oyunun kendi şemasına göre denetlenir"
+      ]
+    },
+    "research": {
+      "label": "Araştırma ağacı",
+      "head": "Neyin neyi gerektirdiği",
+      "text": "Tüm araştırmalar bir ağaç olarak. Tüm yolunu görmek için birine tıklayın, bağlamak için birinden diğerine sürükleyin.",
+      "list": [
+        "Çizgiler fareyle çekilir ve kaldırılır",
+        "Döngüler, nedeni belirtilerek reddedilir",
+        "Birinin ve öncesindeki her şeyin süresi",
+        "Maliyeti istediğiniz maldan, kendi araştırmalarınız"
+      ]
+    },
+    "changes": {
+      "label": "Modum",
+      "head": "Modunuzun yaptığı her şey",
+      "text": "Değişen, yeni ve kaldırılan her şey tek listede; oyunun değeri sizinkinin yanında üstü çizili olarak.",
+      "list": [
+        "Tek tıkla tek bir değişikliği geri alın",
+        "Malları, işleri veya gemileri oyundan kaldırın",
+        "Kaldırılanları istediğiniz zaman geri getirin",
+        "Aynı yerden kurun, derleyin ve denetleyin"
+      ]
+    },
+    "ui": {
+      "label": "Arayüz",
+      "head": "Oyunun içinde menüler",
+      "text": "Metinlerden, değerlerden ve düğmelerden bir menü kurun ve oyunun göstereceği düzende görün.",
+      "list": [
+        "Para, sektör ve ilişki gibi değerler",
+        "Bedeli olan, ödül veren veya sayfa açan düğmeler",
+        "Tek tek yerlerin renkleri",
+        "Kendi resimleriniz ve simgeleriniz"
+      ]
+    },
+    "ai": {
+      "label": "Yapay zekâ asistanları",
+      "head": "Asistanınız aynı masada",
+      "text": "X4Kit bir MCP sunucusudur. Claude veya Cursor'dan fiyatları dengelemesini ya da bir görev kurmasını isteyin ve her değişikliği pencerede görün.",
+      "list": [
+        "Düzenleyicinin yapabildiği neredeyse her şey",
+        "Açık pencerenizde veya pencere olmadan",
+        "Yamayı yazmadan önce gösterir",
+        "Tek tıkla kapatılır"
+      ]
+    },
+    "forms": {
+      "label": "Formlar",
+      "head": "XML yerine formlar",
+      "text": "Her şeyin kendi sayfası var, oyunun değeri de sizinkinin yanında.",
+      "list": [
+        "Kaydırıcıda fiyatlar",
+        "Satır olarak tarifler, bağlantı olarak referanslar",
+        "Bir türün tamamı için karşılaştırma tablosu",
+        "Tam olarak neyin yazılacağının önizlemesi"
+      ]
+    }
+  },
+  "words": {
+    "latest": "En son sürüm",
+    "newBuild": "Yeni sürüm:",
+    "copied": "Kopyalandı",
+    "copyFail": "Seçip kopyalayın",
+    "open": "Ekran görüntüsünü aç:",
+    "shot": "Ekran görüntüsü",
+    "language": "Dil",
+    "menu": "Menü",
+    "close": "Ekran görüntüsünü kapat"
+  }
+}
