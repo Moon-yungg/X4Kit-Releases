@@ -33,6 +33,10 @@
     "f.stations.text": "İnşaat planları, ortaya çıkardıkları istasyon olarak gösterilir; her modül kendi yerinde. Modüller, inşaat maliyetleri ve her fraksiyonun istasyonları form olarak elinizin altında.",
     "f.map.title": "Harita olarak galaksi",
     "f.map.text": "Altıgen ızgaradaki kümeler; sahibine, güneş ışığına, ekonomiye veya kaynaklara göre renklendirilir. Küme, sektör, geçit ve kaynak alanı ekleyin.",
+    "f.reports.title": "Raporlar",
+    "f.reports.text": "Gemileriniz ve silahlarınız sınıfındaki diğerlerinin yanında nasıl duruyor, mallar kaça mal olup ne getiriyor, bir bakışta gruplar ve sektörler, ve bir oyun güncellemesi neyi değiştirdi – modunuzu etkiliyor mu.",
+    "f.clash.title": "Birbirinin yoluna çıkan modlar",
+    "f.clash.text": "İki mod aynı yere küme mi koyuyor? X4Kit bunu söyler, haritada işaretler ve birini kendi modunuzla çıkarır. Diğerlerine dokunulmaz.",
     "f.jobs.title": "İşler",
     "f.jobs.text": "Her fraksiyonun kaç gemi uçurduğu, bunların hangileri olduğu ve ne yaptıkları – her işin ortaya çıkarabildiği gemiler ve paylarıyla birlikte.",
     "f.npcs.title": "NPC'ler ve kendi yüzünüz",
@@ -149,6 +153,28 @@
         "Yeni kümeler, sektörler ve geçitler",
         "Sektör başına kaynak alanları",
         "Bir modun kendi galaksisi de"
+      ]
+    },
+    "reports": {
+      "label": "Raporlar",
+      "head": "Modunuzun uyup uymadığını hemen görün",
+      "text": "Gemileriniz, silahlarınız, kalkanlarınız ve motorlarınız aynı sınıftakilerin yanında, grafik ve tablo olarak.",
+      "list": [
+        "Her değerin olağandan ne kadar uzak olduğu",
+        "Tüm üretim zinciri boyunca maliyet ve kâr",
+        "Bir bakışta gruplar ve sektörler",
+        "Bir oyun güncellemesinin neyi değiştirdiği ve modunuzu etkileyip etkilemediği"
+      ]
+    },
+    "clash": {
+      "label": "İki mod, tek yer",
+      "head": "Üst üste binen kümeler yok artık",
+      "text": "İki mod aynı kümeyi kullandığında harita onu işaretler ve modları adlandırır.",
+      "list": [
+        "Modunuzu açtığınızda bildirilir",
+        "Tek tıkla biri çıkar",
+        "Diğer modlar olduğu gibi kalır",
+        "Mod denetimi eksik metinleri, fiyatları ve tarifleri de bulur"
       ]
     },
     "jobs": {

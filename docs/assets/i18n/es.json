@@ -33,6 +33,10 @@
     "f.stations.text": "Los planes de construcción se ven como la estación que construyen, con cada módulo en su sitio. Módulos, costes de construcción y las estaciones de cada facción en formularios.",
     "f.map.title": "La galaxia en un mapa",
     "f.map.text": "Los cúmulos en su cuadrícula hexagonal, coloreados por propietario, luz solar, economía o recursos. Añade cúmulos, sectores, puertas y regiones de recursos.",
+    "f.reports.title": "Informes",
+    "f.reports.text": "Cómo quedan tus naves y armas frente a otras de su clase, qué cuestan y qué rinden las mercancías, facciones y sectores de un vistazo, y qué cambió una actualización del juego – y si afecta a tu mod.",
+    "f.clash.title": "Mods que se estorban",
+    "f.clash.text": "¿Dos mods ponen un cúmulo en el mismo lugar? X4Kit te lo dice, lo marca en el mapa y quita uno de ellos mediante tu propio mod. Los demás quedan intactos.",
     "f.jobs.title": "Trabajos",
     "f.jobs.text": "Cuántas naves mantiene en vuelo cada facción, cuáles y qué hacen, con las naves que puede generar cada trabajo y su proporción.",
     "f.npcs.title": "NPC y tu propia cara",
@@ -149,6 +153,28 @@
         "Cúmulos, sectores y puertas nuevos",
         "Regiones de recursos por sector",
         "También la galaxia propia de un mod"
+      ]
+    },
+    "reports": {
+      "label": "Informes",
+      "head": "Ve al instante si tu mod encaja",
+      "text": "Tus naves, armas, escudos y motores junto a los de la misma clase, en gráfico y en tabla.",
+      "list": [
+        "Cuánto se aleja cada valor de lo habitual",
+        "Costes y beneficio de toda la cadena de producción",
+        "Facciones y sectores de un vistazo",
+        "Qué cambió una actualización del juego y si afecta a tu mod"
+      ]
+    },
+    "clash": {
+      "label": "Dos mods, un lugar",
+      "head": "Se acabaron los cúmulos superpuestos",
+      "text": "Donde dos mods usan el mismo cúmulo, el mapa lo marca y nombra los mods.",
+      "list": [
+        "Aviso al abrir tu mod",
+        "Un clic quita uno de ellos",
+        "Los demás mods quedan como están",
+        "La revisión del mod también encuentra textos, precios y recetas que faltan"
       ]
     },
     "jobs": {

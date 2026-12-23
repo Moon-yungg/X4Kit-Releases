@@ -33,6 +33,10 @@
     "f.stations.text": "Baupläne als die Station, die sie bauen, jedes Modul an seinem Platz. Module, Baukosten und die Stationen jeder Fraktion als Formulare.",
     "f.map.title": "Die Galaxie als Karte",
     "f.map.text": "Cluster auf ihrem Hexraster, gefärbt nach Besitzer, Sonnenlicht, Wirtschaft oder Rohstoffen. Cluster, Sektoren, Tore und Rohstoffregionen hinzufügen.",
+    "f.reports.title": "Auswertungen",
+    "f.reports.text": "Wie deine Schiffe und Waffen neben anderen ihrer Klasse stehen, was Waren kosten und einbringen, Fraktionen und Sektoren im Überblick, und was ein Spiel-Update geändert hat – und ob es deine Mod betrifft.",
+    "f.clash.title": "Mods, die sich in die Quere kommen",
+    "f.clash.text": "Zwei Mods setzen einen Cluster an denselben Platz? X4Kit sagt es dir, markiert ihn auf der Karte und nimmt über deine eigene Mod einen davon heraus. Die anderen bleiben unberührt.",
     "f.jobs.title": "Jobs",
     "f.jobs.text": "Wie viele Schiffe jede Fraktion fliegen lässt, welche und was sie tun – mit den Schiffen, die jeder Job schicken kann, und ihrem Anteil.",
     "f.npcs.title": "NPCs und dein eigenes Gesicht",
@@ -149,6 +153,28 @@
         "Neue Cluster, Sektoren und Tore",
         "Rohstoffregionen je Sektor",
         "Auch die eigene Galaxie einer Mod"
+      ]
+    },
+    "reports": {
+      "label": "Auswertungen",
+      "head": "Auf einen Blick sehen, ob deine Mod passt",
+      "text": "Deine Schiffe, Waffen, Schilde und Triebwerke neben denen derselben Klasse, als Diagramm und als Tabelle.",
+      "list": [
+        "Wie weit jeder Wert vom Üblichen abweicht",
+        "Kosten und Gewinn über die ganze Produktionskette",
+        "Fraktionen und Sektoren im Überblick",
+        "Was ein Spiel-Update geändert hat und ob es deine Mod betrifft"
+      ]
+    },
+    "clash": {
+      "label": "Zwei Mods, ein Platz",
+      "head": "Keine Cluster mehr, die aufeinanderliegen",
+      "text": "Wo zwei Mods denselben Cluster nutzen, markiert ihn die Karte und nennt die Mods.",
+      "list": [
+        "Hinweis beim Öffnen deiner Mod",
+        "Ein Klick nimmt einen davon heraus",
+        "Die anderen Mods bleiben, wie sie sind",
+        "Der Mod-Check findet auch fehlende Texte, Preise und Rezepte"
       ]
     },
     "jobs": {

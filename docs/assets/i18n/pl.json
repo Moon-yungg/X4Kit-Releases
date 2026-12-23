@@ -33,6 +33,10 @@
     "f.stations.text": "Plany konstrukcyjne widoczne jako stacje, które z nich powstają, z każdym modułem na swoim miejscu. Moduły, koszty budowy i stacje poszczególnych frakcji w formularzach.",
     "f.map.title": "Galaktyka jako mapa",
     "f.map.text": "Klastry na sześciokątnej siatce, w kolorach według właściciela, światła słonecznego, ekonomii lub surowców. Dodawaj klastry, sektory, bramy i regiony surowców.",
+    "f.reports.title": "Raporty",
+    "f.reports.text": "Jak twoje statki i broń wypadają na tle innych w swojej klasie, ile towary kosztują i przynoszą, frakcje i sektory w skrócie oraz co zmieniła aktualizacja gry – i czy dotyczy to twojego moda.",
+    "f.clash.title": "Mody, które sobie przeszkadzają",
+    "f.clash.text": "Dwa mody umieszczają klaster w tym samym miejscu? X4Kit powie ci o tym, zaznaczy go na mapie i usunie jeden z nich przez twój własny mod. Pozostałe zostają nietknięte.",
     "f.jobs.title": "Zlecenia",
     "f.jobs.text": "Ile statków utrzymuje w locie każda frakcja, jakie to statki i co robią – wraz ze statkami, które może wysłać każde zlecenie, i ich udziałem.",
     "f.npcs.title": "NPC i twoja własna twarz",
@@ -149,6 +153,28 @@
         "Nowe klastry, sektory i bramy",
         "Regiony surowców w każdym sektorze",
         "Także własna galaktyka z moda"
+      ]
+    },
+    "reports": {
+      "label": "Raporty",
+      "head": "Od razu widać, czy twój mod pasuje",
+      "text": "Twoje statki, broń, osłony i silniki obok tych z tej samej klasy, na wykresie i w tabeli.",
+      "list": [
+        "Jak daleko każda wartość odbiega od typowej",
+        "Koszty i zysk w całym łańcuchu produkcji",
+        "Frakcje i sektory w skrócie",
+        "Co zmieniła aktualizacja gry i czy dotyczy to twojego moda"
+      ]
+    },
+    "clash": {
+      "label": "Dwa mody, jedno miejsce",
+      "head": "Koniec z nakładającymi się klastrami",
+      "text": "Gdzie dwa mody używają tego samego klastra, mapa go zaznacza i podaje nazwy modów.",
+      "list": [
+        "Powiadomienie po otwarciu moda",
+        "Jedno kliknięcie usuwa jeden z nich",
+        "Pozostałe mody zostają bez zmian",
+        "Kontrola moda znajduje też brakujące teksty, ceny i receptury"
       ]
     },
     "jobs": {

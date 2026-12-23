@@ -33,6 +33,10 @@
     "f.stations.text": "Les plans de construction affichés comme la station qu’ils produisent, chaque module à sa place. Modules, coûts de construction et stations de chaque faction en formulaires.",
     "f.map.title": "La galaxie sur une carte",
     "f.map.text": "Les clusters sur leur grille hexagonale, colorés selon le propriétaire, l’ensoleillement, l’économie ou les ressources. Ajoutez clusters, secteurs, portails et régions de ressources.",
+    "f.reports.title": "Rapports",
+    "f.reports.text": "Comment vos vaisseaux et armes se situent par rapport aux autres de leur classe, ce que les marchandises coûtent et rapportent, factions et secteurs en un coup d’œil, et ce qu’une mise à jour du jeu a changé – et si cela touche votre mod.",
+    "f.clash.title": "Des mods qui se gênent",
+    "f.clash.text": "Deux mods placent un cluster au même endroit ? X4Kit vous le dit, le marque sur la carte et en retire un par votre propre mod. Les autres restent intacts.",
     "f.jobs.title": "Jobs",
     "f.jobs.text": "Combien de vaisseaux chaque faction fait voler, lesquels et ce qu’ils font – avec les vaisseaux que chaque job peut faire apparaître et leur part.",
     "f.npcs.title": "Des PNJ et votre propre visage",
@@ -149,6 +153,28 @@
         "Nouveaux clusters, secteurs et portails",
         "Régions de ressources par secteur",
         "Même la galaxie propre à un mod"
+      ]
+    },
+    "reports": {
+      "label": "Rapports",
+      "head": "Voir tout de suite si votre mod est équilibré",
+      "text": "Vos vaisseaux, armes, boucliers et moteurs à côté de ceux de la même classe, en graphique et en tableau.",
+      "list": [
+        "L’écart de chaque valeur par rapport à l’habituel",
+        "Coûts et bénéfices sur toute la chaîne de production",
+        "Factions et secteurs en un coup d’œil",
+        "Ce qu’une mise à jour du jeu a changé, et si votre mod est touché"
+      ]
+    },
+    "clash": {
+      "label": "Deux mods, un endroit",
+      "head": "Plus de clusters superposés",
+      "text": "Là où deux mods utilisent le même cluster, la carte le marque et nomme les mods.",
+      "list": [
+        "Signalé à l’ouverture de votre mod",
+        "Un clic en retire un",
+        "Les autres mods restent tels quels",
+        "Le contrôle du mod trouve aussi les textes, prix et recettes manquants"
       ]
     },
     "jobs": {

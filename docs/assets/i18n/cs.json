@@ -33,6 +33,10 @@
     "f.stations.text": "Stavební plány zobrazené jako stanice, které podle nich vzniknou, každý modul na svém místě. Moduly, náklady na stavbu a stanice jednotlivých frakcí ve formulářích.",
     "f.map.title": "Galaxie jako mapa",
     "f.map.text": "Klastry v šestiúhelníkové mřížce, obarvené podle majitele, slunečního svitu, ekonomiky nebo surovin. Přidávejte klastry, sektory, brány a surovinové regiony.",
+    "f.reports.title": "Přehledy",
+    "f.reports.text": "Jak si vaše lodě a zbraně stojí vedle ostatních ve své třídě, co zboží stojí a vynáší, frakce a sektory na první pohled a co změnila aktualizace hry – a zda se to týká vašeho modu.",
+    "f.clash.title": "Mody, které si překážejí",
+    "f.clash.text": "Dva mody umístí klastr na stejné místo? X4Kit vám to řekne, označí ho na mapě a jeden z nich odebere vaším vlastním modem. Ostatní zůstanou nedotčené.",
     "f.jobs.title": "Úlohy",
     "f.jobs.text": "Kolik lodí každá frakce udržuje ve vesmíru, jaké to jsou a co dělají – včetně lodí, které může úloha vyslat, a jejich podílu.",
     "f.npcs.title": "NPC a vaše vlastní tvář",
@@ -149,6 +153,28 @@
         "Nové klastry, sektory a brány",
         "Surovinové regiony v každém sektoru",
         "I vlastní galaxie modu"
+      ]
+    },
+    "reports": {
+      "label": "Přehledy",
+      "head": "Hned vidíte, zda váš mod zapadá",
+      "text": "Vaše lodě, zbraně, štíty a motory vedle těch ze stejné třídy, v grafu i v tabulce.",
+      "list": [
+        "Jak daleko je každá hodnota od obvyklé",
+        "Náklady a zisk v celém výrobním řetězci",
+        "Frakce a sektory na první pohled",
+        "Co změnila aktualizace hry a zda se to týká vašeho modu"
+      ]
+    },
+    "clash": {
+      "label": "Dva mody, jedno místo",
+      "head": "Žádné klastry přes sebe",
+      "text": "Kde dva mody používají stejný klastr, mapa ho označí a mody jmenuje.",
+      "list": [
+        "Upozornění při otevření modu",
+        "Jedno kliknutí jeden z nich odebere",
+        "Ostatní mody zůstanou, jak jsou",
+        "Kontrola modu najde i chybějící texty, ceny a recepty"
       ]
     },
     "jobs": {

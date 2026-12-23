@@ -33,6 +33,10 @@
     "f.stations.text": "I piani di costruzione mostrati come la stazione che ne nasce, con ogni modulo al suo posto. Moduli stazione, costi di costruzione e stazioni di ogni fazione si modificano campo per campo.",
     "f.map.title": "La galassia su una mappa",
     "f.map.text": "I cluster sulla loro griglia esagonale, colorati per proprietario, radiazione solare, economia o risorse. Aggiungi cluster, settori, portali e regioni di risorse.",
+    "f.reports.title": "Rapporti",
+    "f.reports.text": "Come si collocano le tue navi e armi rispetto alle altre della loro classe, quanto costano e rendono le merci, fazioni e settori a colpo d’occhio, e che cosa ha cambiato un aggiornamento del gioco – e se tocca la tua mod.",
+    "f.clash.title": "Mod che si ostacolano",
+    "f.clash.text": "Due mod mettono un cluster nello stesso punto? X4Kit te lo dice, lo segna sulla mappa e ne toglie uno tramite la tua mod. Le altre restano intatte.",
     "f.jobs.title": "Incarichi",
     "f.jobs.text": "Quante navi tiene in volo ogni fazione, quali sono e che cosa fanno, con le navi che ogni incarico può generare e la loro quota.",
     "f.npcs.title": "PNG e il tuo volto",
@@ -149,6 +153,28 @@
         "Nuovi cluster, settori e portali",
         "Regioni di risorse per settore",
         "Anche la galassia propria di una mod"
+      ]
+    },
+    "reports": {
+      "label": "Rapporti",
+      "head": "Vedi subito se la tua mod è equilibrata",
+      "text": "Le tue navi, armi, scudi e motori accanto a quelli della stessa classe, come grafico e come tabella.",
+      "list": [
+        "Quanto ogni valore si scosta dal solito",
+        "Costi e profitto lungo tutta la catena di produzione",
+        "Fazioni e settori a colpo d’occhio",
+        "Che cosa ha cambiato un aggiornamento del gioco e se tocca la tua mod"
+      ]
+    },
+    "clash": {
+      "label": "Due mod, un punto",
+      "head": "Niente più cluster sovrapposti",
+      "text": "Dove due mod usano lo stesso cluster, la mappa lo segna e nomina le mod.",
+      "list": [
+        "Avviso all’apertura della tua mod",
+        "Un clic ne toglie uno",
+        "Le altre mod restano come sono",
+        "Il controllo della mod trova anche testi, prezzi e ricette mancanti"
       ]
     },
     "jobs": {

@@ -33,6 +33,10 @@
     "f.stations.text": "Planos de construção exibidos como a estação que eles constroem, com cada módulo no seu lugar. Módulos, custos de construção e as estações de cada facção em formulários.",
     "f.map.title": "A galáxia em um mapa",
     "f.map.text": "Clusters na sua grade hexagonal, coloridos por proprietário, luz do sol, economia ou recursos. Adicione clusters, setores, portais e regiões de recursos.",
+    "f.reports.title": "Relatórios",
+    "f.reports.text": "Como suas naves e armas se comparam com outras da mesma classe, quanto as mercadorias custam e rendem, facções e setores num relance, e o que uma atualização do jogo mudou – e se isso afeta o seu mod.",
+    "f.clash.title": "Mods que se atrapalham",
+    "f.clash.text": "Dois mods colocam um cluster no mesmo lugar? O X4Kit avisa, marca no mapa e tira um deles pelo seu próprio mod. Os outros ficam intactos.",
     "f.jobs.title": "Jobs",
     "f.jobs.text": "Quantas naves cada facção mantém em voo, quais são e o que elas fazem – com as naves que cada job pode gerar e a proporção de cada uma.",
     "f.npcs.title": "NPCs e o seu próprio rosto",
@@ -149,6 +153,28 @@
         "Novos clusters, setores e portais",
         "Regiões de recursos por setor",
         "Também a galáxia própria de um mod"
+      ]
+    },
+    "reports": {
+      "label": "Relatórios",
+      "head": "Veja na hora se o seu mod está equilibrado",
+      "text": "Suas naves, armas, escudos e motores ao lado dos da mesma classe, em gráfico e em tabela.",
+      "list": [
+        "O quanto cada valor se afasta do habitual",
+        "Custos e lucro de toda a cadeia de produção",
+        "Facções e setores num relance",
+        "O que uma atualização do jogo mudou e se afeta o seu mod"
+      ]
+    },
+    "clash": {
+      "label": "Dois mods, um lugar",
+      "head": "Chega de clusters sobrepostos",
+      "text": "Onde dois mods usam o mesmo cluster, o mapa marca e diz quais são os mods.",
+      "list": [
+        "Aviso ao abrir o seu mod",
+        "Um clique tira um deles",
+        "Os outros mods ficam como estão",
+        "A verificação do mod também encontra textos, preços e receitas que faltam"
       ]
     },
     "jobs": {

@@ -33,6 +33,10 @@
     "f.stations.text": "Construction plans shown as the station they build, every module at its place. Modules, build costs and the stations of each faction as forms.",
     "f.map.title": "The galaxy as a map",
     "f.map.text": "Clusters on their hex grid, coloured by owner, sunlight, economy or resources. Add clusters, sectors, gates and resource regions.",
+    "f.reports.title": "Reports",
+    "f.reports.text": "How your ships and weapons compare with others of their class, what wares cost and bring, factions and sectors at a glance, and what an update of the game changed – and whether it touches your mod.",
+    "f.clash.title": "Mods that get in each other’s way",
+    "f.clash.text": "Two mods put a cluster in the same place? X4Kit tells you, marks it on the map and takes one of them out by your own mod. The others stay untouched.",
     "f.jobs.title": "Jobs",
     "f.jobs.text": "How many ships each faction keeps flying, which ones and what they do – with the ships every job can spawn and their share.",
     "f.npcs.title": "NPCs and your own face",
@@ -149,6 +153,28 @@
         "New clusters, sectors and gates",
         "Resource regions per sector",
         "A mod’s own galaxy, too"
+      ]
+    },
+    "reports": {
+      "label": "Reports",
+      "head": "See at once whether your mod fits",
+      "text": "Your ships, weapons, shields and engines beside those of the same class, as a chart and a table.",
+      "list": [
+        "How far each value is from what is usual",
+        "Costs and profit over the whole production chain",
+        "Factions and sectors at a glance",
+        "What a game update changed, and whether your mod touches it"
+      ]
+    },
+    "clash": {
+      "label": "Two mods, one place",
+      "head": "No more clusters on top of each other",
+      "text": "Where two mods use the same cluster, the map marks it and names the mods.",
+      "list": [
+        "Told when you open your mod",
+        "One click takes one of them out",
+        "The other mods stay as they are",
+        "The mod check finds missing texts, prices and recipes, too"
       ]
     },
     "jobs": {
