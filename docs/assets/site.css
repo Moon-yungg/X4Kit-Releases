@@ -1423,3 +1423,7 @@ summary.lang-select::marker { display: none; content: none; font-size: 0; }
   .stage-text .checks { margin-top: 6px; }
 }
 .stage .window img { aspect-ratio: 16 / 9; object-fit: cover; object-position: top; }
+
+/* the size of a download beside its name */
+[data-size] { opacity: .75; font-size: .85em; margin-left: 6px; }
+#get .release-note { margin-top: 24px; font-size: 1rem; }

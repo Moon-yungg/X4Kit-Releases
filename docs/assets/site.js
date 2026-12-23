@@ -10,7 +10,7 @@
     'hero.free': 'KOSTENLOS', 'hero.badge': 'Das Modding-Werkzeug für X4: Foundations',
     'hero.title': 'Bau dir das X4, <span class="grad-text">das du immer wolltest</span>',
     'hero.lead': 'Waren, Schiffe, Stationen, Forschung, Jobs, NPCs, Missionen und Skripte in Formularen und in 3D ändern – ohne XML von Hand. X4Kit schreibt die kleinstmöglichen Diff-Patches in deine Erweiterung, prüft jeden gegen das Spiel und baut die Kataloge.',
-    'hero.download': 'Für Windows herunterladen', 'hero.tour': 'In Aktion sehen',
+    'hero.windows': 'Für Windows herunterladen', 'hero.linux': 'Für Linux herunterladen', 'hero.tour': 'In Aktion sehen',
     'hero.portable': 'X4: Foundations 8.00 und 9.00', 'hero.readonly': 'Spielordner bleibt unberührt',
     'stats.files': 'Spieldateien geändert – alles landet in deiner Mod', 'stats.kinds': 'Arten von Spieldaten als Formulare',
     'stats.langs': 'Spielsprachen, direkt übersetzt', 'stats.dlc': 'DLC-Patches in 3 Sekunden neu geprüft',
@@ -54,16 +54,16 @@
     'ai.1': 'Zeigt den Patch, bevor er geschrieben wird', 'ai.2': 'Läuft auf deinem PC, ohne einen Netzwerk-Port zu öffnen', 'ai.3': 'Ungespeichertes bleibt deins: Keine andere Mod wird darüber geöffnet', 'ai.4': 'In den Einstellungen mit einem Klick abgeschaltet',
     'ai.how': 'Zum Verbinden: Einstellungen → KI-Programme → die Zeile für deinen Assistenten kopieren.',
     'faq.eyebrow': 'Fragen', 'faq.title': 'Gut zu <span class="grad-text">wissen</span>',
-    'faq.1.q': 'Ist X4Kit kostenlos?', 'faq.1.a': 'Ja. Herunterladen, entpacken und X4Kit.exe starten – kein Konto, kein Installer.',
+    'faq.1.q': 'Ist X4Kit kostenlos?', 'faq.1.a': 'Ja. Herunterladen und starten – kein Konto, kein Installer.',
     'faq.2.q': 'Verändert es mein Spiel?', 'faq.2.a': 'Nein. X4Kit liest den Spielordner nur. Deine Arbeit landet im Ordner deiner Mod; erst wenn du auf Installieren drückst, kommt eine gebaute Erweiterung in den extensions-Ordner von X4, und genauso entfernst du sie wieder.',
-    'faq.3.q': 'Was brauche ich?', 'faq.3.a': 'Windows 10 oder 11 (64 Bit), X4: Foundations 8.00 und 9.00 und die Microsoft-Edge-WebView2-Laufzeit, die jedes aktuelle Windows hat. Die DLCs sind optional: X4Kit liest die, die du besitzt.',
+    'faq.3.q': 'Was brauche ich?', 'faq.3.a': 'X4: Foundations 8.00 oder 9.00 und ein 64-Bit-System: Windows 10 oder 11 mit der Microsoft-Edge-WebView2-Laufzeit, die jedes aktuelle Windows hat, oder ein Linux ab 2022 (glibc 2.35). Unter Linux arbeitet X4Kit mit der Linux-Version von X4 und mit der Windows-Version unter Proton. Die DLCs sind optional: X4Kit liest die, die du besitzt.',
     'faq.4.q': 'Muss ich XML können?', 'faq.4.a': 'Nein. Du änderst Formulare, die Karte und 3D-Ansichten; X4Kit schreibt das XML. Wenn du willst, zeigt jede Seite genau, was sie schreibt.',
     'faq.5.q': 'Kann ich die Mod eines anderen bearbeiten?', 'faq.5.a': 'Ja, sofern der Autor einverstanden ist. Gepackte Mods werden einmal in einen Arbeitsordner entpackt; X4Kit ergänzt ihre Patches, statt sie neu zu schreiben, so bleiben Kommentare und Ordnung erhalten.',
     'faq.6.q': 'Geht es mit Steam-Workshop-Mods?', 'faq.6.a': 'Ja. X4Kit liest die Workshop-Inhalte und deine Auswahl an Erweiterungen aus dem Spiel, und du kannst jede davon nur für X4Kit abschalten.',
     'faq.8.q': 'Kann mein KI-Assistent es benutzen?', 'faq.8.a': 'Ja. X4Kit spricht das Model Context Protocol; die Einstellungen zeigen die eine Zeile, die es bei Claude Code, Cursor und anderen einträgt. Es arbeitet im offenen Fenster oder ohne, und du kannst das abschalten. Über X4Kit verlässt nichts deinen PC; was dein Assistent an seinen Hersteller schickt, liegt an diesem Assistenten.',
     'faq.7.q': 'Ist es von Egosoft?', 'faq.7.a': 'Nein. X4Kit ist ein Fan-Projekt und gehört nicht zu Egosoft.',
     'cta.title': 'Dein Universum wartet.', 'cta.text': 'X4Kit herunterladen, eine Mod öffnen oder anlegen und in wenigen Minuten die erste Änderung machen.',
-    'cta.download': 'X4Kit herunterladen', 'cta.soon': 'Die erste Version ist unterwegs – der Download erscheint hier, sobald sie fertig ist.',
+    'cta.start': 'Windows: ZIP entpacken und X4Kit.exe starten. Linux: dem AppImage erlauben, als Programm zu laufen, und es starten.',
     'foot.releases': 'Versionen',
     'foot.disclaimer': 'X4Kit ist ein kostenloses, von Fans gemachtes Modding-Werkzeug. Es ist nicht mit Egosoft verbunden und wird von Egosoft weder unterstützt noch gesponsert. X4: Foundations und alle zugehörigen Namen und Inhalte sind Marken oder Eigentum ihrer jeweiligen Inhaber; die Bilder zeigen Inhalte des Spiels so, wie X4Kit sie darstellt.',
   };
@@ -285,21 +285,27 @@
 
   /* ---------- latest release ---------- */
   let release = null;
+  // the visitor's own system stands out
+  if (/linux/i.test(navigator.userAgent) && !/android/i.test(navigator.userAgent))
+    document.querySelectorAll('[data-release]').forEach(a => a.classList.toggle('btn-primary', a.dataset.release === 'linux'));
   const renderRelease = () => {
     if (!release) return;
-    const { rel, zip } = release;
+    const rel = release;
     const date = new Date(rel.published_at).toLocaleDateString(lang, { year: 'numeric', month: 'short', day: 'numeric' });
-    const size = zip ? (zip.size / 1048576).toFixed(0) + ' MB' : '';
-    document.getElementById('releaseLine').innerHTML = [`${words[lang].latest} ${date}`, size, 'Windows 10 / 11', lang === 'de' ? de['hero.portable'] : 'X4: Foundations 8.00 and 9.00'].filter(Boolean).map(p => `<span>${p}</span>`).join('');
+    document.getElementById('releaseLine').innerHTML = [`${words[lang].latest} ${date}`, 'Windows 10 / 11, Linux', lang === 'de' ? de['hero.portable'] : 'X4: Foundations 8.00 and 9.00'].filter(Boolean).map(p => `<span>${p}</span>`).join('');
     document.getElementById('heroBadge').textContent = `${words[lang].newBuild} ${date}`;
-    document.getElementById('releaseNote')?.remove();
   };
   fetch(`https://api.github.com/repos/${REPO}/releases/latest`, { headers: { Accept: 'application/vnd.github+json' } })
     .then(r => r.ok ? r.json() : Promise.reject(r.status))
     .then(rel => {
-      const zip = (rel.assets || []).find(a => /\.zip$/i.test(a.name));
-      document.querySelectorAll('[data-release]').forEach(a => a.href = zip ? zip.browser_download_url : rel.html_url);
-      release = { rel, zip };
+      const files = { windows: /\.zip$/i, linux: /\.AppImage$/i };
+      document.querySelectorAll('[data-release]').forEach(a => {
+        const file = (rel.assets || []).find(f => files[a.dataset.release].test(f.name));
+        a.href = file ? file.browser_download_url : rel.html_url;
+        const size = a.querySelector('[data-size]');
+        if (size && file) size.textContent = ` ${(file.size / 1048576).toFixed(0)} MB`;
+      });
+      release = rel;
       renderRelease();
     })
     .catch(() => { });

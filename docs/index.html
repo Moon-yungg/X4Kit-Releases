@@ -61,7 +61,7 @@
           <button type="button" data-lang="en" aria-pressed="true">EN</button>
           <button type="button" data-lang="de" aria-pressed="false">DE</button>
         </div>
-        <a class="btn btn-sm btn-primary" data-release href="#get" data-i18n="nav.download">Download</a>
+        <a class="btn btn-sm btn-primary" href="#get" data-i18n="nav.download">Download</a>
       </div>
       <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
         <span class="fluent-icon" aria-hidden="true"><svg><use href="#i-menu"/></svg></span>
@@ -83,16 +83,20 @@
           <h1 class="serif" data-i18n-html="hero.title">Build the X4 <span class="grad-text">you always wanted</span></h1>
           <p class="lead" data-i18n="hero.lead">Change wares, ships, stations, research, jobs, NPCs, missions and scripts in forms and in 3D – no XML by hand. X4Kit writes the smallest possible diff patches into your extension, checks every one against the game and builds the catalogs.</p>
           <div class="hero-ctas">
-            <a class="btn btn-lg btn-primary" id="downloadBtn" data-release href="#get">
+            <a class="btn btn-lg btn-primary" data-release="windows" href="https://github.com/Moon-yungg/X4Kit-Releases/releases/latest">
               <span class="fluent-icon" aria-hidden="true"><svg><use href="#i-download"/></svg></span>
-              <span data-i18n="hero.download">Download for Windows</span>
+              <span data-i18n="hero.windows">Download for Windows</span>
+            </a>
+            <a class="btn btn-lg" data-release="linux" href="https://github.com/Moon-yungg/X4Kit-Releases/releases/latest">
+              <span class="fluent-icon" aria-hidden="true"><svg><use href="#i-download"/></svg></span>
+              <span data-i18n="hero.linux">Download for Linux</span>
             </a>
             <a class="btn btn-lg" href="#showcase">
               <span class="fluent-icon" aria-hidden="true"><svg><use href="#i-book"/></svg></span>
               <span data-i18n="hero.tour">See it in action</span>
             </a>
           </div>
-          <div class="release-line" id="releaseLine"><span>Windows 10 / 11</span><span data-i18n="hero.portable">X4: Foundations 8.00 and 9.00</span><span data-i18n="hero.readonly">Game folder stays untouched</span></div>
+          <div class="release-line" id="releaseLine"><span>Windows 10 / 11, Linux</span><span data-i18n="hero.portable">X4: Foundations 8.00 and 9.00</span><span data-i18n="hero.readonly">Game folder stays untouched</span></div>
         </div>
         <div class="hero-shot" id="heroShot">
           <div class="window">
@@ -333,9 +337,9 @@
           <h2 class="serif" data-i18n-html="faq.title">Good to <span class="grad-text">know</span></h2>
         </div>
         <div class="faq reveal">
-          <details><summary data-i18n="faq.1.q">Is X4Kit free?</summary><p data-i18n="faq.1.a">Yes. Download it, unpack it and start X4Kit.exe – no account, no installer.</p></details>
+          <details><summary data-i18n="faq.1.q">Is X4Kit free?</summary><p data-i18n="faq.1.a">Yes. Download it and start it – no account, no installer.</p></details>
           <details><summary data-i18n="faq.2.q">Will it change my game?</summary><p data-i18n="faq.2.a">No. X4Kit only reads the game folder. Your work goes into your mod's folder; only when you press Install does a built extension go into X4's extensions folder, and you can remove it the same way.</p></details>
-          <details><summary data-i18n="faq.3.q">What do I need?</summary><p data-i18n="faq.3.a">Windows 10 or 11 (64-bit), X4: Foundations 8.00 and 9.00 and the Microsoft Edge WebView2 Runtime, which every up-to-date Windows has. The DLCs are optional: X4Kit reads whichever you own.</p></details>
+          <details><summary data-i18n="faq.3.q">What do I need?</summary><p data-i18n="faq.3.a">X4: Foundations 8.00 or 9.00 and a 64-bit system: Windows 10 or 11 with the Microsoft Edge WebView2 Runtime, which every up-to-date Windows has, or a Linux from 2022 or newer (glibc 2.35). On Linux, X4Kit works with the Linux version of X4 and with the Windows version under Proton. The DLCs are optional: X4Kit reads whichever you own.</p></details>
           <details><summary data-i18n="faq.4.q">Do I need to know XML?</summary><p data-i18n="faq.4.a">No. You edit forms, the map and 3D views; X4Kit writes the XML. If you want to, every page shows exactly what it writes.</p></details>
           <details><summary data-i18n="faq.5.q">Can I edit someone else's mod?</summary><p data-i18n="faq.5.a">Yes, as long as the author agrees. Packed mods are unpacked once into a working folder; X4Kit adds to their patches instead of rewriting them, so their comments and order stay.</p></details>
           <details><summary data-i18n="faq.6.q">Does it work with Steam Workshop mods?</summary><p data-i18n="faq.6.a">Yes. X4Kit reads the Workshop items and your choice of extensions from the game, and you can switch any of them off for X4Kit alone.</p></details>
@@ -352,12 +356,16 @@
           <h2 class="serif" data-i18n="cta.title">Your universe is waiting.</h2>
           <p data-i18n="cta.text">Download X4Kit, open or start a mod and make your first change in minutes.</p>
           <div class="hero-ctas">
-            <a class="btn btn-lg btn-primary" data-release href="#get">
+            <a class="btn btn-lg btn-primary" data-release="windows" href="https://github.com/Moon-yungg/X4Kit-Releases/releases/latest">
               <span class="fluent-icon" aria-hidden="true"><svg><use href="#i-download"/></svg></span>
-              <span data-i18n="cta.download">Download X4Kit</span>
+              <span>X4Kit (Windows)<small data-size></small></span>
+            </a>
+            <a class="btn btn-lg" data-release="linux" href="https://github.com/Moon-yungg/X4Kit-Releases/releases/latest">
+              <span class="fluent-icon" aria-hidden="true"><svg><use href="#i-download"/></svg></span>
+              <span>X4Kit (Linux)<small data-size></small></span>
             </a>
           </div>
-          <p class="release-note" id="releaseNote" data-i18n="cta.soon">The first release is on its way – the download appears here as soon as it is out.</p>
+          <p class="release-note" data-i18n="cta.start">Windows: unpack the zip and start X4Kit.exe. Linux: allow the AppImage to run as a program and start it.</p>
         </div>
       </div>
     </section>
@@ -369,7 +377,7 @@
       <div class="foot">
         <a href="#top" class="brand"><img src="assets/logo.png" alt="">X4Kit</a>
         <nav>
-          <a data-release href="#get" data-i18n="foot.releases">Releases</a>
+          <a href="https://github.com/Moon-yungg/X4Kit-Releases/releases" data-i18n="foot.releases">Releases</a>
         </nav>
       </div>
       <p class="disclaimer" data-i18n="foot.disclaimer">X4Kit is a free, fan-made modding tool. It is not affiliated with, endorsed or sponsored by Egosoft. X4: Foundations and all related names and assets are trademarks or property of their respective owners; the screenshots show the game's content as X4Kit displays it.</p>
