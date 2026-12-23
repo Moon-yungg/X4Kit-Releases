@@ -1109,9 +1109,20 @@
         font-size: 12px;
       }
 
-      .nav-links,
-      .nav-cta {
+      .nav-links {
         display: none;
+      }
+
+      .nav-cta {
+        margin-left: auto;
+      }
+
+      .nav-cta .btn {
+        display: none;
+      }
+
+      .nav-cta + .menu-btn {
+        margin-left: 0;
       }
 
       .menu-btn {
@@ -1321,31 +1332,6 @@
   transform: rotate(45deg);
 }
 
-.lang-menu { position: relative; }
-.lang-select { display: flex; align-items: center; justify-content: space-between; gap: 10px; list-style: none; text-align: left; appearance: none; -webkit-appearance: none; }
-summary.lang-select { list-style: none; }
-summary.lang-select::-webkit-details-marker { display: none; }
-summary.lang-select::marker { display: none; content: none; font-size: 0; }
-.lang-chevron { font-size: 16px; }
-.lang-options {
-  position: absolute;
-  right: 0;
-  bottom: calc(100% + 8px);
-  z-index: 60;
-  display: none;
-  min-width: 188px;
-  max-height: min(60vh, 360px);
-  overflow: auto;
-  padding: 6px;
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius);
-  background: #0d1520f2;
-  box-shadow: 0 18px 50px #0008;
-  backdrop-filter: blur(16px);
-}
-.lang-menu[open] .lang-options { display: grid; gap: 2px; }
-.lang-option { padding: 8px 10px; border-radius: 8px; color: var(--muted); font-size: 13px; text-decoration: none; }
-.lang-option:hover, .lang-option[aria-current='page'] { background: var(--surface-2); color: var(--text); }
 
 
 /* ---------- X4 ---------- */
@@ -1365,9 +1351,8 @@ summary.lang-select::marker { display: none; content: none; font-size: 0; }
 }
 .eyebrow::before { content: ""; width: 8px; height: 8px; background: var(--amber); transform: rotate(45deg); }
 .badge b { color: var(--amber); }
-.lang-switch { display: flex; border: 1px solid var(--line-strong); }
-.lang-switch button { background: none; border: 0; color: var(--faint); padding: 6px 12px; font: inherit; font-size: 13px; letter-spacing: .1em; cursor: pointer; }
-.lang-switch button[aria-pressed="true"] { background: var(--surface-2); color: var(--ember); }
+.lang-select { border-radius: 0; width: auto; max-width: 160px; font-weight: 400; }
+.lang-select option { background: #0d1520; }
 
 /* the pictures are 2560 x 1440: give them the width of the window */
 @media (min-width: 1100px) {

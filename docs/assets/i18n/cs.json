@@ -1,0 +1,276 @@
+{
+  "title": "X4Kit – Moderský nástroj pro X4: Foundations",
+  "texts": {
+    "nav.features": "Funkce",
+    "nav.showcase": "Ukázky",
+    "nav.how": "Jak to funguje",
+    "nav.ai": "AI",
+    "nav.faq": "Otázky",
+    "nav.download": "Stáhnout",
+    "hero.free": "ZDARMA",
+    "hero.badge": "Moderský nástroj pro X4: Foundations",
+    "hero.title": "Vytvořte si X4, <span class=\"grad-text\">jaké jste vždycky chtěli</span>",
+    "hero.lead": "Měňte zboží, lodě, stanice, výzkum, úlohy, NPC, mise a skripty ve formulářích a ve 3D – bez ručního psaní XML. X4Kit zapíše do vašeho rozšíření co nejmenší diff patche, každý ověří proti hře a sestaví katalogy.",
+    "hero.windows": "Stáhnout pro Windows",
+    "hero.linux": "Stáhnout pro Linux",
+    "hero.tour": "Podívat se v akci",
+    "hero.portable": "X4: Foundations 8.00 a 9.00",
+    "hero.readonly": "Složka hry zůstane nedotčená",
+    "stats.files": "změněných souborů hry – všechno jde do vašeho modu",
+    "stats.kinds": "druhů herních dat ve formulářích",
+    "stats.langs": "jazyků hry, překlad přímo na místě",
+    "stats.dlc": "patchů z DLC znovu ověřených za 3 sekundy",
+    "features.eyebrow": "Všechno na jednom místě",
+    "features.title": "Jeden nástroj. <span class=\"grad-text\">Celý vesmír.</span>",
+    "features.lead": "Od jediné změněné ceny po nové klastry, vlastní lodě a NPC s vaší vlastní tváří – X4Kit vás provede od nápadu až k nainstalovanému rozšíření.",
+    "f.forms.title": "Formuláře místo XML",
+    "f.forms.text": "Každé zboží, loď, zbraň, štít, motor, modul stanice, frakce, úloha i začátek hry má stránku se srozumitelnými poli. Hodnota ze hry zůstává vedle té vaší a jedním kliknutím ji vrátíte; ve srovnávací tabulce upravíte celý druh najednou.",
+    "f.ships.title": "Lodě ve 3D",
+    "f.ships.text": "Každá loď a každý modul s materiály, lakem a světly ze hry. Osaďte pozice motory, zbraněmi, věžemi a štíty a výsledek hned uvidíte.",
+    "f.import.title": "Vaše vlastní 3D modely",
+    "f.import.text": "Lodě, moduly stanic, zbraně a věže z GLB, glTF, FBX nebo OBJ. X4Kit z nich vytvoří soubory modelů pro hru, kolize, pozice i zboží.",
+    "f.stations.title": "Celé stanice",
+    "f.stations.text": "Stavební plány zobrazené jako stanice, které podle nich vzniknou, každý modul na svém místě. Moduly, náklady na stavbu a stanice jednotlivých frakcí ve formulářích.",
+    "f.map.title": "Galaxie jako mapa",
+    "f.map.text": "Klastry v šestiúhelníkové mřížce, obarvené podle majitele, slunečního svitu, ekonomiky nebo surovin. Přidávejte klastry, sektory, brány a surovinové regiony.",
+    "f.jobs.title": "Úlohy",
+    "f.jobs.text": "Kolik lodí každá frakce udržuje ve vesmíru, jaké to jsou a co dělají – včetně lodí, které může úloha vyslat, a jejich podílu.",
+    "f.npcs.title": "NPC a vaše vlastní tvář",
+    "f.npcs.text": "Importujte 3D postavy, dejte NPC nový vzhled a nahrajte mimiku i synchronizaci rtů webkamerou. Obraz nikdy neopustí váš počítač.",
+    "f.anim.title": "Animace",
+    "f.anim.text": "Animace těla z Mixama i odjinud ve formátu GLB, glTF nebo FBX, přenesené na kostry ze hry a zapsané v jejím vlastním pohybovém formátu.",
+    "f.texts.title": "Každý jazyk",
+    "f.texts.text": "Každý název a popis si můžete rozbalit do všech jazyků hry. Změňte jeden, ostatní si ponechají své znění. Samotný X4Kit mluví všemi 13 jazyky, které má X4.",
+    "f.missions.title": "Mise",
+    "f.missions.text": "Mise ze hry jako přehledný sled kroků, které můžete přidávat, měnit a odebírat – a nové mise ze stavebních prvků: doručit, doprovodit, zničit, promluvit si, odměnit.",
+    "f.scripts.title": "Skripty",
+    "f.scripts.text": "Co se ve hře děje: spouštěče, podmínky a akce jako srozumitelné kroky, nebo jako zdrojový kód. Každý skript odkazuje na lodě, zboží a frakce, které zmiňuje, a u každé z těchto věcí zase vidíte, které skripty ji používají.",
+    "f.research.title": "Výzkum",
+    "f.research.text": "Celá nabídka výzkumu jako strom, který ukazuje, co je k čemu potřeba. Tažením čáry uděláte z jednoho výzkumu požadavek jiného a můžete přidat i vlastní výzkum s dobou trvání a náklady.",
+    "f.ui.title": "Rozhraní hry",
+    "f.ui.text": "Barvy jednotlivých míst, vlastní obrázky a vlastní nabídky s hodnotami a tlačítky, rozvržené tak, jak je ukáže hra.",
+    "f.ai.title": "Spolupracuje s AI asistenty",
+    "f.ai.text": "X4Kit je server MCP: Claude, Cursor a další mohou vyhledávat ve hře a měnit váš mod pomocí nástrojů X4Kit. Vy to všechno sledujete v okně.",
+    "f.changes.title": "Přehled o každé změně",
+    "f.changes.text": "Váš mod jako seznam toho, co je změněné, nové a odebrané, s hodnotou ze hry vedle té vaší. Vracejte jednotlivé změny, nebo věci ze hry odeberte a později je zase obnovte.",
+    "f.packed.title": "Mody jiných autorů",
+    "f.packed.text": "Otevírejte zabalené mody, rozbalte je k úpravám a doplňujte jejich patche, aniž byste je přepisovali – komentáře a pořadí od autora zůstanou.",
+    "f.cli.title": "Soubory hry a příkazový řádek",
+    "f.cli.text": "Každý soubor hry a jejích DLC, sloučený tak, jak ho vidí hra. A všechno, co umí editor, umí nejdřív x4kit-cli.",
+    "show.eyebrow": "Podívejte se",
+    "show.title": "Vytvořeno pro modery, <span class=\"grad-text\">ne pro formáty souborů</span>",
+    "show.lead": "Žádné ruční rozbalování katalogů, žádný XPath. X4Kit rozumí formátům hry, abyste vy mohli přemýšlet o svém modu.",
+    "how.eyebrow": "Jak to funguje",
+    "how.title": "Od nápadu do hry <span class=\"grad-text\">ve třech krocích</span>",
+    "how.lead": "Mod je složka se zdrojovými soubory. X4Kit s ním načte hru, zapíše do něj vaše změny a sestaví rozšíření, které hra načítá.",
+    "how.1.title": "Otevřete nebo založte mod",
+    "how.1.text": "Zvolte složku a název, nebo otevřete mod, který už máte – zabalený se jednou rozbalí. Při příštím spuštění ho X4Kit zase otevře.",
+    "how.2.title": "Proveďte změny",
+    "how.2.text": "Formuláře, 3D zobrazení, mapa a asistenti. Cokoli můžete vzít zpět a přesně vidíte, co se zapíše, ještě než se to stane.",
+    "how.3.title": "Sestavte a hrajte",
+    "how.3.text": "Stránka kontroly ukáže, co by ve hře selhalo. „Sestavit“ vytvoří katalogy, „Nainstalovat“ vloží rozšíření do X4.",
+    "safe.eyebrow": "Čistý návrh",
+    "safe.title": "Patche, se kterými hra <span class=\"grad-text\">bude souhlasit</span>",
+    "safe.lead": "X4Kit píše patche <diff>, které mění jen to, co jste změnili vy, a místo určují stejně jako vlastní DLC od Egosoftu. Před zápisem se každý patch ještě jednou použije: pokud výsledek přesně neodpovídá vaší úpravě, nic se nezapíše.",
+    "safe.1.title": "Ověřeno proti hře",
+    "safe.1.text": "Zpracování patchů se řídí hrou, ne RFC – při jeho kontrole projde každý patch z DLC, a to asi za tři sekundy.",
+    "safe.2.title": "Změny, ne kopie",
+    "safe.2.text": "Vaše rozšíření obsahuje jen to, co se liší, takže funguje dál vedle jiných modů i po aktualizacích hry.",
+    "safe.3.title": "Vychází s ostatními",
+    "safe.3.text": "X4Kit čte rozšíření, která máte ve hře zapnutá, i ta z Workshopu – a kterékoli z nich dokáže sám pro sebe vynechat.",
+    "ai.copy": "Kopírovat",
+    "ai.code": "# připojení Claude Code (vaši vlastní cestu najdete v nastavení X4Kit)",
+    "ai.chat.1": "Zdraž zdravotní materiál asi o 20 %.",
+    "ai.chat.2": "Průměrná cena je změněna z 66 na 80 Cr, nejnižší na 50 a nejvyšší na 110. Vidíte to v otevřeném okně; vrátit to můžete v části „Můj mod“.",
+    "ai.chat.3": "Teď misi: dovézt energetické články na stanici Hatikvah a pak doprovodit nákladní loď domů.",
+    "ai.eyebrow": "Připraveno na AI",
+    "ai.title": "Nechte asistenta, <span class=\"grad-text\">ať udělá rutinní práci</span>",
+    "ai.lead": "X4Kit má vestavěný server MCP. Asistenti jako Claude nebo Cursor vyhledávají ve hře, upravují zboží, lodě, mise a skripty a kontrolují váš mod – ve vašem otevřeném okně, kde sledujete každou změnu, nebo samostatně.",
+    "ai.1": "Ukáže patch, než ho zapíše",
+    "ai.2": "Běží na vašem počítači a neotevírá žádný síťový port",
+    "ai.3": "Neuložená práce zůstává vaše: žádný jiný mod se přes ni neotevře",
+    "ai.4": "V nastavení se vypne jedním kliknutím",
+    "ai.how": "Připojení: Nastavení → Programy AI → zkopírujte řádek pro svého asistenta.",
+    "faq.eyebrow": "Otázky",
+    "faq.title": "Co je dobré <span class=\"grad-text\">vědět</span>",
+    "faq.1.q": "Je X4Kit zdarma?",
+    "faq.1.a": "Ano. Stáhněte ho a spusťte – bez účtu a bez instalátoru.",
+    "faq.2.q": "Změní mi hru?",
+    "faq.2.a": "Ne. X4Kit složku hry jen čte. Vaše práce se ukládá do složky vašeho modu; teprve když stisknete „Nainstalovat“, přijde sestavené rozšíření do složky extensions hry X4 a stejným způsobem ho zase odeberete.",
+    "faq.3.q": "Co potřebuji?",
+    "faq.3.a": "X4: Foundations 8.00 nebo 9.00 a 64bitový systém: Windows 10 nebo 11 s Microsoft Edge WebView2 Runtime, které je v každých aktuálních Windows, nebo Linux z roku 2022 či novější (glibc 2.35). V Linuxu X4Kit funguje s linuxovou verzí X4 i s verzí pro Windows spuštěnou přes Proton. DLC jsou volitelná: X4Kit čte ta, která vlastníte.",
+    "faq.4.q": "Musím umět XML?",
+    "faq.4.a": "Ne. Upravujete formuláře, mapu a 3D zobrazení; XML píše X4Kit. Pokud chcete, každá stránka přesně ukáže, co zapisuje.",
+    "faq.5.q": "Mohu upravit mod někoho jiného?",
+    "faq.5.a": "Ano, pokud s tím autor souhlasí. Zabalené mody se jednou rozbalí do pracovní složky; X4Kit jejich patche doplňuje, místo aby je přepisoval, takže komentáře i pořadí zůstanou.",
+    "faq.6.q": "Funguje to s mody ze služby Steam Workshop?",
+    "faq.6.a": "Ano. X4Kit načte ze hry položky z Workshopu i to, která rozšíření máte zvolená, a kterékoli z nich můžete vypnout jen pro X4Kit.",
+    "faq.8.q": "Může ho používat můj AI asistent?",
+    "faq.8.a": "Ano. X4Kit podporuje Model Context Protocol; v nastavení najdete jediný řádek, kterým ho přidáte do Claude Code, Cursoru a dalších. Pracuje v otevřeném okně i bez něj a můžete to vypnout. Přes X4Kit nic neopouští váš počítač; co váš asistent posílá svému výrobci, záleží na něm.",
+    "faq.9.q": "Jakými jazyky X4Kit mluví?",
+    "faq.9.a": "Všemi, které má X4: angličtinou, němčinou, francouzštinou, italštinou, španělštinou, portugalštinou (Brazílie), polštinou, češtinou, ruštinou, čínštinou (zjednodušenou i tradiční), japonštinou a korejštinou. Spustí se v jazyce vašeho systému. Jazyk herních textů se volí zvlášť, takže si názvy lodí a zboží můžete nechat v angličtině.",
+    "faq.7.q": "Vytvořil ho Egosoft?",
+    "faq.7.a": "Ne. X4Kit je fanouškovský projekt a s Egosoftem není nijak spojen.",
+    "cta.title": "Váš vesmír čeká.",
+    "cta.text": "Stáhněte si X4Kit, otevřete nebo založte mod a během pár minut proveďte první změnu.",
+    "cta.start": "Windows: rozbalte zip a spusťte X4Kit.exe. Linux: povolte souboru AppImage, aby se spouštěl jako program, a spusťte ho.",
+    "foot.releases": "Vydání",
+    "foot.disclaimer": "X4Kit je bezplatný moderský nástroj vytvořený fanoušky. Není spojen se společností Egosoft, která ho neschvaluje ani nesponzoruje. X4: Foundations a všechny související názvy a materiály jsou ochrannými známkami nebo majetkem příslušných vlastníků; snímky ukazují obsah hry tak, jak ho zobrazuje X4Kit."
+  },
+  "scenes": {
+    "ships": {
+      "label": "Lodě ve 3D",
+      "head": "Každá loď, vybavená podle vás",
+      "text": "Modely ze hry s jejich materiály, lakem a světly. Osaďte pozice a výsledek hned uvidíte.",
+      "list": [
+        "Motory, zbraně, věže a štíty pro každou pozici",
+        "Lak podle majitele a modifikace barev",
+        "Sady vybavení a startovní lodě uložíte přímo odsud",
+        "Vlastní trupy z GLB, glTF, FBX nebo OBJ"
+      ]
+    },
+    "stations": {
+      "label": "Stanice",
+      "head": "Celé stanice, hezky pohromadě",
+      "text": "Stavební plán zobrazený jako stanice, která podle něj vznikne – každý modul tam, kam ho plán umisťuje.",
+      "list": [
+        "Moduly stanic ve 3D",
+        "Náklady na stavbu a plánky",
+        "Stanice, které frakce vlastní na začátku",
+        "Hrubší detaily u obrovských stanic"
+      ]
+    },
+    "map": {
+      "label": "Mapa galaxie",
+      "head": "Vesmír na jedné obrazovce",
+      "text": "Klastry v šestiúhelníkové mřížce, obarvené podle toho, komu patří na začátku hry.",
+      "list": [
+        "Majitel, sluneční svit, ekonomika, bezpečnost, suroviny",
+        "Nové klastry, sektory a brány",
+        "Surovinové regiony v každém sektoru",
+        "I vlastní galaxie modu"
+      ]
+    },
+    "jobs": {
+      "label": "Úlohy",
+      "head": "Kdo s čím létá",
+      "text": "Každá úloha každé frakce jako formulář – a lodě, které může podle herních seznamů lodí vyslat.",
+      "list": [
+        "Kvóty na galaxii, klastr a sektor",
+        "Výběr lodí podle frakce, druhu a velikosti",
+        "Rozkazy a jejich nastavení",
+        "Podíl každé lodi"
+      ]
+    },
+    "faces": {
+      "label": "Nahrávání obličeje",
+      "head": "Vaše tvář na NPC",
+      "text": "Webkamera, video nebo záznam obličeje z telefonu rozpohybuje tvář NPC – pro mluvenou repliku nebo samostatnou animaci.",
+      "list": [
+        "Sledování přímo ve vašem počítači, nic se neposílá",
+        "Synchronizace rtů pro mluvené repliky ze hry",
+        "Křivky, které můžete potom doladit",
+        "Export do glTF nebo CSV"
+      ]
+    },
+    "texts": {
+      "label": "Překlady",
+      "head": "Každý jazyk tam, kde je text",
+      "text": "Rozbalte kterýkoli název nebo popis do všech jazyků hry a jeden z nich změňte.",
+      "list": [
+        "13 jazyků hry vedle sebe",
+        "Ostatní jazyky si ponechají své znění",
+        "Zápis do textových souborů vašeho modu",
+        "Chybějící texty jsou označené"
+      ]
+    },
+    "missions": {
+      "label": "Mise",
+      "head": "Mise krok za krokem",
+      "text": "Průběh každé mise jako kroky, které můžete číst, měnit, přidávat a odebírat, a nové mise ze stavebních prvků.",
+      "list": [
+        "Názvy, texty, odměny a obtížnost",
+        "Upozorní vás, když je krok potřeba jinde",
+        "Ověřeno podle schématu skriptů",
+        "Vlastní mise ve vašem modu"
+      ]
+    },
+    "scripts": {
+      "label": "Skripty",
+      "head": "Co se stane a kdy",
+      "text": "Spouštěče, podmínky a akce jako srozumitelné kroky, s odkazy na všechno, čeho se týkají.",
+      "list": [
+        "Při události, pravidelně nebo na začátku",
+        "Kroky a zdrojový kód, jeden koncept",
+        "U lodí, zboží a frakcí vidíte, kdo je používá",
+        "Ověřeno podle vlastního schématu hry"
+      ]
+    },
+    "research": {
+      "label": "Strom výzkumu",
+      "head": "Co je k čemu potřeba",
+      "text": "Veškerý výzkum jako strom. Kliknutím zobrazíte celou cestu, tažením od jednoho k druhému je propojíte.",
+      "list": [
+        "Čáry kreslíte a odebíráte myší",
+        "Kruhové závislosti odmítne a řekne proč",
+        "Doba výzkumu i všeho, co je před ním",
+        "Vlastní výzkum s náklady v jakémkoli zboží"
+      ]
+    },
+    "changes": {
+      "label": "Můj mod",
+      "head": "Všechno, co váš mod dělá",
+      "text": "Změněné, nové a odebrané v jednom seznamu, s přeškrtnutou hodnotou ze hry vedle té vaší.",
+      "list": [
+        "Jedním kliknutím vrátíte jednotlivou změnu",
+        "Odeberte ze hry zboží, úlohy nebo lodě",
+        "Odebrané kdykoli obnovíte",
+        "Instalace, sestavení a kontrola na jednom místě"
+      ]
+    },
+    "ui": {
+      "label": "Rozhraní",
+      "head": "Nabídky přímo ve hře",
+      "text": "Poskládejte nabídku z textů, hodnot a tlačítek a hned uvidíte, jak ji ukáže hra.",
+      "list": [
+        "Hodnoty jako peníze, sektor a vztahy",
+        "Tlačítka, která něco stojí, odmění nebo otevřou stránku",
+        "Barvy jednotlivých míst",
+        "Vlastní obrázky a symboly"
+      ]
+    },
+    "ai": {
+      "label": "AI asistenti",
+      "head": "Váš asistent u stejného stolu",
+      "text": "X4Kit je server MCP. Požádejte Claude nebo Cursor, ať vyváží ceny nebo sestaví misi, a každou změnu uvidíte v okně.",
+      "list": [
+        "Téměř všechno, co umí editor",
+        "Ve vašem otevřeném okně i bez něj",
+        "Ukáže patch, než ho zapíše",
+        "Vypne se jedním kliknutím"
+      ]
+    },
+    "forms": {
+      "label": "Formuláře",
+      "head": "Formuláře místo XML",
+      "text": "Všechny hodnoty na přehledných stránkách, hodnota ze hry vždy vedle té vaší.",
+      "list": [
+        "Ceny na posuvníku",
+        "Recepty jako řádky, vazby jako odkazy",
+        "Srovnávací tabulka pro celý druh",
+        "Náhled přesně toho, co se zapíše"
+      ]
+    }
+  },
+  "words": {
+    "latest": "Nejnovější verze",
+    "newBuild": "Nová verze:",
+    "copied": "Zkopírováno",
+    "copyFail": "Označte a zkopírujte",
+    "open": "Otevřít snímek:",
+    "shot": "Snímek obrazovky",
+    "language": "Jazyk",
+    "menu": "Nabídka",
+    "close": "Zavřít snímek"
+  }
+}

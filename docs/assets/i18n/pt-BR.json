@@ -1,0 +1,276 @@
+{
+  "title": "X4Kit – O kit de modding para X4: Foundations",
+  "texts": {
+    "nav.features": "Recursos",
+    "nav.showcase": "Galeria",
+    "nav.how": "Como funciona",
+    "nav.ai": "IA",
+    "nav.faq": "Dúvidas",
+    "nav.download": "Baixar",
+    "hero.free": "GRÁTIS",
+    "hero.badge": "O kit de modding para X4: Foundations",
+    "hero.title": "Crie o X4 <span class=\"grad-text\">que você sempre quis</span>",
+    "hero.lead": "Altere produtos, naves, estações, pesquisas, jobs, NPCs, missões e scripts em formulários e em 3D – sem escrever XML à mão. O X4Kit grava os menores patches diff possíveis na sua extensão, verifica cada um deles contra o jogo e monta os catálogos.",
+    "hero.windows": "Baixar para Windows",
+    "hero.linux": "Baixar para Linux",
+    "hero.tour": "Veja em ação",
+    "hero.portable": "X4: Foundations 8.00 e 9.00",
+    "hero.readonly": "A pasta do jogo fica intacta",
+    "stats.files": "arquivos do jogo alterados – tudo vai para o seu mod",
+    "stats.kinds": "tipos de dados do jogo em formulários",
+    "stats.langs": "idiomas do jogo, traduzidos ali mesmo",
+    "stats.dlc": "patches de DLC verificados de novo em 3 segundos",
+    "features.eyebrow": "Tudo em um só lugar",
+    "features.title": "Um só kit. <span class=\"grad-text\">O universo inteiro.</span>",
+    "features.lead": "De um único preço alterado a novos clusters, naves próprias e NPCs com o seu rosto – o X4Kit acompanha você da ideia até a extensão instalada.",
+    "f.forms.title": "Formulários em vez de XML",
+    "f.forms.text": "Cada produto, nave, arma, escudo, motor, módulo de estação, facção, job e início de jogo é uma página com campos legíveis. O valor do jogo fica ao lado do seu, e um clique o traz de volta; uma tabela comparativa edita um tipo inteiro de uma vez.",
+    "f.ships.title": "Naves em 3D",
+    "f.ships.text": "Todas as naves e módulos com os materiais, a pintura e as luzes do jogo. Preencha os espaços com motores, armas, torres e escudos e veja o resultado na hora.",
+    "f.import.title": "Seus próprios modelos 3D",
+    "f.import.text": "Naves, módulos de estação, armas e torres a partir de GLB, glTF, FBX ou OBJ. O X4Kit cria para você os arquivos de modelo do jogo, a colisão, os espaços e o produto.",
+    "f.stations.title": "Estações inteiras",
+    "f.stations.text": "Planos de construção exibidos como a estação que eles constroem, com cada módulo no seu lugar. Módulos, custos de construção e as estações de cada facção em formulários.",
+    "f.map.title": "A galáxia em um mapa",
+    "f.map.text": "Clusters na sua grade hexagonal, coloridos por proprietário, luz do sol, economia ou recursos. Adicione clusters, setores, portais e regiões de recursos.",
+    "f.jobs.title": "Jobs",
+    "f.jobs.text": "Quantas naves cada facção mantém em voo, quais são e o que elas fazem – com as naves que cada job pode gerar e a proporção de cada uma.",
+    "f.npcs.title": "NPCs e o seu próprio rosto",
+    "f.npcs.text": "Importe personagens 3D, dê um novo visual aos NPCs e grave animação facial e sincronia labial com a webcam. As imagens nunca saem do seu PC.",
+    "f.anim.title": "Animações",
+    "f.anim.text": "Animações corporais do Mixamo e de outras fontes em GLB, glTF ou FBX, transferidas para os esqueletos do jogo e gravadas no formato de movimento do próprio jogo.",
+    "f.texts.title": "Todos os idiomas",
+    "f.texts.text": "Cada nome e cada descrição se abre em todos os idiomas do jogo. Altere um; os outros mantêm o texto deles. E o próprio X4Kit fala todos os 13 idiomas que o X4 tem.",
+    "f.missions.title": "Missões",
+    "f.missions.text": "As missões do jogo como uma sequência legível de etapas, que você pode adicionar, alterar e remover – e novas missões feitas com blocos de construção: entregar, escoltar, destruir, conversar, recompensar.",
+    "f.scripts.title": "Scripts",
+    "f.scripts.text": "O que acontece no jogo: gatilhos, condições e ações como etapas legíveis ou como código-fonte. Cada script tem links para as naves, os produtos e as facções que cita, e cada um deles mostra quais scripts o usam.",
+    "f.research.title": "Pesquisa",
+    "f.research.text": "O menu de pesquisa inteiro como uma árvore do que precisa do quê. Arraste uma linha para tornar uma pesquisa requisito de outra e adicione as suas próprias, com tempo e custos.",
+    "f.ui.title": "A interface do jogo",
+    "f.ui.text": "Cores de locais específicos, suas próprias imagens e menus só seus, com valores e botões, dispostos como o jogo os mostra.",
+    "f.ai.title": "Funciona com assistentes de IA",
+    "f.ai.text": "O X4Kit é um servidor MCP: Claude, Cursor e outros podem consultar o jogo e alterar o seu mod com as ferramentas do X4Kit. Você acompanha tudo na janela.",
+    "f.changes.title": "Todas as alterações à vista",
+    "f.changes.text": "Seu mod como uma lista do que foi alterado, criado e removido, com o valor do jogo ao lado do seu. Desfaça alterações uma a uma, ou tire coisas do jogo e traga-as de volta depois.",
+    "f.packed.title": "Mods de outras pessoas",
+    "f.packed.text": "Abra mods empacotados, descompacte-os para trabalhar neles e acrescente aos patches sem reescrevê-los – os comentários e a ordem do autor permanecem.",
+    "f.cli.title": "Arquivos do jogo e linha de comando",
+    "f.cli.text": "Todos os arquivos do jogo e dos seus DLCs, mesclados como o jogo os vê. E tudo o que o editor faz existe primeiro no x4kit-cli.",
+    "show.eyebrow": "Dê uma olhada",
+    "show.title": "Feito para modders, <span class=\"grad-text\">não para formatos de arquivo</span>",
+    "show.lead": "Nada de descompactar catálogos à mão, nada de XPath. O X4Kit fala os formatos do jogo para que você possa pensar no seu mod.",
+    "how.eyebrow": "Como funciona",
+    "how.title": "Da ideia ao jogo <span class=\"grad-text\">em três passos</span>",
+    "how.lead": "Um mod é uma pasta com os arquivos-fonte. O X4Kit lê o jogo junto com ele, grava nele o que você altera e monta a extensão que o jogo carrega.",
+    "how.1.title": "Abra ou crie um mod",
+    "how.1.text": "Escolha uma pasta e um nome, ou abra um mod que você já tem – os empacotados são descompactados uma única vez. O X4Kit o abre de novo na próxima vez que iniciar.",
+    "how.2.title": "Faça suas alterações",
+    "how.2.text": "Formulários, visualizações 3D, o mapa e os assistentes. Desfaça o que quiser e veja exatamente o que será gravado antes que aconteça.",
+    "how.3.title": "Construa e jogue",
+    "how.3.text": "A página de verificação mostra o que falharia no jogo. “Construir” cria os catálogos, “Instalar” coloca a extensão no X4.",
+    "safe.eyebrow": "Limpo desde o projeto",
+    "safe.title": "Patches que o jogo <span class=\"grad-text\">aceita de bom grado</span>",
+    "safe.lead": "O X4Kit grava patches <diff> que mudam só o que você mudou, localizados do mesmo jeito que nos DLCs da própria Egosoft. Antes de ser gravado, cada patch é aplicado mais uma vez: se o resultado não for exatamente a sua edição, nada é gravado.",
+    "safe.1.title": "Verificado contra o jogo",
+    "safe.1.text": "O motor de patches segue o jogo, não a RFC – todos os patches dos DLCs passam nas verificações dele, em cerca de três segundos.",
+    "safe.2.title": "Alterações, não cópias",
+    "safe.2.text": "Sua extensão contém só o que é diferente, por isso continua funcionando ao lado de outros mods e depois de atualizações do jogo.",
+    "safe.3.title": "Convive bem com os outros",
+    "safe.3.text": "O X4Kit lê as extensões que você ativou no jogo, inclusive itens do Workshop – e pode deixar qualquer uma delas de fora só para si.",
+    "ai.copy": "Copiar",
+    "ai.code": "# conectar o Claude Code (o caminho certo para você está nas configurações do X4Kit)",
+    "ai.chat.1": "Deixe os suprimentos médicos uns 20% mais caros.",
+    "ai.chat.2": "Preço médio alterado de 66 para 80 Cr, mínimo de 50 e máximo de 110. Você vê isso na janela aberta; em “Meu mod” dá para desfazer.",
+    "ai.chat.3": "Agora uma missão: levar células de energia a uma estação Hatikvah e depois escoltar o cargueiro para casa.",
+    "ai.eyebrow": "Pronto para IA",
+    "ai.title": "Deixe um assistente <span class=\"grad-text\">fazer o trabalho braçal</span>",
+    "ai.lead": "O X4Kit tem um servidor MCP integrado. Assistentes como Claude ou Cursor consultam o jogo, editam produtos, naves, missões e scripts e verificam o seu mod – na sua janela aberta, onde você acompanha cada alteração, ou por conta própria.",
+    "ai.1": "Mostra o patch antes de gravá-lo",
+    "ai.2": "Roda no seu PC, sem abrir nenhuma porta de rede",
+    "ai.3": "O que não foi salvo continua seu: nenhum outro mod é aberto por cima",
+    "ai.4": "Desligado nas configurações com um clique",
+    "ai.how": "Para conectar: Configurações → Programas de IA → copie a linha do seu assistente.",
+    "faq.eyebrow": "Dúvidas",
+    "faq.title": "Bom <span class=\"grad-text\">saber</span>",
+    "faq.1.q": "O X4Kit é grátis?",
+    "faq.1.a": "Sim. É só baixar e iniciar – sem conta, sem instalador.",
+    "faq.2.q": "Ele altera o meu jogo?",
+    "faq.2.a": "Não. O X4Kit só lê a pasta do jogo. Seu trabalho vai para a pasta do seu mod; só quando você clica em “Instalar” uma extensão pronta vai para a pasta de extensões do X4, e você pode removê-la do mesmo jeito.",
+    "faq.3.q": "Do que eu preciso?",
+    "faq.3.a": "Do X4: Foundations 8.00 ou 9.00 e de um sistema de 64 bits: Windows 10 ou 11 com o Microsoft Edge WebView2 Runtime, que todo Windows atualizado já tem, ou um Linux de 2022 ou mais recente (glibc 2.35). No Linux, o X4Kit funciona com a versão do X4 para Linux e com a versão para Windows no Proton. Os DLCs são opcionais: o X4Kit lê os que você tiver.",
+    "faq.4.q": "Preciso saber XML?",
+    "faq.4.a": "Não. Você edita formulários, o mapa e visualizações 3D; o X4Kit escreve o XML. Se quiser, cada página mostra exatamente o que ela grava.",
+    "faq.5.q": "Posso editar o mod de outra pessoa?",
+    "faq.5.a": "Sim, desde que o autor concorde. Mods empacotados são descompactados uma única vez em uma pasta de trabalho; o X4Kit acrescenta aos patches em vez de reescrevê-los, e assim os comentários e a ordem do autor permanecem.",
+    "faq.6.q": "Funciona com mods do Steam Workshop?",
+    "faq.6.a": "Sim. O X4Kit lê os itens do Workshop e a sua seleção de extensões do jogo, e você pode desativar qualquer uma delas só para o X4Kit.",
+    "faq.8.q": "Meu assistente de IA pode usá-lo?",
+    "faq.8.a": "Sim. O X4Kit fala o Model Context Protocol; as configurações mostram a linha que o adiciona ao Claude Code, ao Cursor e a outros. Ele trabalha na janela que você tem aberta ou sem ela, e você pode desligar isso. Nada sai do seu PC pelo X4Kit; o que o seu assistente envia ao fabricante dele depende desse assistente.",
+    "faq.9.q": "Quais idiomas o X4Kit fala?",
+    "faq.9.a": "Todos os que o X4 tem: inglês, alemão, francês, italiano, espanhol, português (Brasil), polonês, tcheco, russo, chinês (simplificado e tradicional), japonês e coreano. Ele inicia no idioma do seu sistema. O idioma dos textos do jogo é escolhido à parte, então você pode manter os nomes de naves e produtos em inglês.",
+    "faq.7.q": "Ele é feito pela Egosoft?",
+    "faq.7.a": "Não. O X4Kit é um projeto de fã e não tem vínculo com a Egosoft.",
+    "cta.title": "Seu universo está esperando.",
+    "cta.text": "Baixe o X4Kit, abra ou crie um mod e faça sua primeira alteração em minutos.",
+    "cta.start": "Windows: descompacte o zip e inicie o X4Kit.exe. Linux: permita que o AppImage seja executado como programa e inicie-o.",
+    "foot.releases": "Versões",
+    "foot.disclaimer": "O X4Kit é uma ferramenta de modding gratuita, feita por fãs. Não é afiliado à Egosoft, nem endossado ou patrocinado por ela. X4: Foundations e todos os nomes e conteúdos relacionados são marcas ou propriedade dos seus respectivos donos; as capturas de tela mostram o conteúdo do jogo como o X4Kit o exibe."
+  },
+  "scenes": {
+    "ships": {
+      "label": "Naves em 3D",
+      "head": "Cada nave, equipada do seu jeito",
+      "text": "Os modelos do jogo com seus materiais, pintura e luzes. Preencha os espaços e veja o resultado na hora.",
+      "list": [
+        "Motores, armas, torres e escudos por espaço",
+        "Pintura do proprietário e modificações de pintura",
+        "Carregamentos e naves iniciais salvos daqui",
+        "Seus próprios cascos em GLB, glTF, FBX ou OBJ"
+      ]
+    },
+    "stations": {
+      "label": "Estações",
+      "head": "Estações inteiras, já montadas",
+      "text": "Um plano de construção exibido como a estação que ele constrói – cada módulo onde o plano o coloca.",
+      "list": [
+        "Módulos de estação em 3D",
+        "Custos de construção e esquemas",
+        "Estações que cada facção possui no início",
+        "Menos detalhe onde a estação é enorme"
+      ]
+    },
+    "map": {
+      "label": "Mapa da galáxia",
+      "head": "O universo em uma só tela",
+      "text": "Clusters na sua grade hexagonal, coloridos de acordo com quem os possui quando o jogo começa.",
+      "list": [
+        "Proprietário, luz do sol, economia, segurança, recursos",
+        "Novos clusters, setores e portais",
+        "Regiões de recursos por setor",
+        "Também a galáxia própria de um mod"
+      ]
+    },
+    "jobs": {
+      "label": "Jobs",
+      "head": "Quem voa com o quê",
+      "text": "Cada job de cada facção como um formulário – e as naves que ele pode gerar, por meio das listas de naves do jogo.",
+      "list": [
+        "Cotas por galáxia, cluster e setor",
+        "Seleção de naves por facção, tipo e tamanho",
+        "Ordens e suas configurações",
+        "A proporção de cada nave"
+      ]
+    },
+    "faces": {
+      "label": "Gravador de rosto",
+      "head": "Seu rosto em um NPC",
+      "text": "Uma webcam, um vídeo ou a captura facial de um celular move o rosto de um NPC – para uma fala ou para uma animação própria.",
+      "list": [
+        "Rastreado no seu PC, nada é enviado a lugar nenhum",
+        "Sincronia labial para as falas do jogo",
+        "Curvas que você pode refinar depois",
+        "Exportação em glTF ou CSV"
+      ]
+    },
+    "texts": {
+      "label": "Traduções",
+      "head": "Todos os idiomas, onde o texto está",
+      "text": "Abra qualquer nome ou descrição em todos os idiomas do jogo e altere um deles.",
+      "list": [
+        "13 idiomas do jogo lado a lado",
+        "Os outros idiomas mantêm o texto deles",
+        "Gravado nos arquivos de texto do seu mod",
+        "Textos ausentes ficam marcados"
+      ]
+    },
+    "missions": {
+      "label": "Missões",
+      "head": "Missões, etapa por etapa",
+      "text": "A sequência de cada missão em etapas que você pode ler, alterar, adicionar e remover, e novas missões feitas com blocos de construção.",
+      "list": [
+        "Nomes, textos, recompensas e dificuldade",
+        "Avisa quando uma etapa é necessária em outro lugar",
+        "Verificadas contra o esquema XML dos scripts",
+        "Suas próprias missões no seu mod"
+      ]
+    },
+    "scripts": {
+      "label": "Scripts",
+      "head": "O que acontece, e quando",
+      "text": "Gatilhos, condições e ações como etapas legíveis, com links para tudo aquilo em que elas mexem.",
+      "list": [
+        "Em um evento, regularmente ou no início",
+        "Etapas e código-fonte, um só rascunho",
+        "Cada nave, produto e facção mostra quem os usa",
+        "Verificados contra o esquema XML do próprio jogo"
+      ]
+    },
+    "research": {
+      "label": "Árvore de pesquisa",
+      "head": "O que precisa do quê",
+      "text": "Todas as pesquisas em uma árvore. Clique em uma para ver todo o caminho dela, arraste de uma para outra para ligá-las.",
+      "list": [
+        "Linhas traçadas e removidas com o mouse",
+        "Ciclos são recusados, com o motivo",
+        "Tempo de uma pesquisa e de tudo o que vem antes",
+        "Pesquisas próprias, com custos em qualquer produto"
+      ]
+    },
+    "changes": {
+      "label": "Meu mod",
+      "head": "Tudo o que o seu mod faz",
+      "text": "Alterado, novo e removido em uma só lista, com o valor do jogo riscado ao lado do seu.",
+      "list": [
+        "Um clique desfaz uma única alteração",
+        "Tire produtos, jobs ou naves do jogo",
+        "Restaure o que removeu quando quiser",
+        "Instale, construa e verifique no mesmo lugar"
+      ]
+    },
+    "ui": {
+      "label": "Interface",
+      "head": "Menus dentro do jogo",
+      "text": "Monte um menu com textos, valores e botões e veja-o disposto como o jogo o mostra.",
+      "list": [
+        "Valores como dinheiro, setor e relação",
+        "Botões que custam, recompensam ou abrem uma página",
+        "Cores de locais específicos",
+        "Suas próprias imagens e símbolos"
+      ]
+    },
+    "ai": {
+      "label": "Assistentes de IA",
+      "head": "Seu assistente, na mesma mesa",
+      "text": "O X4Kit é um servidor MCP. Peça ao Claude ou ao Cursor para reequilibrar preços ou criar uma missão e veja cada alteração na janela.",
+      "list": [
+        "Quase tudo o que o editor sabe fazer",
+        "Na sua janela aberta ou sem ela",
+        "Mostra um patch antes de gravá-lo",
+        "Desligado com um clique"
+      ]
+    },
+    "forms": {
+      "label": "Formulários",
+      "head": "Formulários em vez de XML",
+      "text": "Tudo tem a sua própria página, com o valor do jogo ao lado do seu.",
+      "list": [
+        "Preços em um controle deslizante",
+        "Receitas em linhas, referências como links",
+        "Uma tabela comparativa para um tipo inteiro",
+        "Uma prévia exata do que será gravado"
+      ]
+    }
+  },
+  "words": {
+    "latest": "Versão mais recente",
+    "newBuild": "Nova versão:",
+    "copied": "Copiado",
+    "copyFail": "Selecione e copie",
+    "open": "Abrir captura de tela:",
+    "shot": "Captura de tela",
+    "language": "Idioma",
+    "menu": "Menu",
+    "close": "Fechar captura de tela"
+  }
+}
