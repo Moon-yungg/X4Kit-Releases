@@ -178,7 +178,7 @@
       "head": "Todos los idiomas, donde está el texto",
       "text": "Despliega cualquier nombre o descripción en todos los idiomas del juego y cambia uno de ellos.",
       "list": [
-        "13 idiomas del juego, uno junto a otro",
+        "16 idiomas del juego, uno junto a otro",
         "Los demás idiomas conservan su texto",
         "Se escribe en los archivos de texto de tu mod",
         "Los textos que faltan quedan marcados"
