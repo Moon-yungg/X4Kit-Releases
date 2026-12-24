@@ -31,6 +31,10 @@
     "f.import.text": "Schiffe, Stationsmodule, Waffen und Geschütze aus GLB, glTF, FBX oder OBJ. X4Kit macht daraus die Modelldateien des Spiels, Kollision, Plätze und die Ware.",
     "f.blender.title": "Live mit Blender",
     "f.blender.text": "Öffne dein Modell aus X4Kit in Blender und speichere dort: X4Kit zeigt das Ergebnis sofort, in der Vorschau und in deiner Mod. Oder baue ein Schiff, Modul oder eine Waffe des Spiels um.",
+    "f.inside.title": "Durch Schiffe laufen",
+    "f.inside.text": "Sieh dir jede Brücke, jedes Cockpit und jeden Raum des Spiels von innen an und lauf darin herum: mit Böden, Treppen und Wänden, in Größe und Tempo des Spiels.",
+    "f.paint.title": "Lackierungen",
+    "f.paint.text": "Sieh eine Lackierung am Schiff deiner Wahl, jede Änderung sofort. Das Muster wählst du aus Bildern, die Farbe mit einem Farbwähler.",
     "f.stations.title": "Ganze Stationen",
     "f.stations.text": "Baupläne als die Station, die sie bauen, jedes Modul an seinem Platz. Module, Baukosten und die Stationen jeder Fraktion als Formulare.",
     "f.map.title": "Die Galaxie als Karte",
@@ -51,6 +55,8 @@
     "f.missions.text": "Die Missionen des Spiels als lesbarer Ablauf, dessen Schritte du hinzufügen, ändern und entfernen kannst – und neue aus Bausteinen: liefern, begleiten, zerstören, sprechen, belohnen.",
     "f.scripts.title": "Skripte",
     "f.scripts.text": "Was im Spiel passiert: Auslöser, Bedingungen und Aktionen als lesbare Schritte oder als Quelltext. Jedes Skript verlinkt die Schiffe, Waren und Fraktionen, die es nennt, und jede davon zeigt, welche Skripte sie verwenden.",
+    "f.aiscripts.title": "Schiffe, die denken wie du",
+    "f.aiscripts.text": "Die KI-Skripte hinter Patrouillen, Handel und Kampf als lesbare Schritte. Ändere, was Schiffe tun und wie sie reagieren, oder erstelle einen eigenen Befehl für das Schiffsmenü.",
     "f.research.title": "Forschung",
     "f.research.text": "Das ganze Forschungsmenü als Baum: was setzt was voraus. Zieh eine Linie, um eine Forschung zur Voraussetzung einer anderen zu machen, und lege eigene mit Dauer und Kosten an.",
     "f.ui.title": "Die Oberfläche des Spiels",
@@ -133,6 +139,28 @@
         "Lackierung der Besitzer und Lack-Mods",
         "Loadouts und Startschiffe von hier speichern",
         "Eigene Rümpfe aus GLB, glTF, FBX oder OBJ"
+      ]
+    },
+    "inside": {
+      "label": "Schiffe von innen",
+      "head": "Betritt die Brücke",
+      "text": "Jede Brücke, jedes Cockpit und jeder Raum des Spiels von innen, zum Ansehen und Herumlaufen.",
+      "list": [
+        "Gehen, rennen, springen und ducken wie im Spiel",
+        "Auch deine eigenen Brücken und Räume",
+        "Lichter, Bildschirme und Ausstattung",
+        "Durch jede 3D-Ansicht fliegen wie in einer Spiele-Engine"
+      ]
+    },
+    "paints": {
+      "label": "Lackierungen",
+      "head": "Jede Lackierung am Schiff deiner Wahl",
+      "text": "Muster, Farben und Oberfläche als Formular, daneben das Schiff, das jede Änderung zeigt.",
+      "list": [
+        "Muster aus Bildern wählen",
+        "Ein Farbwähler für jede Farbe",
+        "An jedem Schiff ausprobieren",
+        "Eigene Lackierungen"
       ]
     },
     "blender": {
@@ -243,6 +271,17 @@
         "Schritte und Quelltext, ein Entwurf",
         "Schiffe, Waren und Fraktionen zeigen, wer sie nutzt",
         "Geprüft gegen das Schema des Spiels"
+      ]
+    },
+    "aiscripts": {
+      "label": "KI-Skripte",
+      "head": "Bestimme, was Schiffe tun",
+      "text": "Patrouillen, Handel, Bergbau und Kampf sind Skripte des Spiels. X4Kit zeigt sie als Schritte, die du lesen und ändern kannst.",
+      "list": [
+        "Reaktionen auf Angriffe, Scans und mehr",
+        "Eigene Befehle für das Schiffsmenü",
+        "Schiffe in Spielständen machen weiter, wo sie waren",
+        "Eine Warnung, wenn eine Änderung das nicht zulässt"
       ]
     },
     "research": {

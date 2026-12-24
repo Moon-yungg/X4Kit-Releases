@@ -1358,7 +1358,8 @@
 @media (min-width: 1100px) {
   .hero .hero-grid, .showcase .wrap { max-width: min(1760px, 94vw); }
   .show-grid { grid-template-columns: 190px minmax(0, 1fr); }
-  .tab { padding: 10px 14px; }
+  .tabs { gap: 0; }
+  .tab { padding: 5px 14px; font-size: 14.5px; }  /* as many as there are, beside the picture and on one screen */
 }
 .window img, .card.wide img { height: auto; }
 .lightbox { padding: 1.5vh 1vw; }

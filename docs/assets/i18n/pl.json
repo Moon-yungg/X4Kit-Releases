@@ -31,6 +31,10 @@
     "f.import.text": "Statki, moduły stacji, broń i wieżyczki z plików GLB, glTF, FBX lub OBJ. X4Kit przygotuje za ciebie pliki modelu dla gry, kolizje, miejsca na wyposażenie i towar.",
     "f.blender.title": "Na żywo z Blenderem",
     "f.blender.text": "Otwórz swój model w Blenderze z X4Kit i zapisz go tam: X4Kit od razu pokazuje wynik, w podglądzie i w twoim modzie. Albo przerób statek, moduł lub broń z gry.",
+    "f.inside.title": "Spacer po statkach",
+    "f.inside.text": "Obejrzyj od środka każdy mostek, kokpit i pomieszczenie z gry i pochodź po nich: z podłogami, schodami i ścianami, na wysokości i z prędkością z gry.",
+    "f.paint.title": "Malowania",
+    "f.paint.text": "Zobacz malowanie na wybranym statku, a każdą zmianę od razu. Wzór wybierasz z obrazków, a kolor próbnikiem.",
     "f.stations.title": "Całe stacje",
     "f.stations.text": "Plany konstrukcyjne widoczne jako stacje, które z nich powstają, z każdym modułem na swoim miejscu. Moduły, koszty budowy i stacje poszczególnych frakcji w formularzach.",
     "f.map.title": "Galaktyka jako mapa",
@@ -51,6 +55,8 @@
     "f.missions.text": "Misje z gry jako czytelny przebieg, w którym dodasz, zmienisz i usuniesz kroki – oraz nowe misje z gotowych elementów: dostarcz, eskortuj, zniszcz, porozmawiaj, nagródź.",
     "f.scripts.title": "Skrypty",
     "f.scripts.text": "Co dzieje się w grze: wyzwalacze, warunki i akcje jako czytelne kroki albo kod źródłowy. Każdy skrypt ma odnośniki do statków, towarów i frakcji, które wymienia, a przy każdym z nich widać, które skrypty go używają.",
+    "f.aiscripts.title": "Statki, które myślą po twojemu",
+    "f.aiscripts.text": "Skrypty SI odpowiedzialne za patrole, handel i walkę jako czytelne kroki. Zmień to, co robią statki i jak reagują, albo stwórz własny rozkaz do menu statku.",
     "f.research.title": "Badania",
     "f.research.text": "Całe menu badań jako drzewo zależności. Przeciągnij linię, aby jedno badanie stało się wymaganiem drugiego, i dodawaj własne badania z czasem i kosztami.",
     "f.ui.title": "Interfejs gry",
@@ -133,6 +139,28 @@
         "Malowania właścicieli i modyfikacje malowania",
         "Zapisywanie konfiguracji i statków startowych",
         "Własne kadłuby z GLB, glTF, FBX lub OBJ"
+      ]
+    },
+    "inside": {
+      "label": "Wnętrza statków",
+      "head": "Wejdź na mostek",
+      "text": "Każdy mostek, kokpit i pomieszczenie z gry do obejrzenia od środka i do przejścia pieszo.",
+      "list": [
+        "Chodzenie, bieg, skok i kucanie jak w grze",
+        "Także własne mostki i pomieszczenia",
+        "Światła, ekrany i wyposażenie",
+        "Lot przez każdy widok 3D jak w silniku gry"
+      ]
+    },
+    "paints": {
+      "label": "Malowania",
+      "head": "Każde malowanie na wybranym statku",
+      "text": "Wzór, kolory i wykończenie w formularzu, a obok statek, który pokazuje każdą zmianę.",
+      "list": [
+        "Wzory wybierane z obrazków",
+        "Próbnik dla każdego koloru",
+        "Dowolny statek do przymiarki",
+        "Własne malowania"
       ]
     },
     "blender": {
@@ -243,6 +271,17 @@
         "Kroki i źródło, jedna wersja robocza",
         "Przy statkach, towarach i frakcjach widać, co ich używa",
         "Sprawdzone z własnym schematem XML gry"
+      ]
+    },
+    "aiscripts": {
+      "label": "Skrypty SI",
+      "head": "Zdecyduj, co robią statki",
+      "text": "Patrole, handel, wydobycie i walka to skrypty gry. X4Kit pokazuje je jako kroki, które możesz czytać i zmieniać.",
+      "list": [
+        "Reakcje na ataki, skanowanie i inne zdarzenia",
+        "Własne rozkazy w menu statku",
+        "Statki w zapisanych grach działają dalej od tego samego miejsca",
+        "Ostrzeżenie, gdy zmiana na to nie pozwala"
       ]
     },
     "research": {

@@ -31,6 +31,10 @@
     "f.import.text": "Lodě, moduly stanic, zbraně a věže z GLB, glTF, FBX nebo OBJ. X4Kit z nich vytvoří soubory modelů pro hru, kolize, pozice i zboží.",
     "f.blender.title": "Živě s Blenderem",
     "f.blender.text": "Otevřete svůj model z X4Kit v Blenderu a uložte ho tam: X4Kit hned ukáže výsledek, v náhledu i ve vašem modu. Nebo přepracujte loď, modul či zbraň ze hry.",
+    "f.inside.title": "Projděte se loděmi",
+    "f.inside.text": "Prohlédněte si zevnitř každý můstek, kokpit i místnost ze hry a projděte se v nich: s podlahami, schody a stěnami, ve výšce a rychlosti hry.",
+    "f.paint.title": "Laky",
+    "f.paint.text": "Podívejte se na lak na lodi podle vlastního výběru, každou změnu hned. Vzor vyberete z obrázků a barvu výběrem barev.",
     "f.stations.title": "Celé stanice",
     "f.stations.text": "Stavební plány zobrazené jako stanice, které podle nich vzniknou, každý modul na svém místě. Moduly, náklady na stavbu a stanice jednotlivých frakcí ve formulářích.",
     "f.map.title": "Galaxie jako mapa",
@@ -51,6 +55,8 @@
     "f.missions.text": "Mise ze hry jako přehledný sled kroků, které můžete přidávat, měnit a odebírat – a nové mise ze stavebních prvků: doručit, doprovodit, zničit, promluvit si, odměnit.",
     "f.scripts.title": "Skripty",
     "f.scripts.text": "Co se ve hře děje: spouštěče, podmínky a akce jako srozumitelné kroky, nebo jako zdrojový kód. Každý skript odkazuje na lodě, zboží a frakce, které zmiňuje, a u každé z těchto věcí zase vidíte, které skripty ji používají.",
+    "f.aiscripts.title": "Lodě, které myslí jako vy",
+    "f.aiscripts.text": "Skripty AI za hlídkami, obchodem a bojem jako čitelné kroky. Změňte, co lodě dělají a jak reagují, nebo vytvořte vlastní rozkaz do nabídky lodi.",
     "f.research.title": "Výzkum",
     "f.research.text": "Celá nabídka výzkumu jako strom, který ukazuje, co je k čemu potřeba. Tažením čáry uděláte z jednoho výzkumu požadavek jiného a můžete přidat i vlastní výzkum s dobou trvání a náklady.",
     "f.ui.title": "Rozhraní hry",
@@ -133,6 +139,28 @@
         "Lak podle majitele a modifikace barev",
         "Sady vybavení a startovní lodě uložíte přímo odsud",
         "Vlastní trupy z GLB, glTF, FBX nebo OBJ"
+      ]
+    },
+    "inside": {
+      "label": "Interiéry lodí",
+      "head": "Vstupte na můstek",
+      "text": "Každý můstek, kokpit i místnost ze hry k prohlédnutí zevnitř a k procházení pěšky.",
+      "list": [
+        "Chůze, běh, skok a dřep jako ve hře",
+        "I vaše vlastní můstky a místnosti",
+        "Světla, obrazovky a vybavení",
+        "Let každým 3D pohledem jako v herním enginu"
+      ]
+    },
+    "paints": {
+      "label": "Laky",
+      "head": "Každý lak na lodi, kterou si vyberete",
+      "text": "Vzor, barvy a povrch ve formuláři a vedle nich loď, která ukazuje každou změnu.",
+      "list": [
+        "Vzory vybírané z obrázků",
+        "Výběr barvy pro každou barvu",
+        "Vyzkoušení na kterékoli lodi",
+        "Vlastní laky"
       ]
     },
     "blender": {
@@ -243,6 +271,17 @@
         "Kroky a zdrojový kód, jeden koncept",
         "U lodí, zboží a frakcí vidíte, kdo je používá",
         "Ověřeno podle vlastního schématu hry"
+      ]
+    },
+    "aiscripts": {
+      "label": "Skripty AI",
+      "head": "Rozhodněte, co lodě dělají",
+      "text": "Hlídky, obchod, těžba a boj jsou skripty hry. X4Kit je ukazuje jako kroky, které můžete číst a měnit.",
+      "list": [
+        "Reakce na útoky, skenování a další",
+        "Vlastní rozkazy v nabídce lodi",
+        "Lodě v uložených hrách pokračují tam, kde byly",
+        "Varování, když to změna neumožní"
       ]
     },
     "research": {

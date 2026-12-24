@@ -31,6 +31,10 @@
     "f.import.text": "Naves, módulos de estación, armas y torretas a partir de GLB, glTF, FBX u OBJ. X4Kit crea por ti los archivos de modelo del juego, la colisión, las ranuras y la mercancía.",
     "f.blender.title": "En vivo con Blender",
     "f.blender.text": "Abre tu modelo en Blender desde X4Kit y guarda allí: X4Kit muestra el resultado al momento, en la vista previa y en tu mod. O rehaz una nave, un módulo o un arma del juego.",
+    "f.inside.title": "Camina por las naves",
+    "f.inside.text": "Mira desde dentro cada puente, cabina y sala del juego y camina por ellos: con suelos, escaleras y paredes, a la altura y velocidad del juego.",
+    "f.paint.title": "Pinturas",
+    "f.paint.text": "Mira una pintura en la nave que elijas, con cada cambio al instante. Elige el patrón entre imágenes y su color con un selector.",
     "f.stations.title": "Estaciones enteras",
     "f.stations.text": "Los planes de construcción se ven como la estación que construyen, con cada módulo en su sitio. Módulos, costes de construcción y las estaciones de cada facción en formularios.",
     "f.map.title": "La galaxia en un mapa",
@@ -51,6 +55,8 @@
     "f.missions.text": "Las misiones del juego como una secuencia de pasos fácil de leer, que puedes añadir, cambiar y quitar. Y misiones nuevas hechas con bloques: entregar, escoltar, destruir, hablar, recompensar.",
     "f.scripts.title": "Scripts",
     "f.scripts.text": "Lo que ocurre en el juego: desencadenantes, condiciones y acciones como pasos legibles o como código fuente. Cada script enlaza las naves, mercancías y facciones que nombra, y cada una de ellas muestra qué scripts la usan.",
+    "f.aiscripts.title": "Naves que piensan como tú",
+    "f.aiscripts.text": "Los scripts de IA de patrullas, comercio y combate en pasos legibles. Cambia lo que hacen las naves y cómo reaccionan, o crea una orden propia para el menú de la nave.",
     "f.research.title": "Investigación",
     "f.research.text": "Todo el menú de investigación como un árbol de qué necesita qué. Arrastra una línea para convertir una investigación en requisito de otra, y añade las tuyas con su tiempo y sus costes.",
     "f.ui.title": "La interfaz del juego",
@@ -133,6 +139,28 @@
         "Pintura del propietario y modificaciones de pintura",
         "Distribuciones y naves iniciales guardadas desde aquí",
         "Tus propios cascos a partir de GLB, glTF, FBX u OBJ"
+      ]
+    },
+    "inside": {
+      "label": "Interiores",
+      "head": "Sube al puente",
+      "text": "Cada puente, cabina y sala del juego para verlos desde dentro y recorrerlos a pie.",
+      "list": [
+        "Caminar, correr, saltar y agacharse como en el juego",
+        "También tus propios puentes y salas",
+        "Luces, pantallas y equipamiento",
+        "Vuela por cada vista 3D como en un motor de juego"
+      ]
+    },
+    "paints": {
+      "label": "Pinturas",
+      "head": "Cada pintura en la nave que elijas",
+      "text": "Patrón, colores y acabado en un formulario, junto a la nave que muestra cada cambio.",
+      "list": [
+        "Patrones elegidos entre imágenes",
+        "Un selector para cada color",
+        "Cualquier nave para probarla",
+        "Pinturas propias"
       ]
     },
     "blender": {
@@ -243,6 +271,17 @@
         "Pasos y código fuente, un mismo borrador",
         "Cada nave, mercancía y facción muestra quién la usa",
         "Comprobados con el esquema del propio juego"
+      ]
+    },
+    "aiscripts": {
+      "label": "Scripts de IA",
+      "head": "Decide qué hacen las naves",
+      "text": "Patrullas, comercio, minería y combate son scripts del juego. X4Kit los muestra como pasos que puedes leer y cambiar.",
+      "list": [
+        "Reacciones a ataques, escaneos y más",
+        "Órdenes propias para el menú de la nave",
+        "Las naves de partidas guardadas siguen donde estaban",
+        "Un aviso cuando un cambio no lo permite"
       ]
     },
     "research": {

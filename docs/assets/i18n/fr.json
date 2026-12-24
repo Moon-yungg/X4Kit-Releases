@@ -31,6 +31,10 @@
     "f.import.text": "Vaisseaux, modules de station, armes et tourelles à partir de fichiers GLB, glTF, FBX ou OBJ. X4Kit crée pour vous les fichiers de modèle du jeu, les collisions, les emplacements et la marchandise.",
     "f.blender.title": "En direct avec Blender",
     "f.blender.text": "Ouvrez votre modèle dans Blender depuis X4Kit et enregistrez-y : X4Kit montre aussitôt le résultat, dans l’aperçu et dans votre mod. Ou retravaillez un vaisseau, un module ou une arme du jeu.",
+    "f.inside.title": "Se promener dans les vaisseaux",
+    "f.inside.text": "Regardez de l’intérieur chaque passerelle, cockpit et pièce du jeu, et promenez-vous-y : sols, escaliers et murs compris, à la taille et à la vitesse du jeu.",
+    "f.paint.title": "Peintures",
+    "f.paint.text": "Voyez une peinture sur le vaisseau de votre choix, chaque modification aussitôt. Choisissez le motif parmi des images et sa couleur avec un sélecteur.",
     "f.stations.title": "Des stations entières",
     "f.stations.text": "Les plans de construction affichés comme la station qu’ils produisent, chaque module à sa place. Modules, coûts de construction et stations de chaque faction en formulaires.",
     "f.map.title": "La galaxie sur une carte",
@@ -51,6 +55,8 @@
     "f.missions.text": "Les missions du jeu sous forme d’un déroulement lisible, avec des étapes à ajouter, modifier et retirer – et de nouvelles missions faites de briques : livrer, escorter, détruire, parler, récompenser.",
     "f.scripts.title": "Scripts",
     "f.scripts.text": "Ce qui se passe dans le jeu : déclencheurs, conditions et actions, en étapes lisibles ou en code source. Chaque script renvoie aux vaisseaux, marchandises et factions qu’il nomme, et chacun de ces éléments montre quels scripts l’utilisent.",
+    "f.aiscripts.title": "Des vaisseaux qui pensent comme vous",
+    "f.aiscripts.text": "Les scripts d’IA derrière les patrouilles, le commerce et le combat, en étapes lisibles. Changez ce que font les vaisseaux et leurs réactions, ou créez votre propre ordre pour le menu du vaisseau.",
     "f.research.title": "Recherche",
     "f.research.text": "Tout le menu de recherche sous forme d’arbre : on y voit ce qui exige quoi. Tirez une ligne pour faire d’une recherche la condition d’une autre, et ajoutez les vôtres avec leur durée et leurs coûts.",
     "f.ui.title": "L’interface du jeu",
@@ -133,6 +139,28 @@
         "Peinture du propriétaire et modèles de peinture",
         "Configurations d’équipement et vaisseaux de départ enregistrés d’ici",
         "Vos propres coques en GLB, glTF, FBX ou OBJ"
+      ]
+    },
+    "inside": {
+      "label": "Intérieurs",
+      "head": "Montez sur la passerelle",
+      "text": "Chaque passerelle, cockpit et pièce du jeu, à regarder de l’intérieur et à parcourir à pied.",
+      "list": [
+        "Marcher, courir, sauter et s’accroupir comme dans le jeu",
+        "Vos propres passerelles et pièces aussi",
+        "Lumières, écrans et équipement",
+        "Voler dans chaque vue 3D comme dans un moteur de jeu"
+      ]
+    },
+    "paints": {
+      "label": "Peintures",
+      "head": "Chaque peinture sur le vaisseau de votre choix",
+      "text": "Motif, couleurs et finition dans un formulaire, à côté du vaisseau qui montre chaque modification.",
+      "list": [
+        "Motifs choisis parmi des images",
+        "Un sélecteur pour chaque couleur",
+        "N’importe quel vaisseau pour l’essayer",
+        "Vos propres peintures"
       ]
     },
     "blender": {
@@ -243,6 +271,17 @@
         "Étapes et source, un seul brouillon",
         "Vaisseaux, marchandises et factions montrent qui les utilise",
         "Vérifié selon le schéma du jeu lui-même"
+      ]
+    },
+    "aiscripts": {
+      "label": "Scripts d’IA",
+      "head": "Décidez de ce que font les vaisseaux",
+      "text": "Patrouilles, commerce, minage et combat sont des scripts du jeu. X4Kit les montre en étapes que vous pouvez lire et modifier.",
+      "list": [
+        "Réactions aux attaques, aux scans et plus encore",
+        "Vos propres ordres dans le menu du vaisseau",
+        "Les vaisseaux des parties sauvegardées reprennent où ils en étaient",
+        "Un avertissement quand une modification ne le permet pas"
       ]
     },
     "research": {

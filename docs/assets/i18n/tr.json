@@ -31,6 +31,10 @@
     "f.import.text": "GLB, glTF, FBX veya OBJ dosyalarından gemiler, istasyon modülleri, silahlar ve taretler. Oyunun model dosyalarını, çarpışmayı, yuvaları ve malı sizin için X4Kit hazırlar.",
     "f.blender.title": "Blender ile canlı",
     "f.blender.text": "Modelinizi X4Kit’ten Blender’da açın ve orada kaydedin: X4Kit sonucu hemen gösterir, hem önizlemede hem modunuzda. Ya da oyundaki bir gemiyi, modülü veya silahı yeniden biçimlendirin.",
+    "f.inside.title": "Gemilerin içinde yürüyün",
+    "f.inside.text": "Oyundaki her köprüye, kokpite ve odaya içeriden bakın ve içlerinde dolaşın: zeminler, merdivenler ve duvarlarla, oyundaki boy ve hızla.",
+    "f.paint.title": "Boyalar",
+    "f.paint.text": "Bir boyayı seçtiğiniz gemide görün, her değişiklik anında görünür. Deseni resimlerden, rengini renk seçiciyle belirleyin.",
     "f.stations.title": "Bütün istasyonlar",
     "f.stations.text": "İnşaat planları, ortaya çıkardıkları istasyon olarak gösterilir; her modül kendi yerinde. Modüller, inşaat maliyetleri ve her fraksiyonun istasyonları form olarak elinizin altında.",
     "f.map.title": "Harita olarak galaksi",
@@ -51,6 +55,8 @@
     "f.missions.text": "Oyunun görevleri, okunabilir bir adım akışı olarak; adımları ekleyin, değiştirin, kaldırın. Yapı taşlarından yeni görevler de kurun: teslim et, eşlik et, yok et, konuş, ödüllendir.",
     "f.scripts.title": "Betikler",
     "f.scripts.text": "Oyunda olup bitenler: tetikleyiciler, koşullar ve eylemler, okunabilir adımlar veya kaynak olarak. Her betik, adı geçen gemilere, mallara ve fraksiyonlara bağlantı verir; bunların her biri de kendisini kullanan betikleri gösterir.",
+    "f.aiscripts.title": "Sizin gibi düşünen gemiler",
+    "f.aiscripts.text": "Devriye, ticaret ve savaşın arkasındaki yapay zekâ betikleri okunabilir adımlar halinde. Gemilerin ne yaptığını ve nasıl tepki verdiğini değiştirin ya da gemi menüsüne kendi emrinizi ekleyin.",
     "f.research.title": "Araştırma",
     "f.research.text": "Tüm araştırma menüsü, neyin neyi gerektirdiğini gösteren bir ağaç olarak. Birini diğerinin gereksinimi yapmak için bir çizgi çekin; süresi ve maliyetiyle kendi araştırmalarınızı ekleyin.",
     "f.ui.title": "Oyunun arayüzü",
@@ -133,6 +139,28 @@
         "Sahibinin boyası ve boya modifikasyonları",
         "Ekipman setleri ve başlangıç gemileri buradan kaydedilir",
         "GLB, glTF, FBX veya OBJ dosyalarından kendi gövdeleriniz"
+      ]
+    },
+    "inside": {
+      "label": "Gemilerin içi",
+      "head": "Köprüye çıkın",
+      "text": "Oyundaki her köprü, kokpit ve oda, içeriden bakmak ve içinde yürümek için.",
+      "list": [
+        "Oyundaki gibi yürüme, koşma, zıplama ve çömelme",
+        "Kendi köprüleriniz ve odalarınız da",
+        "Işıklar, ekranlar ve donanım",
+        "Her 3D görünümde oyun motorundaki gibi uçuş"
+      ]
+    },
+    "paints": {
+      "label": "Boyalar",
+      "head": "Her boya, seçtiğiniz gemide",
+      "text": "Desen, renkler ve yüzey bir formda, yanında her değişikliği gösteren gemi.",
+      "list": [
+        "Resimlerden seçilen desenler",
+        "Her renk için renk seçici",
+        "İstediğiniz gemide deneme",
+        "Kendi boyalarınız"
       ]
     },
     "blender": {
@@ -243,6 +271,17 @@
         "Adımlar ve kaynak, tek taslak",
         "Her gemi, mal ve fraksiyon kendisini kullananları gösterir",
         "Oyunun kendi şemasına göre denetlenir"
+      ]
+    },
+    "aiscripts": {
+      "label": "Yapay zekâ betikleri",
+      "head": "Gemilerin ne yapacağına siz karar verin",
+      "text": "Devriye, ticaret, madencilik ve savaş oyunun betikleridir. X4Kit bunları okuyup değiştirebileceğiniz adımlar olarak gösterir.",
+      "list": [
+        "Saldırılara, taramalara ve daha fazlasına tepkiler",
+        "Gemi menüsü için kendi emirleriniz",
+        "Kayıtlı oyunlardaki gemiler kaldıkları yerden devam eder",
+        "Bir değişiklik buna izin vermiyorsa uyarı"
       ]
     },
     "research": {

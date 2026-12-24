@@ -8,7 +8,7 @@
   // every language X4 has, each in itself; the texts are assets/i18n/<id>.json, all with the keys of en.json
   const languages = [['en', 'English'], ['de', 'Deutsch'], ['fr', 'Français'], ['it', 'Italiano'], ['es', 'Español'], ['pt-BR', 'Português (Brasil)'], ['pl', 'Polski'],
     ['cs', 'Čeština'], ['ru', 'Русский'], ['uk', 'Українська'], ['bg', 'Български'], ['tr', 'Türkçe'], ['zh-CN', '简体中文'], ['zh-TW', '繁體中文'], ['ja', '日本語'], ['ko', '한국어']];
-  const scenes = [['ships', 'ship'], ['blender', 'blender'], ['stations', 'station'], ['map', 'map'], ['reports', 'reports'], ['clash', 'clash'], ['jobs', 'jobs'], ['faces', 'face'], ['texts', 'translate'], ['missions', 'mission'], ['scripts', 'script'], ['research', 'tree'], ['changes', 'mymod'], ['ui', 'ui'], ['ai', 'ai'], ['forms', 'ware']];  // the showcase: its texts, its picture
+  const scenes = [['ships', 'ship'], ['inside', 'inside'], ['paints', 'paint'], ['blender', 'blender'], ['stations', 'station'], ['map', 'map'], ['reports', 'reports'], ['clash', 'clash'], ['jobs', 'jobs'], ['faces', 'face'], ['texts', 'translate'], ['missions', 'mission'], ['scripts', 'script'], ['aiscripts', 'aiscript'], ['research', 'tree'], ['changes', 'mymod'], ['ui', 'ui'], ['ai', 'ai'], ['forms', 'ware']];  // the showcase: its texts, its picture
   let texts = null;  // of the language in force
   let lang = 'en';
 

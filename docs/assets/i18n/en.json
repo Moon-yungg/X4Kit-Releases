@@ -31,6 +31,10 @@
     "f.import.text": "Ships, station modules, weapons and turrets from GLB, glTF, FBX or OBJ. X4Kit makes the game's model files, collision, slots and the ware for you.",
     "f.blender.title": "Live with Blender",
     "f.blender.text": "Open your model in Blender from X4Kit and save there: X4Kit shows the result at once, in the preview and in your mod. Or rework a ship, module or weapon of the game.",
+    "f.inside.title": "Walk through ships",
+    "f.inside.text": "Look at every bridge, cockpit and room of the game from inside, and walk around in it: with floors, stairs and walls, at the game's own height and speed.",
+    "f.paint.title": "Paints",
+    "f.paint.text": "See a paint on the ship of your choice, with every change at once. Pick the pattern from pictures and its colour with a colour picker.",
     "f.stations.title": "Whole stations",
     "f.stations.text": "Construction plans shown as the station they build, every module at its place. Modules, build costs and the stations of each faction as forms.",
     "f.map.title": "The galaxy as a map",
@@ -51,6 +55,8 @@
     "f.missions.text": "The game's missions as a readable course of steps, with steps to add, change and remove – and new missions from building blocks: deliver, escort, destroy, talk, reward.",
     "f.scripts.title": "Scripts",
     "f.scripts.text": "What happens in the game: triggers, conditions and actions as readable steps or as source. Each script links the ships, wares and factions it names, and each of those shows which scripts use it.",
+    "f.aiscripts.title": "Ships that think your way",
+    "f.aiscripts.text": "The AI scripts behind patrols, trade and combat as readable steps. Change what ships do and how they react, or make an order of your own for the ship's menu.",
     "f.research.title": "Research",
     "f.research.text": "The whole research menu as a tree of what needs what. Drag a line to make one the requirement of another, and add research of your own with time and costs.",
     "f.ui.title": "The game’s interface",
@@ -133,6 +139,28 @@
         "Owner paint and paint mods",
         "Loadouts and start ships saved from here",
         "Your own hulls from GLB, glTF, FBX or OBJ"
+      ]
+    },
+    "inside": {
+      "label": "Inside ships",
+      "head": "Step onto the bridge",
+      "text": "Every bridge, cockpit and room of the game to look at from inside, and to walk around in.",
+      "list": [
+        "Walk, run, jump and crouch as in the game",
+        "Your own bridges and rooms, too",
+        "Lights, screens and equipment",
+        "Fly through every 3D view as in a game engine"
+      ]
+    },
+    "paints": {
+      "label": "Paints",
+      "head": "Every paint on a ship you choose",
+      "text": "Pattern, colours and finish as a form, with the ship beside them that shows each change.",
+      "list": [
+        "Patterns picked from pictures",
+        "A colour picker for each colour",
+        "Any ship to try it on",
+        "Paints of your own"
       ]
     },
     "blender": {
@@ -243,6 +271,17 @@
         "Steps and source, one draft",
         "Every ship, ware and faction shows who uses it",
         "Checked against the game’s own schema"
+      ]
+    },
+    "aiscripts": {
+      "label": "AI scripts",
+      "head": "Decide what ships do",
+      "text": "Patrols, trade, mining and combat are scripts of the game. X4Kit shows them as steps you can read and change.",
+      "list": [
+        "Reactions to attacks, scans and more",
+        "Orders of your own for the ship's menu",
+        "Ships in saved games go on where they were",
+        "A warning when an edit cannot keep that"
       ]
     },
     "research": {
