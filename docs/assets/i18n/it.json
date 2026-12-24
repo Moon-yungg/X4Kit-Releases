@@ -29,6 +29,8 @@
     "f.ships.text": "Ogni nave e ogni modulo con i materiali, la verniciatura e le luci del gioco. Riempi gli slot con motori, armi, torrette e scudi e guarda subito il risultato. Aggiungi posti per loro, spostali e ruotali direttamente sullo scafo, anche molti insieme.",
     "f.import.title": "I tuoi modelli 3D",
     "f.import.text": "Navi, moduli stazione, armi e torrette da GLB, glTF, FBX o OBJ. X4Kit ne ricava i file dei modelli del gioco, le collisioni, gli slot e la merce.",
+    "f.blender.title": "Dal vivo con Blender",
+    "f.blender.text": "Apri il tuo modello in Blender da X4Kit e salva lì: X4Kit mostra subito il risultato, nell’anteprima e nella tua mod. Oppure rielabora una nave, un modulo o un’arma del gioco.",
     "f.stations.title": "Stazioni intere",
     "f.stations.text": "I piani di costruzione mostrati come la stazione che ne nasce, con ogni modulo al suo posto. Moduli stazione, costi di costruzione e stazioni di ogni fazione si modificano campo per campo.",
     "f.map.title": "La galassia su una mappa",
@@ -131,6 +133,17 @@
         "Verniciature dei proprietari e verniciature speciali",
         "Configurazioni e navi iniziali da salvare qui",
         "I tuoi scafi da GLB, glTF, FBX o OBJ"
+      ]
+    },
+    "blender": {
+      "label": "Blender",
+      "head": "Salvi in Blender, lo vedi in X4Kit",
+      "text": "Un clic apre il tuo modello in Blender. Ogni salvataggio torna direttamente in X4Kit.",
+      "list": [
+        "Anteprima e mod seguono ogni salvataggio",
+        "Parti da una nave, un modulo o un’arma del gioco",
+        "Il tuo file non viene mai modificato",
+        "Carrello, tettuccio e portelli restano mobili"
       ]
     },
     "stations": {

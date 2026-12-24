@@ -29,6 +29,8 @@
     "f.ships.text": "Každá loď a každý modul s materiály, lakem a světly ze hry. Osaďte pozice motory, zbraněmi, věžemi a štíty a výsledek hned uvidíte. Přidávejte pro ně místa, posouvejte je a otáčejte přímo na trupu, i mnoho najednou.",
     "f.import.title": "Vaše vlastní 3D modely",
     "f.import.text": "Lodě, moduly stanic, zbraně a věže z GLB, glTF, FBX nebo OBJ. X4Kit z nich vytvoří soubory modelů pro hru, kolize, pozice i zboží.",
+    "f.blender.title": "Živě s Blenderem",
+    "f.blender.text": "Otevřete svůj model z X4Kit v Blenderu a uložte ho tam: X4Kit hned ukáže výsledek, v náhledu i ve vašem modu. Nebo přepracujte loď, modul či zbraň ze hry.",
     "f.stations.title": "Celé stanice",
     "f.stations.text": "Stavební plány zobrazené jako stanice, které podle nich vzniknou, každý modul na svém místě. Moduly, náklady na stavbu a stanice jednotlivých frakcí ve formulářích.",
     "f.map.title": "Galaxie jako mapa",
@@ -131,6 +133,17 @@
         "Lak podle majitele a modifikace barev",
         "Sady vybavení a startovní lodě uložíte přímo odsud",
         "Vlastní trupy z GLB, glTF, FBX nebo OBJ"
+      ]
+    },
+    "blender": {
+      "label": "Blender",
+      "head": "Uložíte v Blenderu, vidíte v X4Kit",
+      "text": "Jedno kliknutí otevře model v Blenderu. Každé uložení se vrátí rovnou do X4Kit.",
+      "list": [
+        "Náhled i mod sledují každé uložení",
+        "Začněte lodí, modulem nebo zbraní ze hry",
+        "Váš vlastní soubor se nikdy nezmění",
+        "Podvozek, kryt kabiny a poklopy zůstávají pohyblivé"
       ]
     },
     "stations": {

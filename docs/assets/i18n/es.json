@@ -29,6 +29,8 @@
     "f.ships.text": "Todas las naves y módulos con los materiales, la pintura y las luces del juego. Llena las ranuras de motores, armas, torretas y escudos y mira el resultado al instante. Añade lugares para ellos, muévelos y gíralos directamente en el casco, también muchos a la vez.",
     "f.import.title": "Tus propios modelos 3D",
     "f.import.text": "Naves, módulos de estación, armas y torretas a partir de GLB, glTF, FBX u OBJ. X4Kit crea por ti los archivos de modelo del juego, la colisión, las ranuras y la mercancía.",
+    "f.blender.title": "En vivo con Blender",
+    "f.blender.text": "Abre tu modelo en Blender desde X4Kit y guarda allí: X4Kit muestra el resultado al momento, en la vista previa y en tu mod. O rehaz una nave, un módulo o un arma del juego.",
     "f.stations.title": "Estaciones enteras",
     "f.stations.text": "Los planes de construcción se ven como la estación que construyen, con cada módulo en su sitio. Módulos, costes de construcción y las estaciones de cada facción en formularios.",
     "f.map.title": "La galaxia en un mapa",
@@ -131,6 +133,17 @@
         "Pintura del propietario y modificaciones de pintura",
         "Distribuciones y naves iniciales guardadas desde aquí",
         "Tus propios cascos a partir de GLB, glTF, FBX u OBJ"
+      ]
+    },
+    "blender": {
+      "label": "Blender",
+      "head": "Guardas en Blender, lo ves en X4Kit",
+      "text": "Un clic abre tu modelo en Blender. Cada vez que guardas, vuelve directo a X4Kit.",
+      "list": [
+        "La vista previa y el mod siguen cada guardado",
+        "Empieza con una nave, un módulo o un arma del juego",
+        "Tu propio archivo nunca se modifica",
+        "Tren de aterrizaje, cabina y compuertas siguen moviéndose"
       ]
     },
     "stations": {

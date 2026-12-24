@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/logo.png" type="image/png">
-  <link rel="stylesheet" href="assets/site.css?v=2">
+  <link rel="stylesheet" href="assets/site.css?v=3">
 </head>
 
 <body>
@@ -25,7 +25,8 @@
     <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
     <symbol id="i-form" viewBox="0 0 24 24"><path d="M5 4h14v16H5z M8 8h8M8 12h8M8 16h5"/></symbol>
     <symbol id="i-ship" viewBox="0 0 24 24"><path d="M12 2l4 9-4 3-4-3z M8 11l-4 6 5-1 3 4 3-4 5 1-4-6"/></symbol>
-    <symbol id="i-import" viewBox="0 0 24 24"><path d="M3 12h11M10 8l4 4-4 4 M14 4h6v16h-6"/></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+<symbol id="i-import" viewBox="0 0 24 24"><path d="M3 12h11M10 8l4 4-4 4 M14 4h6v16h-6"/></symbol>
     <symbol id="i-station" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v7M12 15v7M2 12h7M15 12h7 M5 5l4 4M15 15l4 4"/></symbol>
     <symbol id="i-map" viewBox="0 0 24 24"><path d="M12 3l4 2.3v4.6L12 12 8 9.9V5.3z M7 12l4 2.3v4.6L7 21 3 18.9v-4.6z M17 12l4 2.3v4.6L17 21l-4-2.1v-4.6z"/></symbol>
     <symbol id="i-jobs" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2 M9 2h6"/></symbol>
@@ -140,6 +141,14 @@
             <h3 data-i18n="f.import.title">Your own 3D models</h3>
             <p data-i18n="f.import.text">Ships, station modules, weapons and turrets from GLB, glTF, FBX or OBJ. X4Kit makes the game's model files, collision, slots and the ware for you.</p>
           </article>
+          <article class="card wide reveal">
+            <div>
+              <div class="icon"><span class="fluent-icon" aria-hidden="true"><svg><use href="#i-cube"/></svg></span></div>
+              <h3 data-i18n="f.blender.title">Live with Blender</h3>
+              <p data-i18n="f.blender.text">Open your model in Blender from X4Kit and save there: X4Kit shows the result at once, in the preview and in your mod. Or rework a ship, module or weapon of the game.</p>
+            </div>
+            <img src="assets/shots/blender.webp" alt="A ship in Blender, and the same ship in X4Kit after saving" loading="lazy" width="2560" height="1440">
+          </article>
           <article class="card reveal">
             <div class="icon"><span class="fluent-icon" aria-hidden="true"><svg><use href="#i-station"/></svg></span></div>
             <h3 data-i18n="f.stations.title">Whole stations</h3>
@@ -150,6 +159,11 @@
             <h3 data-i18n="f.map.title">The galaxy as a map</h3>
             <p data-i18n="f.map.text">Clusters on their hex grid, coloured by owner, sunlight, economy or resources. Add clusters, sectors, gates and resource regions.</p>
           </article>
+          <article class="card reveal">
+            <div class="icon"><span class="fluent-icon" aria-hidden="true"><svg><use href="#i-warn"/></svg></span></div>
+            <h3 data-i18n="f.clash.title">Mods that get in each other’s way</h3>
+            <p data-i18n="f.clash.text">Two mods put a cluster in the same place? X4Kit tells you, marks it on the map and takes one of them out by your own mod. The others stay untouched.</p>
+          </article>
           <article class="card wide reveal">
             <div>
               <div class="icon"><span class="fluent-icon" aria-hidden="true"><svg><use href="#i-chart"/></svg></span></div>
@@ -157,11 +171,6 @@
               <p data-i18n="f.reports.text">How your ships and weapons compare with others of their class, what wares cost and bring, factions and sectors at a glance, and what an update of the game changed – and whether it touches your mod.</p>
             </div>
             <img src="assets/shots/reports.webp" alt="Ships beside others of their class, as a chart and a table" loading="lazy" width="2560" height="1440">
-          </article>
-          <article class="card reveal">
-            <div class="icon"><span class="fluent-icon" aria-hidden="true"><svg><use href="#i-warn"/></svg></span></div>
-            <h3 data-i18n="f.clash.title">Mods that get in each other’s way</h3>
-            <p data-i18n="f.clash.text">Two mods put a cluster in the same place? X4Kit tells you, marks it on the map and takes one of them out by your own mod. The others stay untouched.</p>
           </article>
           <article class="card reveal">
             <div class="icon"><span class="fluent-icon" aria-hidden="true"><svg><use href="#i-jobs"/></svg></span></div>
@@ -401,7 +410,7 @@
     <button class="lightbox-close" type="button" aria-label="Close screenshot"><span class="fluent-icon" aria-hidden="true"><svg><use href="#i-close"/></svg></span></button>
     <div class="lightbox-scroll"><img alt=""></div>
   </div>
-  <script src="assets/site.js?v=3" defer></script>
+  <script src="assets/site.js?v=4" defer></script>
 </body>
 
 </html>

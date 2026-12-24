@@ -29,6 +29,8 @@
     "f.ships.text": "Chaque vaisseau et chaque module avec les matériaux, la peinture et les lumières du jeu. Garnissez les emplacements de moteurs, d’armes, de tourelles et de boucliers, et voyez aussitôt le résultat. Ajoutez des emplacements, déplacez-les et tournez-les directement sur la coque, plusieurs à la fois.",
     "f.import.title": "Vos propres modèles 3D",
     "f.import.text": "Vaisseaux, modules de station, armes et tourelles à partir de fichiers GLB, glTF, FBX ou OBJ. X4Kit crée pour vous les fichiers de modèle du jeu, les collisions, les emplacements et la marchandise.",
+    "f.blender.title": "En direct avec Blender",
+    "f.blender.text": "Ouvrez votre modèle dans Blender depuis X4Kit et enregistrez-y : X4Kit montre aussitôt le résultat, dans l’aperçu et dans votre mod. Ou retravaillez un vaisseau, un module ou une arme du jeu.",
     "f.stations.title": "Des stations entières",
     "f.stations.text": "Les plans de construction affichés comme la station qu’ils produisent, chaque module à sa place. Modules, coûts de construction et stations de chaque faction en formulaires.",
     "f.map.title": "La galaxie sur une carte",
@@ -131,6 +133,17 @@
         "Peinture du propriétaire et modèles de peinture",
         "Configurations d’équipement et vaisseaux de départ enregistrés d’ici",
         "Vos propres coques en GLB, glTF, FBX ou OBJ"
+      ]
+    },
+    "blender": {
+      "label": "Blender",
+      "head": "Enregistré dans Blender, visible dans X4Kit",
+      "text": "Un clic ouvre votre modèle dans Blender. Chaque enregistrement revient directement dans X4Kit.",
+      "list": [
+        "L’aperçu et le mod suivent chaque enregistrement",
+        "Partir d’un vaisseau, d’un module ou d’une arme du jeu",
+        "Votre propre fichier n’est jamais modifié",
+        "Train d’atterrissage, verrière et trappes restent mobiles"
       ]
     },
     "stations": {

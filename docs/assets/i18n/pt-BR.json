@@ -29,6 +29,8 @@
     "f.ships.text": "Todas as naves e módulos com os materiais, a pintura e as luzes do jogo. Preencha os espaços com motores, armas, torres e escudos e veja o resultado na hora. Adicione lugares para eles, mova-os e gire-os direto no casco, até muitos de uma vez.",
     "f.import.title": "Seus próprios modelos 3D",
     "f.import.text": "Naves, módulos de estação, armas e torres a partir de GLB, glTF, FBX ou OBJ. O X4Kit cria para você os arquivos de modelo do jogo, a colisão, os espaços e o produto.",
+    "f.blender.title": "Ao vivo com o Blender",
+    "f.blender.text": "Abra seu modelo no Blender pelo X4Kit e salve lá: o X4Kit mostra o resultado na hora, na prévia e no seu mod. Ou refaça uma nave, um módulo ou uma arma do jogo.",
     "f.stations.title": "Estações inteiras",
     "f.stations.text": "Planos de construção exibidos como a estação que eles constroem, com cada módulo no seu lugar. Módulos, custos de construção e as estações de cada facção em formulários.",
     "f.map.title": "A galáxia em um mapa",
@@ -131,6 +133,17 @@
         "Pintura do proprietário e modificações de pintura",
         "Carregamentos e naves iniciais salvos daqui",
         "Seus próprios cascos em GLB, glTF, FBX ou OBJ"
+      ]
+    },
+    "blender": {
+      "label": "Blender",
+      "head": "Salve no Blender, veja no X4Kit",
+      "text": "Um clique abre seu modelo no Blender. Cada salvamento volta direto para o X4Kit.",
+      "list": [
+        "A prévia e o mod seguem cada salvamento",
+        "Comece por uma nave, um módulo ou uma arma do jogo",
+        "Seu próprio arquivo nunca é alterado",
+        "Trem de pouso, cobertura da cabine e escotilhas continuam móveis"
       ]
     },
     "stations": {

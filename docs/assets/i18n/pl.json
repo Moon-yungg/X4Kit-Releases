@@ -29,6 +29,8 @@
     "f.ships.text": "Każdy statek i moduł z materiałami, malowaniem i światłami z gry. Wypełnij miejsca silnikami, bronią, wieżyczkami i osłonami i od razu zobacz efekt. Dodawaj dla nich miejsca, przesuwaj je i obracaj wprost na kadłubie, także wiele naraz.",
     "f.import.title": "Własne modele 3D",
     "f.import.text": "Statki, moduły stacji, broń i wieżyczki z plików GLB, glTF, FBX lub OBJ. X4Kit przygotuje za ciebie pliki modelu dla gry, kolizje, miejsca na wyposażenie i towar.",
+    "f.blender.title": "Na żywo z Blenderem",
+    "f.blender.text": "Otwórz swój model w Blenderze z X4Kit i zapisz go tam: X4Kit od razu pokazuje wynik, w podglądzie i w twoim modzie. Albo przerób statek, moduł lub broń z gry.",
     "f.stations.title": "Całe stacje",
     "f.stations.text": "Plany konstrukcyjne widoczne jako stacje, które z nich powstają, z każdym modułem na swoim miejscu. Moduły, koszty budowy i stacje poszczególnych frakcji w formularzach.",
     "f.map.title": "Galaktyka jako mapa",
@@ -131,6 +133,17 @@
         "Malowania właścicieli i modyfikacje malowania",
         "Zapisywanie konfiguracji i statków startowych",
         "Własne kadłuby z GLB, glTF, FBX lub OBJ"
+      ]
+    },
+    "blender": {
+      "label": "Blender",
+      "head": "Zapisujesz w Blenderze, widzisz w X4Kit",
+      "text": "Jedno kliknięcie otwiera model w Blenderze. Każdy zapis wraca prosto do X4Kit.",
+      "list": [
+        "Podgląd i mod nadążają za każdym zapisem",
+        "Zacznij od statku, modułu lub broni z gry",
+        "Twój własny plik nigdy nie jest zmieniany",
+        "Podwozie, owiewka i włazy nadal się poruszają"
       ]
     },
     "stations": {

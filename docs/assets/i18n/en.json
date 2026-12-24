@@ -29,6 +29,8 @@
     "f.ships.text": "Every ship and module with the game's materials, paint and lights. Fill the slots with engines, weapons, turrets and shields and see it at once. Add places for them, move and turn them right on the hull, many at once.",
     "f.import.title": "Your own 3D models",
     "f.import.text": "Ships, station modules, weapons and turrets from GLB, glTF, FBX or OBJ. X4Kit makes the game's model files, collision, slots and the ware for you.",
+    "f.blender.title": "Live with Blender",
+    "f.blender.text": "Open your model in Blender from X4Kit and save there: X4Kit shows the result at once, in the preview and in your mod. Or rework a ship, module or weapon of the game.",
     "f.stations.title": "Whole stations",
     "f.stations.text": "Construction plans shown as the station they build, every module at its place. Modules, build costs and the stations of each faction as forms.",
     "f.map.title": "The galaxy as a map",
@@ -131,6 +133,17 @@
         "Owner paint and paint mods",
         "Loadouts and start ships saved from here",
         "Your own hulls from GLB, glTF, FBX or OBJ"
+      ]
+    },
+    "blender": {
+      "label": "Blender",
+      "head": "Save in Blender, see it in X4Kit",
+      "text": "One click opens your model in Blender. Every save there comes straight back into X4Kit.",
+      "list": [
+        "Preview and mod follow every save",
+        "Start from a ship, module or weapon of the game",
+        "Your own file is never changed",
+        "Landing gear, canopy and hatches keep moving"
       ]
     },
     "stations": {

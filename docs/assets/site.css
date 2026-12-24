@@ -1383,9 +1383,10 @@
   .hero-text .hero-ctas, .hero-text .release-line { justify-content: flex-start; }
   .hero-text .lead { margin-left: 0; margin-right: 0; font-size: clamp(16px, 1.1vw, 19px); }
   .hero-text .btn-lg { padding-left: 20px; padding-right: 20px; }
-  .features .card:last-child { grid-column: auto; }  /* 17 cards fill the rows */
+  .features .card:last-child { grid-column: span 2; }  /* 20 cards, three of them wide: the last one closes the row */
 }
 @media (max-width: 1099px) { .hero-art { height: 620px; opacity: .3; } }
+@media (max-width: 1099px) { .features { grid-auto-flow: dense; } }  /* two columns: a small card moves up beside a lone one */
 .badge b { color: #060a10; }  /* on the blue label */
 .split-lead { color: var(--muted); font-size: 18px; }
 .ai-how { color: var(--faint); margin-top: 18px; }

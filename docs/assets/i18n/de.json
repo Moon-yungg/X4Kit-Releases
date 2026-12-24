@@ -29,6 +29,8 @@
     "f.ships.text": "Jedes Schiff und Modul mit Materialien, Lackierung und Lichtern des Spiels. Plätze mit Triebwerken, Waffen, Türmen und Schilden füllen und sofort sehen. Füge Plätze dafür hinzu, verschiebe und drehe sie direkt am Rumpf, auch viele auf einmal.",
     "f.import.title": "Eigene 3D-Modelle",
     "f.import.text": "Schiffe, Stationsmodule, Waffen und Geschütze aus GLB, glTF, FBX oder OBJ. X4Kit macht daraus die Modelldateien des Spiels, Kollision, Plätze und die Ware.",
+    "f.blender.title": "Live mit Blender",
+    "f.blender.text": "Öffne dein Modell aus X4Kit in Blender und speichere dort: X4Kit zeigt das Ergebnis sofort, in der Vorschau und in deiner Mod. Oder baue ein Schiff, Modul oder eine Waffe des Spiels um.",
     "f.stations.title": "Ganze Stationen",
     "f.stations.text": "Baupläne als die Station, die sie bauen, jedes Modul an seinem Platz. Module, Baukosten und die Stationen jeder Fraktion als Formulare.",
     "f.map.title": "Die Galaxie als Karte",
@@ -131,6 +133,17 @@
         "Lackierung der Besitzer und Lack-Mods",
         "Loadouts und Startschiffe von hier speichern",
         "Eigene Rümpfe aus GLB, glTF, FBX oder OBJ"
+      ]
+    },
+    "blender": {
+      "label": "Blender",
+      "head": "In Blender speichern, in X4Kit sehen",
+      "text": "Ein Klick öffnet dein Modell in Blender. Jedes Speichern dort kommt direkt zurück in X4Kit.",
+      "list": [
+        "Vorschau und Mod folgen jedem Speichern",
+        "Mit einem Schiff, Modul oder einer Waffe des Spiels anfangen",
+        "Deine eigene Datei wird nie verändert",
+        "Fahrwerk, Kanzel und Luken bleiben beweglich"
       ]
     },
     "stations": {

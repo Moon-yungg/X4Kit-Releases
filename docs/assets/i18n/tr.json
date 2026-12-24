@@ -29,6 +29,8 @@
     "f.ships.text": "Her gemi ve modül, oyunun materyalleri, boyası ve ışıklarıyla. Yuvaları motorlar, silahlar, taretler ve kalkanlarla doldurun, sonucu hemen görün. Onlar için yer ekleyin, doğrudan gövde üzerinde taşıyıp döndürün, birçoğunu aynı anda bile.",
     "f.import.title": "Kendi 3D modelleriniz",
     "f.import.text": "GLB, glTF, FBX veya OBJ dosyalarından gemiler, istasyon modülleri, silahlar ve taretler. Oyunun model dosyalarını, çarpışmayı, yuvaları ve malı sizin için X4Kit hazırlar.",
+    "f.blender.title": "Blender ile canlı",
+    "f.blender.text": "Modelinizi X4Kit’ten Blender’da açın ve orada kaydedin: X4Kit sonucu hemen gösterir, hem önizlemede hem modunuzda. Ya da oyundaki bir gemiyi, modülü veya silahı yeniden biçimlendirin.",
     "f.stations.title": "Bütün istasyonlar",
     "f.stations.text": "İnşaat planları, ortaya çıkardıkları istasyon olarak gösterilir; her modül kendi yerinde. Modüller, inşaat maliyetleri ve her fraksiyonun istasyonları form olarak elinizin altında.",
     "f.map.title": "Harita olarak galaksi",
@@ -131,6 +133,17 @@
         "Sahibinin boyası ve boya modifikasyonları",
         "Ekipman setleri ve başlangıç gemileri buradan kaydedilir",
         "GLB, glTF, FBX veya OBJ dosyalarından kendi gövdeleriniz"
+      ]
+    },
+    "blender": {
+      "label": "Blender",
+      "head": "Blender’da kaydedin, X4Kit’te görün",
+      "text": "Tek tıkla modeliniz Blender’da açılır. Her kaydediş doğrudan X4Kit’e döner.",
+      "list": [
+        "Önizleme ve mod her kaydı izler",
+        "Oyundaki bir gemi, modül veya silahla başlayın",
+        "Kendi dosyanız hiçbir zaman değiştirilmez",
+        "İniş takımı, kanopi ve kapaklar hareketli kalır"
       ]
     },
     "stations": {
