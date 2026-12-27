@@ -41,6 +41,8 @@
     "f.pads.text": "İstediğiniz gemiye, küçük olsa bile, iniş pisti koyun ya da kendi hangarınızı 3D model olarak getirin. Gemilerin nereden yaklaştığını, ayrıldığını ve geçtiğini görür, bu noktaları doğrudan görünümde taşırsınız.",
     "f.map.title": "Harita olarak galaksi",
     "f.map.text": "Altıgen ızgaradaki kümeler; sahibine, güneş ışığına, ekonomiye veya kaynaklara göre renklendirilir. Küme, sektör, geçit ve kaynak alanı ekleyin.",
+    "f.sector.title": "Yukarıdan sektörler",
+    "f.sector.text": "Geçitler, istasyonlar ve kaynak alanları ölçekli. İstediğiniz yere sürükleyin, bir alanın ne içerdiğini işaretleyin ve asteroit kuşaklarını nokta nokta bükün.",
     "f.sky.title": "Kendi gökyüzleriniz",
     "f.sky.text": "Her kümenin gökyüzü 3D olarak: gezegenleri, halkaları ve bulutsuları taşıyın, döndürün, boyutlandırın ve güneşin rengini ayarlayın. Kendi resimlerinizden gezegenler veya 3D modeller ekleyin ve sonucu istediğiniz kümeye verin.",
     "f.reports.title": "Raporlar",
@@ -209,6 +211,17 @@
         "Yeni kümeler, sektörler ve geçitler",
         "Sektör başına kaynak alanları",
         "Bir modun kendi galaksisi de"
+      ]
+    },
+    "sectors": {
+      "label": "Sektör düzenleyici",
+      "head": "Bir sektörü elle düzenleyin",
+      "text": "Oyundakiler dahil her sektör yukarıdan: taşıyın, ekleyin, çıkarın.",
+      "list": [
+        "Eğri olarak asteroit kuşakları: noktaları sürükleyin, ekleyin, silin",
+        "Her alan işaretlediğiniz kaynakları içerir",
+        "Tek tıkla yeni geçitler, istasyonlar ve alanlar",
+        "Oyuna ait her şey geri getirilebilir"
       ]
     },
     "skies": {

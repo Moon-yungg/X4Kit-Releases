@@ -41,6 +41,8 @@
     "f.pads.text": "Coloque plataformas de pouso em qualquer nave, até nas pequenas, ou traga seu próprio hangar como modelo 3D. Você vê por onde as naves chegam, saem e passam, e move esses pontos direto na visualização.",
     "f.map.title": "A galáxia em um mapa",
     "f.map.text": "Clusters na sua grade hexagonal, coloridos por proprietário, luz do sol, economia ou recursos. Adicione clusters, setores, portais e regiões de recursos.",
+    "f.sector.title": "Setores vistos de cima",
+    "f.sector.text": "Portais, estações e campos de recursos em escala. Arraste-os para onde quiser, marque o que cada campo contém e curve os cinturões de asteroides ponto a ponto.",
     "f.sky.title": "Seus próprios céus",
     "f.sky.text": "O céu de cada cluster em 3D: mova, gire e redimensione planetas, anéis e nebulosas e escolha a cor do sol. Adicione planetas a partir das suas imagens ou modelos 3D e dê o resultado ao cluster que quiser.",
     "f.reports.title": "Relatórios",
@@ -209,6 +211,17 @@
         "Novos clusters, setores e portais",
         "Regiões de recursos por setor",
         "Também a galáxia própria de um mod"
+      ]
+    },
+    "sectors": {
+      "label": "Editor de setores",
+      "head": "Monte um setor à mão",
+      "text": "Cada setor visto de cima, também os do jogo: mover, adicionar e remover.",
+      "list": [
+        "Cinturões de asteroides como curvas: arraste, adicione e exclua pontos",
+        "Cada campo contém os recursos que você marcar",
+        "Novos portais, estações e campos com um clique",
+        "Tudo o que é do jogo pode ser restaurado"
       ]
     },
     "skies": {

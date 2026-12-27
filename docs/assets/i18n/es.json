@@ -41,6 +41,8 @@
     "f.pads.text": "Pon plataformas de aterrizaje en cualquier nave, incluso en una pequeña, o trae tu propio hangar como modelo 3D. Ves por dónde llegan, salen y pasan las naves, y mueves esos puntos directamente en la vista.",
     "f.map.title": "La galaxia en un mapa",
     "f.map.text": "Los cúmulos en su cuadrícula hexagonal, coloreados por propietario, luz solar, economía o recursos. Añade cúmulos, sectores, puertas y regiones de recursos.",
+    "f.sector.title": "Los sectores desde arriba",
+    "f.sector.text": "Portales, estaciones y campos de recursos a escala. Arrástralos adonde quieras, marca qué contiene cada campo y curva los cinturones de asteroides punto por punto.",
     "f.sky.title": "Tus propios cielos",
     "f.sky.text": "El cielo de cada cúmulo en 3D: mueve, gira y cambia el tamaño de planetas, anillos y nebulosas, y elige el color del sol. Añade planetas a partir de tus imágenes o modelos 3D y dale el resultado al cúmulo que quieras.",
     "f.reports.title": "Informes",
@@ -209,6 +211,17 @@
         "Cúmulos, sectores y puertas nuevos",
         "Regiones de recursos por sector",
         "También la galaxia propia de un mod"
+      ]
+    },
+    "sectors": {
+      "label": "Editor de sectores",
+      "head": "Diseña un sector a mano",
+      "text": "Cada sector desde arriba, también los del juego: mover, añadir y quitar.",
+      "list": [
+        "Cinturones de asteroides como curvas: arrastra, añade y elimina puntos",
+        "Cada campo contiene los recursos que marques",
+        "Nuevos portales, estaciones y campos con un clic",
+        "Todo lo del juego se puede restaurar"
       ]
     },
     "skies": {

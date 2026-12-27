@@ -41,6 +41,8 @@
     "f.pads.text": "Posez des plateformes d’atterrissage sur n’importe quel vaisseau, même petit, ou importez votre propre hangar en modèle 3D. Vous voyez par où les vaisseaux arrivent, repartent et passent, et vous déplacez ces points directement dans la vue.",
     "f.map.title": "La galaxie sur une carte",
     "f.map.text": "Les clusters sur leur grille hexagonale, colorés selon le propriétaire, l’ensoleillement, l’économie ou les ressources. Ajoutez clusters, secteurs, portails et régions de ressources.",
+    "f.sector.title": "Les secteurs vus d’en haut",
+    "f.sector.text": "Portails, stations et champs de ressources à l’échelle. Faites-les glisser où vous voulez, cochez ce que contient un champ et courbez les ceintures d’astéroïdes point par point.",
     "f.sky.title": "Vos propres ciels",
     "f.sky.text": "Le ciel de chaque cluster en 3D : déplacez, tournez et redimensionnez planètes, anneaux et nébuleuses, et réglez la couleur du soleil. Ajoutez des planètes à partir de vos images ou des modèles 3D, et donnez le résultat au cluster de votre choix.",
     "f.reports.title": "Rapports",
@@ -209,6 +211,17 @@
         "Nouveaux clusters, secteurs et portails",
         "Régions de ressources par secteur",
         "Même la galaxie propre à un mod"
+      ]
+    },
+    "sectors": {
+      "label": "Éditeur de secteur",
+      "head": "Aménagez un secteur à la main",
+      "text": "Chaque secteur vu d’en haut, ceux du jeu aussi : déplacer, ajouter, retirer.",
+      "list": [
+        "Ceintures d’astéroïdes en courbes : déplacer, ajouter et supprimer des points",
+        "Chaque champ contient les ressources que vous cochez",
+        "Nouveaux portails, stations et champs en un clic",
+        "Tout ce qui vient du jeu peut être rétabli"
       ]
     },
     "skies": {

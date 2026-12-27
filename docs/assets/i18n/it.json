@@ -41,6 +41,8 @@
     "f.pads.text": "Metti piazzole di atterraggio su qualsiasi nave, anche piccola, o porta un hangar tuo come modello 3D. Vedi dove le navi arrivano, ripartono e passano, e sposti quei punti direttamente nella vista.",
     "f.map.title": "La galassia su una mappa",
     "f.map.text": "I cluster sulla loro griglia esagonale, colorati per proprietario, radiazione solare, economia o risorse. Aggiungi cluster, settori, portali e regioni di risorse.",
+    "f.sector.title": "I settori dall’alto",
+    "f.sector.text": "Portali, stazioni e campi di risorse in scala. Trascinali dove vuoi, spunta che cosa contiene un campo e curva le fasce di asteroidi punto per punto.",
     "f.sky.title": "Cieli tutti tuoi",
     "f.sky.text": "Il cielo di ogni cluster in 3D: sposta, ruota e ridimensiona pianeti, anelli e nebulose e scegli il colore del sole. Aggiungi pianeti dalle tue immagini o modelli 3D e assegna il risultato al cluster che vuoi.",
     "f.reports.title": "Rapporti",
@@ -209,6 +211,17 @@
         "Nuovi cluster, settori e portali",
         "Regioni di risorse per settore",
         "Anche la galassia propria di una mod"
+      ]
+    },
+    "sectors": {
+      "label": "Editor dei settori",
+      "head": "Disegna un settore a mano",
+      "text": "Ogni settore dall’alto, anche quelli del gioco: spostare, aggiungere, togliere.",
+      "list": [
+        "Fasce di asteroidi come curve: trascina, aggiungi ed elimina punti",
+        "Ogni campo contiene le risorse che spunti",
+        "Nuovi portali, stazioni e campi con un clic",
+        "Tutto ciò che è del gioco si può ripristinare"
       ]
     },
     "skies": {

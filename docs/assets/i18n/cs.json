@@ -41,6 +41,8 @@
     "f.pads.text": "Umístěte přistávací plochy na jakoukoli loď, i na malou, nebo přidejte vlastní hangár jako 3D model. Vidíte, kudy lodě přilétají, odlétají a prolétají, a tyto body posouváte přímo v náhledu.",
     "f.map.title": "Galaxie jako mapa",
     "f.map.text": "Klastry v šestiúhelníkové mřížce, obarvené podle majitele, slunečního svitu, ekonomiky nebo surovin. Přidávejte klastry, sektory, brány a surovinové regiony.",
+    "f.sector.title": "Sektory shora",
+    "f.sector.text": "Brány, stanice a pole surovin v měřítku. Přetáhněte je, kam chcete, zaškrtněte, co pole obsahuje, a ohýbejte pásy asteroidů bod po bodu.",
     "f.sky.title": "Vlastní oblohy",
     "f.sky.text": "Obloha každého klastru ve 3D: posouvejte, otáčejte a zvětšujte planety, prstence a mlhoviny a nastavte barvu slunce. Přidejte planety z vlastních obrázků nebo 3D modely a dejte výsledek kterémukoli klastru.",
     "f.reports.title": "Přehledy",
@@ -209,6 +211,17 @@
         "Nové klastry, sektory a brány",
         "Surovinové regiony v každém sektoru",
         "I vlastní galaxie modu"
+      ]
+    },
+    "sectors": {
+      "label": "Editor sektorů",
+      "head": "Uspořádejte sektor ručně",
+      "text": "Každý sektor shora, i ty ze hry: přesouvat, přidávat, odebírat.",
+      "list": [
+        "Pásy asteroidů jako křivky: body lze táhnout, přidávat i mazat",
+        "Každé pole obsahuje suroviny, které zaškrtnete",
+        "Nové brány, stanice a pole jedním kliknutím",
+        "Vše ze hry lze vrátit zpět"
       ]
     },
     "skies": {

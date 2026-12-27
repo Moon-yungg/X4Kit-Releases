@@ -41,6 +41,8 @@
     "f.pads.text": "Umieszczaj lądowiska na dowolnym statku, nawet małym, albo dodaj własny hangar jako model 3D. Widzisz, którędy statki przylatują, odlatują i przelatują, i przesuwasz te punkty wprost w widoku.",
     "f.map.title": "Galaktyka jako mapa",
     "f.map.text": "Klastry na sześciokątnej siatce, w kolorach według właściciela, światła słonecznego, ekonomii lub surowców. Dodawaj klastry, sektory, bramy i regiony surowców.",
+    "f.sector.title": "Sektory z góry",
+    "f.sector.text": "Wrota, stacje i pola surowców w skali. Przeciągnij je, gdzie chcesz, zaznacz, co zawiera pole, i wyginaj pasy asteroid punkt po punkcie.",
     "f.sky.title": "Własne nieba",
     "f.sky.text": "Niebo każdego klastra w 3D: przesuwaj, obracaj i skaluj planety, pierścienie i mgławice oraz ustaw kolor słońca. Dodaj planety z własnych obrazów lub modele 3D i nadaj wynik dowolnemu klastrowi.",
     "f.reports.title": "Raporty",
@@ -209,6 +211,17 @@
         "Nowe klastry, sektory i bramy",
         "Regiony surowców w każdym sektorze",
         "Także własna galaktyka z moda"
+      ]
+    },
+    "sectors": {
+      "label": "Edytor sektorów",
+      "head": "Ułóż sektor ręcznie",
+      "text": "Każdy sektor z góry, także te z gry: przesuwanie, dodawanie, usuwanie.",
+      "list": [
+        "Pasy asteroid jako krzywe: przeciągaj, dodawaj i usuwaj punkty",
+        "Każde pole zawiera zaznaczone surowce",
+        "Nowe wrota, stacje i pola jednym kliknięciem",
+        "Wszystko z gry można przywrócić"
       ]
     },
     "skies": {

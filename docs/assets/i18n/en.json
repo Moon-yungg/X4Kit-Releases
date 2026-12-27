@@ -41,6 +41,8 @@
     "f.pads.text": "Put landing pads on any ship, even a small one, or bring a hangar of your own as a 3D model. You see where ships come in, leave and fly along, and move those points right in the view.",
     "f.map.title": "The galaxy as a map",
     "f.map.text": "Clusters on their hex grid, coloured by owner, sunlight, economy or resources. Add clusters, sectors, gates and resource regions.",
+    "f.sector.title": "Sectors from above",
+    "f.sector.text": "Gates, stations and resource fields to scale. Drag them where you want them, tick what a field holds, and bend asteroid belts point by point.",
     "f.sky.title": "Skies of your own",
     "f.sky.text": "The sky of every cluster in 3D: move, turn and resize planets, rings and nebulae, and set the colour of the sun. Add planets from your own pictures or 3D models, and give the result to any cluster.",
     "f.reports.title": "Reports",
@@ -209,6 +211,17 @@
         "New clusters, sectors and gates",
         "Resource regions per sector",
         "A mod’s own galaxy, too"
+      ]
+    },
+    "sectors": {
+      "label": "Sector editor",
+      "head": "Lay out a sector by hand",
+      "text": "Every sector from above, those of the game too: drag, add and take out.",
+      "list": [
+        "Asteroid belts as curves: drag, add and delete points",
+        "Each field holds the resources you tick",
+        "New gates, stations and fields with a click",
+        "Everything of the game can be put back"
       ]
     },
     "skies": {
