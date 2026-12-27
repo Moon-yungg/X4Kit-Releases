@@ -37,8 +37,12 @@
     "f.paint.text": "Sieh eine Lackierung am Schiff deiner Wahl, jede Änderung sofort. Das Muster wählst du aus Bildern, die Farbe mit einem Farbwähler.",
     "f.stations.title": "Ganze Stationen",
     "f.stations.text": "Baupläne als die Station, die sie bauen, jedes Modul an seinem Platz. Module, Baukosten und die Stationen jeder Fraktion als Formulare.",
+    "f.pads.title": "Hangars und Landeplätze",
+    "f.pads.text": "Setze Landeplätze auf jedes Schiff, sogar auf kleine, oder bring deinen eigenen Hangar als 3D-Modell mit. Du siehst, wo Schiffe anfliegen, abfliegen und entlangfliegen, und verschiebst diese Punkte direkt in der Ansicht.",
     "f.map.title": "Die Galaxie als Karte",
     "f.map.text": "Cluster auf ihrem Hexraster, gefärbt nach Besitzer, Sonnenlicht, Wirtschaft oder Rohstoffen. Cluster, Sektoren, Tore und Rohstoffregionen hinzufügen.",
+    "f.sky.title": "Eigene Himmel",
+    "f.sky.text": "Der Himmel jedes Clusters in 3D: Planeten, Ringe und Nebel verschieben, drehen und vergrößern, dazu die Farbe der Sonne. Füge Planeten aus eigenen Bildern oder 3D-Modelle hinzu und gib das Ergebnis jedem Cluster, den du willst.",
     "f.reports.title": "Auswertungen",
     "f.reports.text": "Wie deine Schiffe und Waffen neben anderen ihrer Klasse stehen, was Waren kosten und einbringen, Fraktionen und Sektoren im Überblick, und was ein Spiel-Update geändert hat – und ob es deine Mod betrifft.",
     "f.clash.title": "Mods, die sich in die Quere kommen",
@@ -163,6 +167,17 @@
         "Eigene Lackierungen"
       ]
     },
+    "pads": {
+      "label": "Landeplätze",
+      "head": "Hangars und Landeplätze",
+      "text": "Alle Wege eines Landeplatzes auf einen Blick: wo Schiffe anfliegen, wo sie abfliegen und welchem Pfad sie folgen.",
+      "list": [
+        "Auf jedem Schiff, sogar auf kleinen",
+        "Anflug, Abflug und Flugpfad zum Verschieben",
+        "Eigener Hangar aus einem 3D-Modell oder Blender",
+        "Ein Schiff deiner Wahl darauf als Vorschau"
+      ]
+    },
     "blender": {
       "label": "Blender",
       "head": "In Blender speichern, in X4Kit sehen",
@@ -194,6 +209,17 @@
         "Neue Cluster, Sektoren und Tore",
         "Rohstoffregionen je Sektor",
         "Auch die eigene Galaxie einer Mod"
+      ]
+    },
+    "skies": {
+      "label": "Himmel",
+      "head": "Dein eigener Himmel",
+      "text": "Nimm einen Himmel des Spiels und mach deinen eigenen daraus, aus der Mitte gesehen wie im Spiel oder von außen.",
+      "list": [
+        "Planeten, Monde, Ringe und Nebel verschieben und vergrößern",
+        "Eigene Planeten aus Bildern und eigene 3D-Modelle",
+        "Farbe und Helligkeit der Sonne",
+        "Für eigene Cluster und die des Spiels"
       ]
     },
     "reports": {

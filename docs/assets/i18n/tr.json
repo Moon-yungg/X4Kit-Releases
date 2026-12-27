@@ -37,8 +37,12 @@
     "f.paint.text": "Bir boyayı seçtiğiniz gemide görün, her değişiklik anında görünür. Deseni resimlerden, rengini renk seçiciyle belirleyin.",
     "f.stations.title": "Bütün istasyonlar",
     "f.stations.text": "İnşaat planları, ortaya çıkardıkları istasyon olarak gösterilir; her modül kendi yerinde. Modüller, inşaat maliyetleri ve her fraksiyonun istasyonları form olarak elinizin altında.",
+    "f.pads.title": "Hangarlar ve iniş pistleri",
+    "f.pads.text": "İstediğiniz gemiye, küçük olsa bile, iniş pisti koyun ya da kendi hangarınızı 3D model olarak getirin. Gemilerin nereden yaklaştığını, ayrıldığını ve geçtiğini görür, bu noktaları doğrudan görünümde taşırsınız.",
     "f.map.title": "Harita olarak galaksi",
     "f.map.text": "Altıgen ızgaradaki kümeler; sahibine, güneş ışığına, ekonomiye veya kaynaklara göre renklendirilir. Küme, sektör, geçit ve kaynak alanı ekleyin.",
+    "f.sky.title": "Kendi gökyüzleriniz",
+    "f.sky.text": "Her kümenin gökyüzü 3D olarak: gezegenleri, halkaları ve bulutsuları taşıyın, döndürün, boyutlandırın ve güneşin rengini ayarlayın. Kendi resimlerinizden gezegenler veya 3D modeller ekleyin ve sonucu istediğiniz kümeye verin.",
     "f.reports.title": "Raporlar",
     "f.reports.text": "Gemileriniz ve silahlarınız sınıfındaki diğerlerinin yanında nasıl duruyor, mallar kaça mal olup ne getiriyor, bir bakışta gruplar ve sektörler, ve bir oyun güncellemesi neyi değiştirdi – modunuzu etkiliyor mu.",
     "f.clash.title": "Birbirinin yoluna çıkan modlar",
@@ -163,6 +167,17 @@
         "Kendi boyalarınız"
       ]
     },
+    "pads": {
+      "label": "İniş pistleri",
+      "head": "Hangarlar ve iniş pistleri",
+      "text": "Bir iniş pistinin tüm yolları bir arada: gemiler nereden yaklaşır, nereden ayrılır ve hangi yolu izler.",
+      "list": [
+        "Her gemide, küçük olsa bile",
+        "Sürüklenebilen yaklaşma, ayrılma ve uçuş yolu",
+        "3D modelden veya Blender’dan kendi hangarınız",
+        "Önizleme için üzerinde seçtiğiniz bir gemi"
+      ]
+    },
     "blender": {
       "label": "Blender",
       "head": "Blender’da kaydedin, X4Kit’te görün",
@@ -194,6 +209,17 @@
         "Yeni kümeler, sektörler ve geçitler",
         "Sektör başına kaynak alanları",
         "Bir modun kendi galaksisi de"
+      ]
+    },
+    "skies": {
+      "label": "Gökyüzleri",
+      "head": "Size ait bir gökyüzü",
+      "text": "Oyundaki bir gökyüzünden başlayın ve onu kendinizin yapın; oyundaki gibi ortadan ya da dışarıdan bakın.",
+      "list": [
+        "Taşınıp boyutlandırılabilen gezegenler, aylar, halkalar ve bulutsular",
+        "Resimlerden kendi gezegenleriniz ve kendi 3D modelleriniz",
+        "Güneşin rengi ve parlaklığı",
+        "Kendi kümeleriniz ve oyundakiler için"
       ]
     },
     "reports": {

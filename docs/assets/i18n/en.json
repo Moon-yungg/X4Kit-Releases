@@ -37,8 +37,12 @@
     "f.paint.text": "See a paint on the ship of your choice, with every change at once. Pick the pattern from pictures and its colour with a colour picker.",
     "f.stations.title": "Whole stations",
     "f.stations.text": "Construction plans shown as the station they build, every module at its place. Modules, build costs and the stations of each faction as forms.",
+    "f.pads.title": "Hangars and landing pads",
+    "f.pads.text": "Put landing pads on any ship, even a small one, or bring a hangar of your own as a 3D model. You see where ships come in, leave and fly along, and move those points right in the view.",
     "f.map.title": "The galaxy as a map",
     "f.map.text": "Clusters on their hex grid, coloured by owner, sunlight, economy or resources. Add clusters, sectors, gates and resource regions.",
+    "f.sky.title": "Skies of your own",
+    "f.sky.text": "The sky of every cluster in 3D: move, turn and resize planets, rings and nebulae, and set the colour of the sun. Add planets from your own pictures or 3D models, and give the result to any cluster.",
     "f.reports.title": "Reports",
     "f.reports.text": "How your ships and weapons compare with others of their class, what wares cost and bring, factions and sectors at a glance, and what an update of the game changed – and whether it touches your mod.",
     "f.clash.title": "Mods that get in each other’s way",
@@ -163,6 +167,17 @@
         "Paints of your own"
       ]
     },
+    "pads": {
+      "label": "Landing pads",
+      "head": "Hangars and landing pads",
+      "text": "See every way of a landing pad at once: where ships approach, where they leave and which path they fly.",
+      "list": [
+        "On any ship, even a small one",
+        "Approach, departure and flight path to drag",
+        "Your own hangar from a 3D model or Blender",
+        "A ship of your choice on it as a preview"
+      ]
+    },
     "blender": {
       "label": "Blender",
       "head": "Save in Blender, see it in X4Kit",
@@ -194,6 +209,17 @@
         "New clusters, sectors and gates",
         "Resource regions per sector",
         "A mod’s own galaxy, too"
+      ]
+    },
+    "skies": {
+      "label": "Skies",
+      "head": "A sky of your own",
+      "text": "Start from a sky of the game and make it yours, seen from the middle as in the game or from outside.",
+      "list": [
+        "Planets, moons, rings and nebulae to move and resize",
+        "Your own planets from pictures, and your own 3D models",
+        "Colour and brightness of the sun",
+        "For your own clusters and those of the game"
       ]
     },
     "reports": {

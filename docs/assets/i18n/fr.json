@@ -37,8 +37,12 @@
     "f.paint.text": "Voyez une peinture sur le vaisseau de votre choix, chaque modification aussitôt. Choisissez le motif parmi des images et sa couleur avec un sélecteur.",
     "f.stations.title": "Des stations entières",
     "f.stations.text": "Les plans de construction affichés comme la station qu’ils produisent, chaque module à sa place. Modules, coûts de construction et stations de chaque faction en formulaires.",
+    "f.pads.title": "Hangars et plateformes d’atterrissage",
+    "f.pads.text": "Posez des plateformes d’atterrissage sur n’importe quel vaisseau, même petit, ou importez votre propre hangar en modèle 3D. Vous voyez par où les vaisseaux arrivent, repartent et passent, et vous déplacez ces points directement dans la vue.",
     "f.map.title": "La galaxie sur une carte",
     "f.map.text": "Les clusters sur leur grille hexagonale, colorés selon le propriétaire, l’ensoleillement, l’économie ou les ressources. Ajoutez clusters, secteurs, portails et régions de ressources.",
+    "f.sky.title": "Vos propres ciels",
+    "f.sky.text": "Le ciel de chaque cluster en 3D : déplacez, tournez et redimensionnez planètes, anneaux et nébuleuses, et réglez la couleur du soleil. Ajoutez des planètes à partir de vos images ou des modèles 3D, et donnez le résultat au cluster de votre choix.",
     "f.reports.title": "Rapports",
     "f.reports.text": "Comment vos vaisseaux et armes se situent par rapport aux autres de leur classe, ce que les marchandises coûtent et rapportent, factions et secteurs en un coup d’œil, et ce qu’une mise à jour du jeu a changé – et si cela touche votre mod.",
     "f.clash.title": "Des mods qui se gênent",
@@ -163,6 +167,17 @@
         "Vos propres peintures"
       ]
     },
+    "pads": {
+      "label": "Plateformes",
+      "head": "Hangars et plateformes d’atterrissage",
+      "text": "Toutes les voies d’une plateforme d’un seul coup d’œil : où les vaisseaux approchent, d’où ils repartent et quelle trajectoire ils suivent.",
+      "list": [
+        "Sur n’importe quel vaisseau, même petit",
+        "Approche, départ et trajectoire à faire glisser",
+        "Votre hangar à partir d’un modèle 3D ou de Blender",
+        "Un vaisseau de votre choix posé dessus en aperçu"
+      ]
+    },
     "blender": {
       "label": "Blender",
       "head": "Enregistré dans Blender, visible dans X4Kit",
@@ -194,6 +209,17 @@
         "Nouveaux clusters, secteurs et portails",
         "Régions de ressources par secteur",
         "Même la galaxie propre à un mod"
+      ]
+    },
+    "skies": {
+      "label": "Ciels",
+      "head": "Un ciel bien à vous",
+      "text": "Partez d’un ciel du jeu et faites-en le vôtre, vu du centre comme dans le jeu ou de l’extérieur.",
+      "list": [
+        "Planètes, lunes, anneaux et nébuleuses à déplacer et redimensionner",
+        "Vos planètes à partir d’images et vos modèles 3D",
+        "Couleur et luminosité du soleil",
+        "Pour vos clusters et ceux du jeu"
       ]
     },
     "reports": {

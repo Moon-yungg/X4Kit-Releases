@@ -37,8 +37,12 @@
     "f.paint.text": "Vedi una verniciatura sulla nave che vuoi, con ogni modifica subito visibile. Scegli il motivo tra le immagini e il colore con un selettore.",
     "f.stations.title": "Stazioni intere",
     "f.stations.text": "I piani di costruzione mostrati come la stazione che ne nasce, con ogni modulo al suo posto. Moduli stazione, costi di costruzione e stazioni di ogni fazione si modificano campo per campo.",
+    "f.pads.title": "Hangar e piazzole di atterraggio",
+    "f.pads.text": "Metti piazzole di atterraggio su qualsiasi nave, anche piccola, o porta un hangar tuo come modello 3D. Vedi dove le navi arrivano, ripartono e passano, e sposti quei punti direttamente nella vista.",
     "f.map.title": "La galassia su una mappa",
     "f.map.text": "I cluster sulla loro griglia esagonale, colorati per proprietario, radiazione solare, economia o risorse. Aggiungi cluster, settori, portali e regioni di risorse.",
+    "f.sky.title": "Cieli tutti tuoi",
+    "f.sky.text": "Il cielo di ogni cluster in 3D: sposta, ruota e ridimensiona pianeti, anelli e nebulose e scegli il colore del sole. Aggiungi pianeti dalle tue immagini o modelli 3D e assegna il risultato al cluster che vuoi.",
     "f.reports.title": "Rapporti",
     "f.reports.text": "Come si collocano le tue navi e armi rispetto alle altre della loro classe, quanto costano e rendono le merci, fazioni e settori a colpo d’occhio, e che cosa ha cambiato un aggiornamento del gioco – e se tocca la tua mod.",
     "f.clash.title": "Mod che si ostacolano",
@@ -163,6 +167,17 @@
         "Verniciature tue"
       ]
     },
+    "pads": {
+      "label": "Piazzole",
+      "head": "Hangar e piazzole di atterraggio",
+      "text": "Tutte le vie di una piazzola a colpo d’occhio: dove le navi si avvicinano, da dove ripartono e quale rotta seguono.",
+      "list": [
+        "Su qualsiasi nave, anche piccola",
+        "Avvicinamento, partenza e rotta di volo da trascinare",
+        "Il tuo hangar da un modello 3D o da Blender",
+        "Una nave a tua scelta sopra, come anteprima"
+      ]
+    },
     "blender": {
       "label": "Blender",
       "head": "Salvi in Blender, lo vedi in X4Kit",
@@ -194,6 +209,17 @@
         "Nuovi cluster, settori e portali",
         "Regioni di risorse per settore",
         "Anche la galassia propria di una mod"
+      ]
+    },
+    "skies": {
+      "label": "Cieli",
+      "head": "Un cielo tutto tuo",
+      "text": "Parti da un cielo del gioco e fallo tuo, visto dal centro come nel gioco oppure da fuori.",
+      "list": [
+        "Pianeti, lune, anelli e nebulose da spostare e ridimensionare",
+        "Pianeti tuoi da immagini e modelli 3D tuoi",
+        "Colore e luminosità del sole",
+        "Per i tuoi cluster e per quelli del gioco"
       ]
     },
     "reports": {

@@ -37,8 +37,12 @@
     "f.paint.text": "Veja uma pintura na nave que quiser, com cada mudança na hora. Escolha o padrão em imagens e a cor com um seletor.",
     "f.stations.title": "Estações inteiras",
     "f.stations.text": "Planos de construção exibidos como a estação que eles constroem, com cada módulo no seu lugar. Módulos, custos de construção e as estações de cada facção em formulários.",
+    "f.pads.title": "Hangares e plataformas de pouso",
+    "f.pads.text": "Coloque plataformas de pouso em qualquer nave, até nas pequenas, ou traga seu próprio hangar como modelo 3D. Você vê por onde as naves chegam, saem e passam, e move esses pontos direto na visualização.",
     "f.map.title": "A galáxia em um mapa",
     "f.map.text": "Clusters na sua grade hexagonal, coloridos por proprietário, luz do sol, economia ou recursos. Adicione clusters, setores, portais e regiões de recursos.",
+    "f.sky.title": "Seus próprios céus",
+    "f.sky.text": "O céu de cada cluster em 3D: mova, gire e redimensione planetas, anéis e nebulosas e escolha a cor do sol. Adicione planetas a partir das suas imagens ou modelos 3D e dê o resultado ao cluster que quiser.",
     "f.reports.title": "Relatórios",
     "f.reports.text": "Como suas naves e armas se comparam com outras da mesma classe, quanto as mercadorias custam e rendem, facções e setores num relance, e o que uma atualização do jogo mudou – e se isso afeta o seu mod.",
     "f.clash.title": "Mods que se atrapalham",
@@ -163,6 +167,17 @@
         "Pinturas próprias"
       ]
     },
+    "pads": {
+      "label": "Plataformas",
+      "head": "Hangares e plataformas de pouso",
+      "text": "Todos os caminhos de uma plataforma de uma só vez: por onde as naves se aproximam, por onde saem e que rota seguem.",
+      "list": [
+        "Em qualquer nave, até nas pequenas",
+        "Aproximação, partida e rota de voo para arrastar",
+        "Seu hangar a partir de um modelo 3D ou do Blender",
+        "Uma nave à sua escolha em cima, como prévia"
+      ]
+    },
     "blender": {
       "label": "Blender",
       "head": "Salve no Blender, veja no X4Kit",
@@ -194,6 +209,17 @@
         "Novos clusters, setores e portais",
         "Regiões de recursos por setor",
         "Também a galáxia própria de um mod"
+      ]
+    },
+    "skies": {
+      "label": "Céus",
+      "head": "Um céu só seu",
+      "text": "Comece com um céu do jogo e faça dele o seu, visto do centro como no jogo ou de fora.",
+      "list": [
+        "Planetas, luas, anéis e nebulosas para mover e redimensionar",
+        "Seus planetas a partir de imagens e seus modelos 3D",
+        "Cor e brilho do sol",
+        "Para os seus clusters e os do jogo"
       ]
     },
     "reports": {

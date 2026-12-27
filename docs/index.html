@@ -41,6 +41,8 @@
     <symbol id="i-walk" viewBox="0 0 24 24"><circle cx="13" cy="4" r="1.8"/><path d="M8 11l3-3 3 1 1 3 3 1 M12 9l-1 5 3 3v4 M11 14l-1 4-3 3"/></symbol>
     <symbol id="i-brush" viewBox="0 0 24 24"><path d="M5 3h14v8H5z M9 3v3 M13 3v4 M5 11v2h5v6a2 2 0 0 0 4 0v-6h5v-2"/></symbol>
     <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5"/></symbol>
+    <symbol id="i-planet" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M8 15c-3 2-5 3-5.500 2-.7-1.200 3-4.500 8-7.300s9.500-4.200 10.200-3c.5 1-1.300 2.800-4 4.800"/></symbol>
+    <symbol id="i-pad" viewBox="0 0 24 24"><path d="M12 3v9 M8.500 8.500L12 12l3.500-3.500 M4 15h16l-2 5H6z"/></symbol>
     <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 6l-5 6 5 6 M16 6l5 6-5 6 M13.5 4l-3 16"/></symbol>
     <symbol id="i-window" viewBox="0 0 24 24"><path d="M3 5h18v14H3z M3 9h18 M7 13h6 M7 16h4"/></symbol>
     <symbol id="i-ai" viewBox="0 0 24 24"><path d="M11 4l2 6 6 2-6 2-2 6-2-6-6-2 6-2z M19 3v4M17 5h4"/></symbol>
@@ -170,15 +172,39 @@
             <h3 data-i18n="f.stations.title">Whole stations</h3>
             <p data-i18n="f.stations.text">Construction plans shown as the station they build, every module at its place. Modules, build costs and the stations of each faction as forms.</p>
           </article>
-          <article class="card reveal">
-            <div class="icon"><span class="fluent-icon" aria-hidden="true"><svg><use href="#i-map"/></svg></span></div>
-            <h3 data-i18n="f.map.title">The galaxy as a map</h3>
-            <p data-i18n="f.map.text">Clusters on their hex grid, coloured by owner, sunlight, economy or resources. Add clusters, sectors, gates and resource regions.</p>
+          <article class="card wide reveal">
+            <div>
+              <div class="icon"><span class="fluent-icon" aria-hidden="true"><svg><use href="#i-pad"/></svg></span></div>
+              <h3 data-i18n="f.pads.title">Hangars and landing pads</h3>
+              <p data-i18n="f.pads.text">Put landing pads on any ship, even a small one, or bring a hangar of your own as a 3D model. You see where ships come in, leave and fly along, and move those points right in the view.</p>
+            </div>
+            <img src="assets/shots/pads.webp" alt="The landing pad of a carrier with the ways of every landing place" loading="lazy" width="2560" height="1440">
+          </article>
+          <article class="card wide reveal">
+            <div>
+              <div class="icon"><span class="fluent-icon" aria-hidden="true"><svg><use href="#i-map"/></svg></span></div>
+              <h3 data-i18n="f.map.title">The galaxy as a map</h3>
+              <p data-i18n="f.map.text">Clusters on their hex grid, coloured by owner, sunlight, economy or resources. Add clusters, sectors, gates and resource regions.</p>
+            </div>
+            <img src="assets/shots/map.webp" alt="The galaxy as a map, coloured by owner" loading="lazy" width="2560" height="1440">
           </article>
           <article class="card reveal">
             <div class="icon"><span class="fluent-icon" aria-hidden="true"><svg><use href="#i-warn"/></svg></span></div>
             <h3 data-i18n="f.clash.title">Mods that get in each other’s way</h3>
             <p data-i18n="f.clash.text">Two mods put a cluster in the same place? X4Kit tells you, marks it on the map and takes one of them out by your own mod. The others stay untouched.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon"><span class="fluent-icon" aria-hidden="true"><svg><use href="#i-jobs"/></svg></span></div>
+            <h3 data-i18n="f.jobs.title">Jobs</h3>
+            <p data-i18n="f.jobs.text">How many ships each faction keeps flying, which ones and what they do – with the ships every job can spawn and their share.</p>
+          </article>
+          <article class="card wide reveal">
+            <div>
+              <div class="icon"><span class="fluent-icon" aria-hidden="true"><svg><use href="#i-planet"/></svg></span></div>
+              <h3 data-i18n="f.sky.title">Skies of your own</h3>
+              <p data-i18n="f.sky.text">The sky of every cluster in 3D: move, turn and resize planets, rings and nebulae, and set the colour of the sun. Add planets from your own pictures or 3D models, and give the result to any cluster.</p>
+            </div>
+            <img src="assets/shots/sky.webp" alt="A sky with planets of its own beside a ringed one" loading="lazy" width="2560" height="1440">
           </article>
           <article class="card wide reveal">
             <div>
@@ -187,11 +213,6 @@
               <p data-i18n="f.reports.text">How your ships and weapons compare with others of their class, what wares cost and bring, factions and sectors at a glance, and what an update of the game changed – and whether it touches your mod.</p>
             </div>
             <img src="assets/shots/reports.webp" alt="Ships beside others of their class, as a chart and a table" loading="lazy" width="2560" height="1440">
-          </article>
-          <article class="card reveal">
-            <div class="icon"><span class="fluent-icon" aria-hidden="true"><svg><use href="#i-jobs"/></svg></span></div>
-            <h3 data-i18n="f.jobs.title">Jobs</h3>
-            <p data-i18n="f.jobs.text">How many ships each faction keeps flying, which ones and what they do – with the ships every job can spawn and their share.</p>
           </article>
           <article class="card reveal">
             <div class="icon"><span class="fluent-icon" aria-hidden="true"><svg><use href="#i-face"/></svg></span></div>

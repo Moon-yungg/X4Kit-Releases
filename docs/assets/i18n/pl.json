@@ -37,8 +37,12 @@
     "f.paint.text": "Zobacz malowanie na wybranym statku, a każdą zmianę od razu. Wzór wybierasz z obrazków, a kolor próbnikiem.",
     "f.stations.title": "Całe stacje",
     "f.stations.text": "Plany konstrukcyjne widoczne jako stacje, które z nich powstają, z każdym modułem na swoim miejscu. Moduły, koszty budowy i stacje poszczególnych frakcji w formularzach.",
+    "f.pads.title": "Hangary i lądowiska",
+    "f.pads.text": "Umieszczaj lądowiska na dowolnym statku, nawet małym, albo dodaj własny hangar jako model 3D. Widzisz, którędy statki przylatują, odlatują i przelatują, i przesuwasz te punkty wprost w widoku.",
     "f.map.title": "Galaktyka jako mapa",
     "f.map.text": "Klastry na sześciokątnej siatce, w kolorach według właściciela, światła słonecznego, ekonomii lub surowców. Dodawaj klastry, sektory, bramy i regiony surowców.",
+    "f.sky.title": "Własne nieba",
+    "f.sky.text": "Niebo każdego klastra w 3D: przesuwaj, obracaj i skaluj planety, pierścienie i mgławice oraz ustaw kolor słońca. Dodaj planety z własnych obrazów lub modele 3D i nadaj wynik dowolnemu klastrowi.",
     "f.reports.title": "Raporty",
     "f.reports.text": "Jak twoje statki i broń wypadają na tle innych w swojej klasie, ile towary kosztują i przynoszą, frakcje i sektory w skrócie oraz co zmieniła aktualizacja gry – i czy dotyczy to twojego moda.",
     "f.clash.title": "Mody, które sobie przeszkadzają",
@@ -163,6 +167,17 @@
         "Własne malowania"
       ]
     },
+    "pads": {
+      "label": "Lądowiska",
+      "head": "Hangary i lądowiska",
+      "text": "Wszystkie drogi lądowiska naraz: gdzie statki podchodzą, skąd odlatują i jakim torem lecą.",
+      "list": [
+        "Na dowolnym statku, nawet małym",
+        "Podejście, odlot i tor lotu do przeciągania",
+        "Własny hangar z modelu 3D lub z Blendera",
+        "Wybrany statek na lądowisku jako podgląd"
+      ]
+    },
     "blender": {
       "label": "Blender",
       "head": "Zapisujesz w Blenderze, widzisz w X4Kit",
@@ -194,6 +209,17 @@
         "Nowe klastry, sektory i bramy",
         "Regiony surowców w każdym sektorze",
         "Także własna galaktyka z moda"
+      ]
+    },
+    "skies": {
+      "label": "Nieba",
+      "head": "Twoje własne niebo",
+      "text": "Zacznij od nieba z gry i zrób z niego własne, widziane ze środka jak w grze albo z zewnątrz.",
+      "list": [
+        "Planety, księżyce, pierścienie i mgławice do przesuwania i skalowania",
+        "Własne planety z obrazów i własne modele 3D",
+        "Kolor i jasność słońca",
+        "Dla twoich klastrów i tych z gry"
       ]
     },
     "reports": {

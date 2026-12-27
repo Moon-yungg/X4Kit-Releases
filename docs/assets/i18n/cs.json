@@ -37,8 +37,12 @@
     "f.paint.text": "Podívejte se na lak na lodi podle vlastního výběru, každou změnu hned. Vzor vyberete z obrázků a barvu výběrem barev.",
     "f.stations.title": "Celé stanice",
     "f.stations.text": "Stavební plány zobrazené jako stanice, které podle nich vzniknou, každý modul na svém místě. Moduly, náklady na stavbu a stanice jednotlivých frakcí ve formulářích.",
+    "f.pads.title": "Hangáry a přistávací plochy",
+    "f.pads.text": "Umístěte přistávací plochy na jakoukoli loď, i na malou, nebo přidejte vlastní hangár jako 3D model. Vidíte, kudy lodě přilétají, odlétají a prolétají, a tyto body posouváte přímo v náhledu.",
     "f.map.title": "Galaxie jako mapa",
     "f.map.text": "Klastry v šestiúhelníkové mřížce, obarvené podle majitele, slunečního svitu, ekonomiky nebo surovin. Přidávejte klastry, sektory, brány a surovinové regiony.",
+    "f.sky.title": "Vlastní oblohy",
+    "f.sky.text": "Obloha každého klastru ve 3D: posouvejte, otáčejte a zvětšujte planety, prstence a mlhoviny a nastavte barvu slunce. Přidejte planety z vlastních obrázků nebo 3D modely a dejte výsledek kterémukoli klastru.",
     "f.reports.title": "Přehledy",
     "f.reports.text": "Jak si vaše lodě a zbraně stojí vedle ostatních ve své třídě, co zboží stojí a vynáší, frakce a sektory na první pohled a co změnila aktualizace hry – a zda se to týká vašeho modu.",
     "f.clash.title": "Mody, které si překážejí",
@@ -163,6 +167,17 @@
         "Vlastní laky"
       ]
     },
+    "pads": {
+      "label": "Přistávací plochy",
+      "head": "Hangáry a přistávací plochy",
+      "text": "Všechny cesty přistávací plochy najednou: kde se lodě přibližují, kudy odlétají a po jaké dráze letí.",
+      "list": [
+        "Na jakékoli lodi, i na malé",
+        "Přiblížení, odlet a letová dráha k přetažení",
+        "Vlastní hangár z 3D modelu nebo z Blenderu",
+        "Loď podle vašeho výběru na ploše jako náhled"
+      ]
+    },
     "blender": {
       "label": "Blender",
       "head": "Uložíte v Blenderu, vidíte v X4Kit",
@@ -194,6 +209,17 @@
         "Nové klastry, sektory a brány",
         "Surovinové regiony v každém sektoru",
         "I vlastní galaxie modu"
+      ]
+    },
+    "skies": {
+      "label": "Oblohy",
+      "head": "Vaše vlastní obloha",
+      "text": "Začněte oblohou ze hry a udělejte z ní vlastní, při pohledu ze středu jako ve hře nebo zvenčí.",
+      "list": [
+        "Planety, měsíce, prstence a mlhoviny k posouvání a zvětšování",
+        "Vlastní planety z obrázků a vlastní 3D modely",
+        "Barva a jas slunce",
+        "Pro vaše klastry i klastry ze hry"
       ]
     },
     "reports": {

@@ -37,8 +37,12 @@
     "f.paint.text": "Mira una pintura en la nave que elijas, con cada cambio al instante. Elige el patrón entre imágenes y su color con un selector.",
     "f.stations.title": "Estaciones enteras",
     "f.stations.text": "Los planes de construcción se ven como la estación que construyen, con cada módulo en su sitio. Módulos, costes de construcción y las estaciones de cada facción en formularios.",
+    "f.pads.title": "Hangares y plataformas de aterrizaje",
+    "f.pads.text": "Pon plataformas de aterrizaje en cualquier nave, incluso en una pequeña, o trae tu propio hangar como modelo 3D. Ves por dónde llegan, salen y pasan las naves, y mueves esos puntos directamente en la vista.",
     "f.map.title": "La galaxia en un mapa",
     "f.map.text": "Los cúmulos en su cuadrícula hexagonal, coloreados por propietario, luz solar, economía o recursos. Añade cúmulos, sectores, puertas y regiones de recursos.",
+    "f.sky.title": "Tus propios cielos",
+    "f.sky.text": "El cielo de cada cúmulo en 3D: mueve, gira y cambia el tamaño de planetas, anillos y nebulosas, y elige el color del sol. Añade planetas a partir de tus imágenes o modelos 3D y dale el resultado al cúmulo que quieras.",
     "f.reports.title": "Informes",
     "f.reports.text": "Cómo quedan tus naves y armas frente a otras de su clase, qué cuestan y qué rinden las mercancías, facciones y sectores de un vistazo, y qué cambió una actualización del juego – y si afecta a tu mod.",
     "f.clash.title": "Mods que se estorban",
@@ -163,6 +167,17 @@
         "Pinturas propias"
       ]
     },
+    "pads": {
+      "label": "Plataformas",
+      "head": "Hangares y plataformas de aterrizaje",
+      "text": "Todos los caminos de una plataforma de un vistazo: por dónde se acercan las naves, por dónde salen y qué ruta siguen.",
+      "list": [
+        "En cualquier nave, incluso en una pequeña",
+        "Aproximación, salida y ruta de vuelo para arrastrar",
+        "Tu propio hangar desde un modelo 3D o Blender",
+        "Una nave a tu elección encima como vista previa"
+      ]
+    },
     "blender": {
       "label": "Blender",
       "head": "Guardas en Blender, lo ves en X4Kit",
@@ -194,6 +209,17 @@
         "Cúmulos, sectores y puertas nuevos",
         "Regiones de recursos por sector",
         "También la galaxia propia de un mod"
+      ]
+    },
+    "skies": {
+      "label": "Cielos",
+      "head": "Un cielo propio",
+      "text": "Parte de un cielo del juego y hazlo tuyo, visto desde el centro como en el juego o desde fuera.",
+      "list": [
+        "Planetas, lunas, anillos y nebulosas para mover y cambiar de tamaño",
+        "Tus planetas a partir de imágenes y tus modelos 3D",
+        "Color y brillo del sol",
+        "Para tus cúmulos y para los del juego"
       ]
     },
     "reports": {
