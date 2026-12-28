@@ -49,6 +49,10 @@
     "f.reports.text": "Cómo quedan tus naves y armas frente a otras de su clase, qué cuestan y qué rinden las mercancías, facciones y sectores de un vistazo, y qué cambió una actualización del juego – y si afecta a tu mod.",
     "f.clash.title": "Mods que se estorban",
     "f.clash.text": "¿Dos mods ponen un cúmulo en el mismo lugar? X4Kit te lo dice, lo marca en el mapa y quita uno de ellos mediante tu propio mod. Los demás quedan intactos.",
+    "f.view3d.title": "El universo en 3D",
+    "f.view3d.text": "Toda la galaxia, cada cúmulo y cada sector como una escena para girar y acercar: puertas, estaciones, superautopistas y campos de recursos donde están de verdad.",
+    "f.ways.title": "Superautopistas",
+    "f.ways.text": "Curva las superautopistas punto por punto, añade las tuyas y elige o importa las puertas y los aceleradores de sus extremos.",
     "f.jobs.title": "Trabajos",
     "f.jobs.text": "Cuántas naves mantiene en vuelo cada facción, cuáles y qué hacen, con las naves que puede generar cada trabajo y su proporción.",
     "f.npcs.title": "NPC y tu propia cara",
@@ -213,6 +217,17 @@
         "También la galaxia propia de un mod"
       ]
     },
+    "view3d": {
+      "label": "Galaxia en 3D",
+      "head": "Sobrevuela toda la galaxia",
+      "text": "Convierte el mapa en un paisaje. Un doble clic te lleva a un cúmulo y de ahí a un sector.",
+      "list": [
+        "La altura muestra recursos, estaciones, luz solar, economía o seguridad",
+        "Cúmulos y sectores en 3D, también con cambios sin guardar",
+        "Las estaciones del inicio como símbolos en el mapa plano",
+        "Una búsqueda que te lleva allí"
+      ]
+    },
     "sectors": {
       "label": "Editor de sectores",
       "head": "Diseña un sector a mano",
@@ -222,6 +237,17 @@
         "Cada campo contiene los recursos que marques",
         "Nuevos portales, estaciones y campos con un clic",
         "Todo lo del juego se puede restaurar"
+      ]
+    },
+    "ways": {
+      "label": "Superautopistas",
+      "head": "Traza las vías entre sectores",
+      "text": "Arrastra los puntos de una superautopista y ambos sentidos la siguen.",
+      "list": [
+        "Puntos para arrastrar, añadir y eliminar, también en altura",
+        "Nuevas superautopistas entre dos sectores",
+        "Otro aspecto para la entrada y la salida",
+        "Tus propias puertas y aceleradores como modelos 3D"
       ]
     },
     "skies": {

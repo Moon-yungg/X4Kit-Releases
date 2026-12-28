@@ -49,6 +49,10 @@
     "f.reports.text": "Comment vos vaisseaux et armes se situent par rapport aux autres de leur classe, ce que les marchandises coûtent et rapportent, factions et secteurs en un coup d’œil, et ce qu’une mise à jour du jeu a changé – et si cela touche votre mod.",
     "f.clash.title": "Des mods qui se gênent",
     "f.clash.text": "Deux mods placent un cluster au même endroit ? X4Kit vous le dit, le marque sur la carte et en retire un par votre propre mod. Les autres restent intacts.",
+    "f.view3d.title": "L’univers en 3D",
+    "f.view3d.text": "Toute la galaxie, chaque cluster et chaque secteur comme une scène à tourner et à zoomer : portails, stations, super-autoroutes et champs de ressources à leur vraie place.",
+    "f.ways.title": "Super-autoroutes",
+    "f.ways.text": "Courbez les super-autoroutes point par point, ajoutez les vôtres, et choisissez ou importez les portails et accélérateurs à leurs extrémités.",
     "f.jobs.title": "Jobs",
     "f.jobs.text": "Combien de vaisseaux chaque faction fait voler, lesquels et ce qu’ils font – avec les vaisseaux que chaque job peut faire apparaître et leur part.",
     "f.npcs.title": "Des PNJ et votre propre visage",
@@ -213,6 +217,17 @@
         "Même la galaxie propre à un mod"
       ]
     },
+    "view3d": {
+      "label": "Galaxie en 3D",
+      "head": "Survolez toute la galaxie",
+      "text": "Transformez la carte en paysage. Un double-clic vous mène dans un cluster, puis dans un secteur.",
+      "list": [
+        "La hauteur montre ressources, stations, ensoleillement, économie ou sécurité",
+        "Clusters et secteurs en 3D, même avec des changements non enregistrés",
+        "Les stations du départ en symboles sur la carte à plat",
+        "Une recherche qui vous y emmène"
+      ]
+    },
     "sectors": {
       "label": "Éditeur de secteur",
       "head": "Aménagez un secteur à la main",
@@ -222,6 +237,17 @@
         "Chaque champ contient les ressources que vous cochez",
         "Nouveaux portails, stations et champs en un clic",
         "Tout ce qui vient du jeu peut être rétabli"
+      ]
+    },
+    "ways": {
+      "label": "Super-autoroutes",
+      "head": "Tracez les routes entre les secteurs",
+      "text": "Déplacez les points d’une super-autoroute : les deux sens suivent.",
+      "list": [
+        "Points à déplacer, ajouter et supprimer, en hauteur aussi",
+        "Nouvelles super-autoroutes entre deux secteurs",
+        "Une autre apparence pour l’entrée et la sortie",
+        "Vos propres portails et accélérateurs en modèles 3D"
       ]
     },
     "skies": {

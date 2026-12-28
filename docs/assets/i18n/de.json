@@ -49,6 +49,10 @@
     "f.reports.text": "Wie deine Schiffe und Waffen neben anderen ihrer Klasse stehen, was Waren kosten und einbringen, Fraktionen und Sektoren im Überblick, und was ein Spiel-Update geändert hat – und ob es deine Mod betrifft.",
     "f.clash.title": "Mods, die sich in die Quere kommen",
     "f.clash.text": "Zwei Mods setzen einen Cluster an denselben Platz? X4Kit sagt es dir, markiert ihn auf der Karte und nimmt über deine eigene Mod einen davon heraus. Die anderen bleiben unberührt.",
+    "f.view3d.title": "Das Universum in 3D",
+    "f.view3d.text": "Die ganze Galaxie, jeder Cluster und jeder Sektor als Szene zum Drehen und Zoomen: Tore, Stationen, Superhighways und Rohstofffelder da, wo sie wirklich sind.",
+    "f.ways.title": "Superhighways",
+    "f.ways.text": "Bieg Superhighways Punkt für Punkt, leg eigene an und wähl oder importier die Tore und Beschleuniger an ihren Enden.",
     "f.jobs.title": "Jobs",
     "f.jobs.text": "Wie viele Schiffe jede Fraktion fliegen lässt, welche und was sie tun – mit den Schiffen, die jeder Job schicken kann, und ihrem Anteil.",
     "f.npcs.title": "NPCs und dein eigenes Gesicht",
@@ -213,6 +217,17 @@
         "Auch die eigene Galaxie einer Mod"
       ]
     },
+    "view3d": {
+      "label": "Galaxie in 3D",
+      "head": "Flieg über die ganze Galaxie",
+      "text": "Mach aus der Karte eine Landschaft. Ein Doppelklick bringt dich in einen Cluster und weiter in einen Sektor.",
+      "list": [
+        "Die Höhe zeigt Rohstoffe, Stationen, Sonnenlicht, Wirtschaft oder Sicherheit",
+        "Cluster und Sektoren in 3D, auch mit ungespeicherten Änderungen",
+        "Die Stationen zu Beginn als Symbole auf der flachen Karte",
+        "Eine Suche, die dich hinbringt"
+      ]
+    },
     "sectors": {
       "label": "Sektor-Editor",
       "head": "Gestalte einen Sektor von Hand",
@@ -222,6 +237,17 @@
         "In jedem Feld steckt, was du anhakst",
         "Neue Tore, Stationen und Felder mit einem Klick",
         "Alles vom Spiel lässt sich wiederherstellen"
+      ]
+    },
+    "ways": {
+      "label": "Superhighways",
+      "head": "Leg die Straßen zwischen Sektoren",
+      "text": "Zieh die Punkte eines Superhighways, und beide Richtungen folgen.",
+      "list": [
+        "Punkte ziehen, einfügen und löschen, auch in der Höhe",
+        "Neue Superhighways zwischen zwei Sektoren",
+        "Ein anderes Aussehen für Einfahrt und Ausfahrt",
+        "Eigene Tore und Beschleuniger als 3D-Modelle"
       ]
     },
     "skies": {

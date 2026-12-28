@@ -49,6 +49,10 @@
     "f.reports.text": "Come si collocano le tue navi e armi rispetto alle altre della loro classe, quanto costano e rendono le merci, fazioni e settori a colpo d’occhio, e che cosa ha cambiato un aggiornamento del gioco – e se tocca la tua mod.",
     "f.clash.title": "Mod che si ostacolano",
     "f.clash.text": "Due mod mettono un cluster nello stesso punto? X4Kit te lo dice, lo segna sulla mappa e ne toglie uno tramite la tua mod. Le altre restano intatte.",
+    "f.view3d.title": "L’universo in 3D",
+    "f.view3d.text": "Tutta la galassia, ogni cluster e ogni settore come una scena da ruotare e ingrandire: portali, stazioni, superautostrade e campi di risorse dove sono davvero.",
+    "f.ways.title": "Superautostrade",
+    "f.ways.text": "Curva le superautostrade punto per punto, aggiungine di tue e scegli o importa i portali e gli acceleratori alle estremità.",
     "f.jobs.title": "Incarichi",
     "f.jobs.text": "Quante navi tiene in volo ogni fazione, quali sono e che cosa fanno, con le navi che ogni incarico può generare e la loro quota.",
     "f.npcs.title": "PNG e il tuo volto",
@@ -213,6 +217,17 @@
         "Anche la galassia propria di una mod"
       ]
     },
+    "view3d": {
+      "label": "Galassia in 3D",
+      "head": "Sorvola tutta la galassia",
+      "text": "Trasforma la mappa in un paesaggio. Un doppio clic ti porta in un cluster e poi in un settore.",
+      "list": [
+        "L’altezza mostra risorse, stazioni, luce solare, economia o sicurezza",
+        "Cluster e settori in 3D, anche con modifiche non salvate",
+        "Le stazioni dell’inizio come simboli sulla mappa piatta",
+        "Una ricerca che ti porta lì"
+      ]
+    },
     "sectors": {
       "label": "Editor dei settori",
       "head": "Disegna un settore a mano",
@@ -222,6 +237,17 @@
         "Ogni campo contiene le risorse che spunti",
         "Nuovi portali, stazioni e campi con un clic",
         "Tutto ciò che è del gioco si può ripristinare"
+      ]
+    },
+    "ways": {
+      "label": "Superautostrade",
+      "head": "Traccia le strade tra i settori",
+      "text": "Trascina i punti di una superautostrada: entrambe le direzioni seguono.",
+      "list": [
+        "Punti da trascinare, aggiungere ed eliminare, anche in altezza",
+        "Nuove superautostrade tra due settori",
+        "Un altro aspetto per ingresso e uscita",
+        "I tuoi portali e acceleratori come modelli 3D"
       ]
     },
     "skies": {

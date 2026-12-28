@@ -49,6 +49,10 @@
     "f.reports.text": "Jak si vaše lodě a zbraně stojí vedle ostatních ve své třídě, co zboží stojí a vynáší, frakce a sektory na první pohled a co změnila aktualizace hry – a zda se to týká vašeho modu.",
     "f.clash.title": "Mody, které si překážejí",
     "f.clash.text": "Dva mody umístí klastr na stejné místo? X4Kit vám to řekne, označí ho na mapě a jeden z nich odebere vaším vlastním modem. Ostatní zůstanou nedotčené.",
+    "f.view3d.title": "Vesmír ve 3D",
+    "f.view3d.text": "Celá galaxie, každý klastr a každý sektor jako scéna k otáčení a přibližování: brány, stanice, superdálnice a pole surovin tam, kde opravdu jsou.",
+    "f.ways.title": "Superdálnice",
+    "f.ways.text": "Ohýbejte superdálnice bod po bodu, přidávejte vlastní a vybírejte nebo importujte brány a akcelerátory na jejich koncích.",
     "f.jobs.title": "Úlohy",
     "f.jobs.text": "Kolik lodí každá frakce udržuje ve vesmíru, jaké to jsou a co dělají – včetně lodí, které může úloha vyslat, a jejich podílu.",
     "f.npcs.title": "NPC a vaše vlastní tvář",
@@ -213,6 +217,17 @@
         "I vlastní galaxie modu"
       ]
     },
+    "view3d": {
+      "label": "Galaxie ve 3D",
+      "head": "Přeleťte celou galaxii",
+      "text": "Proměňte mapu v krajinu. Dvojklik vás vezme do klastru a dál do sektoru.",
+      "list": [
+        "Výška ukazuje suroviny, stanice, sluneční svit, ekonomiku nebo bezpečnost",
+        "Klastry a sektory ve 3D, i s neuloženými změnami",
+        "Stanice na začátku hry jako symboly na ploché mapě",
+        "Hledání, které vás tam dovede"
+      ]
+    },
     "sectors": {
       "label": "Editor sektorů",
       "head": "Uspořádejte sektor ručně",
@@ -222,6 +237,17 @@
         "Každé pole obsahuje suroviny, které zaškrtnete",
         "Nové brány, stanice a pole jedním kliknutím",
         "Vše ze hry lze vrátit zpět"
+      ]
+    },
+    "ways": {
+      "label": "Superdálnice",
+      "head": "Veďte cesty mezi sektory",
+      "text": "Přetáhněte body superdálnice a oba směry je následují.",
+      "list": [
+        "Body lze táhnout, přidávat i mazat, také do výšky",
+        "Nové superdálnice mezi dvěma sektory",
+        "Jiný vzhled vjezdu a výjezdu",
+        "Vlastní brány a akcelerátory jako 3D modely"
       ]
     },
     "skies": {

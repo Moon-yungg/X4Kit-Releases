@@ -49,6 +49,10 @@
     "f.reports.text": "Como suas naves e armas se comparam com outras da mesma classe, quanto as mercadorias custam e rendem, facções e setores num relance, e o que uma atualização do jogo mudou – e se isso afeta o seu mod.",
     "f.clash.title": "Mods que se atrapalham",
     "f.clash.text": "Dois mods colocam um cluster no mesmo lugar? O X4Kit avisa, marca no mapa e tira um deles pelo seu próprio mod. Os outros ficam intactos.",
+    "f.view3d.title": "O universo em 3D",
+    "f.view3d.text": "A galáxia inteira, cada cluster e cada setor como uma cena para girar e aproximar: portais, estações, supervias e campos de recursos onde realmente estão.",
+    "f.ways.title": "Supervias",
+    "f.ways.text": "Curve as supervias ponto a ponto, adicione as suas e escolha ou importe os portais e aceleradores nas pontas.",
     "f.jobs.title": "Jobs",
     "f.jobs.text": "Quantas naves cada facção mantém em voo, quais são e o que elas fazem – com as naves que cada job pode gerar e a proporção de cada uma.",
     "f.npcs.title": "NPCs e o seu próprio rosto",
@@ -213,6 +217,17 @@
         "Também a galáxia própria de um mod"
       ]
     },
+    "view3d": {
+      "label": "Galáxia em 3D",
+      "head": "Sobrevoe a galáxia inteira",
+      "text": "Transforme o mapa em uma paisagem. Um duplo clique leva você a um cluster e depois a um setor.",
+      "list": [
+        "A altura mostra recursos, estações, luz solar, economia ou segurança",
+        "Clusters e setores em 3D, também com mudanças não salvas",
+        "As estações do início como símbolos no mapa plano",
+        "Uma busca que leva você até lá"
+      ]
+    },
     "sectors": {
       "label": "Editor de setores",
       "head": "Monte um setor à mão",
@@ -222,6 +237,17 @@
         "Cada campo contém os recursos que você marcar",
         "Novos portais, estações e campos com um clique",
         "Tudo o que é do jogo pode ser restaurado"
+      ]
+    },
+    "ways": {
+      "label": "Supervias",
+      "head": "Trace os caminhos entre setores",
+      "text": "Arraste os pontos de uma supervia e os dois sentidos acompanham.",
+      "list": [
+        "Pontos para arrastar, adicionar e excluir, também na altura",
+        "Novas supervias entre dois setores",
+        "Outra aparência para entrada e saída",
+        "Seus próprios portais e aceleradores como modelos 3D"
       ]
     },
     "skies": {

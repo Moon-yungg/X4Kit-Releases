@@ -49,6 +49,10 @@
     "f.reports.text": "Gemileriniz ve silahlarınız sınıfındaki diğerlerinin yanında nasıl duruyor, mallar kaça mal olup ne getiriyor, bir bakışta gruplar ve sektörler, ve bir oyun güncellemesi neyi değiştirdi – modunuzu etkiliyor mu.",
     "f.clash.title": "Birbirinin yoluna çıkan modlar",
     "f.clash.text": "İki mod aynı yere küme mi koyuyor? X4Kit bunu söyler, haritada işaretler ve birini kendi modunuzla çıkarır. Diğerlerine dokunulmaz.",
+    "f.view3d.title": "3D evren",
+    "f.view3d.text": "Tüm galaksi, her küme ve her sektör döndürüp yakınlaştırabileceğiniz bir sahne: geçitler, istasyonlar, süperotoyollar ve kaynak alanları gerçek yerlerinde.",
+    "f.ways.title": "Süperotoyollar",
+    "f.ways.text": "Süperotoyolları nokta nokta bükün, kendinizinkileri ekleyin, uçlarındaki geçit ve hızlandırıcıları seçin ya da içe aktarın.",
     "f.jobs.title": "İşler",
     "f.jobs.text": "Her fraksiyonun kaç gemi uçurduğu, bunların hangileri olduğu ve ne yaptıkları – her işin ortaya çıkarabildiği gemiler ve paylarıyla birlikte.",
     "f.npcs.title": "NPC'ler ve kendi yüzünüz",
@@ -213,6 +217,17 @@
         "Bir modun kendi galaksisi de"
       ]
     },
+    "view3d": {
+      "label": "3D galaksi",
+      "head": "Tüm galaksinin üzerinden uçun",
+      "text": "Haritayı bir manzaraya çevirin. Çift tıklama sizi bir kümeye, oradan da bir sektöre götürür.",
+      "list": [
+        "Yükseklik kaynakları, istasyonları, güneş ışığını, ekonomiyi ya da güvenliği gösterir",
+        "Kaydedilmemiş değişikliklerle bile 3D kümeler ve sektörler",
+        "Başlangıçtaki istasyonlar düz haritada simge olarak",
+        "Sizi oraya götüren arama"
+      ]
+    },
     "sectors": {
       "label": "Sektör düzenleyici",
       "head": "Bir sektörü elle düzenleyin",
@@ -222,6 +237,17 @@
         "Her alan işaretlediğiniz kaynakları içerir",
         "Tek tıkla yeni geçitler, istasyonlar ve alanlar",
         "Oyuna ait her şey geri getirilebilir"
+      ]
+    },
+    "ways": {
+      "label": "Süperotoyollar",
+      "head": "Sektörler arasına yollar döşeyin",
+      "text": "Bir süperotoyolun noktalarını sürükleyin, iki yön de onu izler.",
+      "list": [
+        "Yükseklikte de sürüklenen, eklenen ve silinen noktalar",
+        "İki sektör arasında yeni süperotoyollar",
+        "Giriş ve çıkış için başka bir görünüm",
+        "3D model olarak kendi geçit ve hızlandırıcılarınız"
       ]
     },
     "skies": {

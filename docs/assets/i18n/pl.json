@@ -49,6 +49,10 @@
     "f.reports.text": "Jak twoje statki i broń wypadają na tle innych w swojej klasie, ile towary kosztują i przynoszą, frakcje i sektory w skrócie oraz co zmieniła aktualizacja gry – i czy dotyczy to twojego moda.",
     "f.clash.title": "Mody, które sobie przeszkadzają",
     "f.clash.text": "Dwa mody umieszczają klaster w tym samym miejscu? X4Kit powie ci o tym, zaznaczy go na mapie i usunie jeden z nich przez twój własny mod. Pozostałe zostają nietknięte.",
+    "f.view3d.title": "Wszechświat w 3D",
+    "f.view3d.text": "Cała galaktyka, każdy klaster i każdy sektor jako scena do obracania i przybliżania: bramy, stacje, superautostrady i pola surowców tam, gdzie są naprawdę.",
+    "f.ways.title": "Superautostrady",
+    "f.ways.text": "Wyginaj superautostrady punkt po punkcie, dodawaj własne i wybieraj lub importuj bramy i akceleratory na ich końcach.",
     "f.jobs.title": "Zlecenia",
     "f.jobs.text": "Ile statków utrzymuje w locie każda frakcja, jakie to statki i co robią – wraz ze statkami, które może wysłać każde zlecenie, i ich udziałem.",
     "f.npcs.title": "NPC i twoja własna twarz",
@@ -213,6 +217,17 @@
         "Także własna galaktyka z moda"
       ]
     },
+    "view3d": {
+      "label": "Galaktyka w 3D",
+      "head": "Przeleć nad całą galaktyką",
+      "text": "Zamień mapę w krajobraz. Dwuklik zabierze cię do klastra, a dalej do sektora.",
+      "list": [
+        "Wysokość pokazuje surowce, stacje, światło słoneczne, gospodarkę lub bezpieczeństwo",
+        "Klastry i sektory w 3D, także z niezapisanymi zmianami",
+        "Stacje z początku gry jako symbole na płaskiej mapie",
+        "Wyszukiwanie, które cię tam zabierze"
+      ]
+    },
     "sectors": {
       "label": "Edytor sektorów",
       "head": "Ułóż sektor ręcznie",
@@ -222,6 +237,17 @@
         "Każde pole zawiera zaznaczone surowce",
         "Nowe wrota, stacje i pola jednym kliknięciem",
         "Wszystko z gry można przywrócić"
+      ]
+    },
+    "ways": {
+      "label": "Superautostrady",
+      "head": "Wytycz drogi między sektorami",
+      "text": "Przeciągnij punkty superautostrady, a oba kierunki podążą za nimi.",
+      "list": [
+        "Punkty do przeciągania, dodawania i usuwania, także w pionie",
+        "Nowe superautostrady między dwoma sektorami",
+        "Inny wygląd wjazdu i wyjazdu",
+        "Własne bramy i akceleratory jako modele 3D"
       ]
     },
     "skies": {
