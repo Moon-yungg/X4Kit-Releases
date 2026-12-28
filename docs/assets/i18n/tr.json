@@ -47,6 +47,8 @@
     "f.sky.text": "Her kümenin gökyüzü 3D olarak: gezegenleri, halkaları ve bulutsuları taşıyın, döndürün, boyutlandırın ve güneşin rengini ayarlayın. Kendi resimlerinizden gezegenler veya 3D modeller ekleyin ve sonucu istediğiniz kümeye verin.",
     "f.reports.title": "Raporlar",
     "f.reports.text": "Gemileriniz ve silahlarınız sınıfındaki diğerlerinin yanında nasıl duruyor, mallar kaça mal olup ne getiriyor, bir bakışta gruplar ve sektörler, ve bir oyun güncellemesi neyi değiştirdi – modunuzu etkiliyor mu.",
+    "f.faction.title": "Yeni fraksiyonlar",
+    "f.faction.text": "İstasyonları, gemileri, işleri ve ilişkileriyle tek seferde kendi fraksiyonunuz. Oyundan birini şablon alın ve ana sektörlerini seçin.",
     "f.clash.title": "Birbirinin yoluna çıkan modlar",
     "f.clash.text": "İki mod aynı yere küme mi koyuyor? X4Kit bunu söyler, haritada işaretler ve birini kendi modunuzla çıkarır. Diğerlerine dokunulmaz.",
     "f.view3d.title": "3D evren",
@@ -292,6 +294,17 @@
         "Fraksiyona, türe ve boyuta göre gemi seçimi",
         "Emirler ve ayarları",
         "Her geminin payı"
+      ]
+    },
+    "factions": {
+      "label": "Yeni fraksiyon",
+      "head": "Kendi fraksiyonunuzu kurun",
+      "text": "Ad, renk, şablon ve ana sektörler: X4Kit bir fraksiyonun ihtiyaç duyduğu her şeyi yazar.",
+      "list": [
+        "Sektör başına önerilen istasyonlar: taşıyın, çıkarın ya da ekleyin",
+        "Şablona göre istediğiniz kadar gemi, fabrika ve iş",
+        "İlişkiler, lisanslar ve kendine ait bir mantık",
+        "Silindiğinde her şeyini de götürür"
       ]
     },
     "faces": {

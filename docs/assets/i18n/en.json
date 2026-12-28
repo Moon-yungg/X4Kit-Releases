@@ -47,6 +47,8 @@
     "f.sky.text": "The sky of every cluster in 3D: move, turn and resize planets, rings and nebulae, and set the colour of the sun. Add planets from your own pictures or 3D models, and give the result to any cluster.",
     "f.reports.title": "Reports",
     "f.reports.text": "How your ships and weapons compare with others of their class, what wares cost and bring, factions and sectors at a glance, and what an update of the game changed – and whether it touches your mod.",
+    "f.faction.title": "New factions",
+    "f.faction.text": "A faction of your own with stations, ships, jobs and relations in one go. Take one of the game’s as the template and choose its home sectors.",
     "f.clash.title": "Mods that get in each other’s way",
     "f.clash.text": "Two mods put a cluster in the same place? X4Kit tells you, marks it on the map and takes one of them out by your own mod. The others stay untouched.",
     "f.view3d.title": "The universe in 3D",
@@ -292,6 +294,17 @@
         "Ship selection by faction, kind and size",
         "Orders and their settings",
         "The share of every ship"
+      ]
+    },
+    "factions": {
+      "label": "New faction",
+      "head": "Found a faction of your own",
+      "text": "A name, a colour, a template and home sectors: X4Kit writes everything a faction needs.",
+      "list": [
+        "Stations suggested per sector, yours to move, leave out or add",
+        "Ships, factories and jobs after the template, as many as you like",
+        "Relations, licences and a logic of its own",
+        "Deleted, it takes everything along"
       ]
     },
     "faces": {

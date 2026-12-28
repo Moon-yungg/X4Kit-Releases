@@ -47,6 +47,8 @@
     "f.sky.text": "Il cielo di ogni cluster in 3D: sposta, ruota e ridimensiona pianeti, anelli e nebulose e scegli il colore del sole. Aggiungi pianeti dalle tue immagini o modelli 3D e assegna il risultato al cluster che vuoi.",
     "f.reports.title": "Rapporti",
     "f.reports.text": "Come si collocano le tue navi e armi rispetto alle altre della loro classe, quanto costano e rendono le merci, fazioni e settori a colpo d’occhio, e che cosa ha cambiato un aggiornamento del gioco – e se tocca la tua mod.",
+    "f.faction.title": "Nuove fazioni",
+    "f.faction.text": "Una fazione tutta tua con stazioni, navi, incarichi e relazioni in un colpo solo. Prendine una del gioco come modello e scegli i suoi settori natali.",
     "f.clash.title": "Mod che si ostacolano",
     "f.clash.text": "Due mod mettono un cluster nello stesso punto? X4Kit te lo dice, lo segna sulla mappa e ne toglie uno tramite la tua mod. Le altre restano intatte.",
     "f.view3d.title": "L’universo in 3D",
@@ -292,6 +294,17 @@
         "Selezione delle navi per fazione, tipo e dimensione",
         "Gli ordini e le loro impostazioni",
         "La quota di ogni nave"
+      ]
+    },
+    "factions": {
+      "label": "Nuova fazione",
+      "head": "Fonda la tua fazione",
+      "text": "Nome, colore, modello e settori natali: X4Kit scrive tutto ciò che serve a una fazione.",
+      "list": [
+        "Stazioni suggerite per settore, da spostare, togliere o aggiungere",
+        "Navi, fabbriche e incarichi secondo il modello, quanti ne vuoi",
+        "Relazioni, licenze e una logica propria",
+        "Eliminata, porta via tutto con sé"
       ]
     },
     "faces": {

@@ -47,6 +47,8 @@
     "f.sky.text": "Obloha každého klastru ve 3D: posouvejte, otáčejte a zvětšujte planety, prstence a mlhoviny a nastavte barvu slunce. Přidejte planety z vlastních obrázků nebo 3D modely a dejte výsledek kterémukoli klastru.",
     "f.reports.title": "Přehledy",
     "f.reports.text": "Jak si vaše lodě a zbraně stojí vedle ostatních ve své třídě, co zboží stojí a vynáší, frakce a sektory na první pohled a co změnila aktualizace hry – a zda se to týká vašeho modu.",
+    "f.faction.title": "Nové frakce",
+    "f.faction.text": "Vlastní frakce se stanicemi, loděmi, úlohami a vztahy najednou. Vezměte jednu ze hry jako šablonu a vyberte její domovské sektory.",
     "f.clash.title": "Mody, které si překážejí",
     "f.clash.text": "Dva mody umístí klastr na stejné místo? X4Kit vám to řekne, označí ho na mapě a jeden z nich odebere vaším vlastním modem. Ostatní zůstanou nedotčené.",
     "f.view3d.title": "Vesmír ve 3D",
@@ -292,6 +294,17 @@
         "Výběr lodí podle frakce, druhu a velikosti",
         "Rozkazy a jejich nastavení",
         "Podíl každé lodi"
+      ]
+    },
+    "factions": {
+      "label": "Nová frakce",
+      "head": "Založte vlastní frakci",
+      "text": "Jméno, barva, šablona a domovské sektory: X4Kit zapíše vše, co frakce potřebuje.",
+      "list": [
+        "Navržené stanice v sektorech: přesuňte, vynechte nebo přidejte",
+        "Lodě, továrny a úlohy podle šablony, kolik chcete",
+        "Vztahy, licence a vlastní logika",
+        "Smazaná vezme vše s sebou"
       ]
     },
     "faces": {

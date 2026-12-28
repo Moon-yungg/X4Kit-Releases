@@ -47,6 +47,8 @@
     "f.sky.text": "Le ciel de chaque cluster en 3D : déplacez, tournez et redimensionnez planètes, anneaux et nébuleuses, et réglez la couleur du soleil. Ajoutez des planètes à partir de vos images ou des modèles 3D, et donnez le résultat au cluster de votre choix.",
     "f.reports.title": "Rapports",
     "f.reports.text": "Comment vos vaisseaux et armes se situent par rapport aux autres de leur classe, ce que les marchandises coûtent et rapportent, factions et secteurs en un coup d’œil, et ce qu’une mise à jour du jeu a changé – et si cela touche votre mod.",
+    "f.faction.title": "Nouvelles factions",
+    "f.faction.text": "Votre propre faction avec stations, vaisseaux, jobs et relations d’un seul coup. Prenez une faction du jeu comme modèle et choisissez ses secteurs d’origine.",
     "f.clash.title": "Des mods qui se gênent",
     "f.clash.text": "Deux mods placent un cluster au même endroit ? X4Kit vous le dit, le marque sur la carte et en retire un par votre propre mod. Les autres restent intacts.",
     "f.view3d.title": "L’univers en 3D",
@@ -292,6 +294,17 @@
         "Sélection de vaisseaux par faction, type et taille",
         "Les ordres et leurs réglages",
         "La part de chaque vaisseau"
+      ]
+    },
+    "factions": {
+      "label": "Nouvelle faction",
+      "head": "Fondez votre propre faction",
+      "text": "Un nom, une couleur, un modèle et des secteurs : X4Kit écrit tout ce qu’il faut à une faction.",
+      "list": [
+        "Stations proposées par secteur, à déplacer, retirer ou compléter",
+        "Vaisseaux, usines et jobs d’après le modèle, autant que vous voulez",
+        "Relations, licences et sa propre logique",
+        "Supprimée, elle emporte tout avec elle"
       ]
     },
     "faces": {

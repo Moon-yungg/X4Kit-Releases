@@ -47,6 +47,8 @@
     "f.sky.text": "Niebo każdego klastra w 3D: przesuwaj, obracaj i skaluj planety, pierścienie i mgławice oraz ustaw kolor słońca. Dodaj planety z własnych obrazów lub modele 3D i nadaj wynik dowolnemu klastrowi.",
     "f.reports.title": "Raporty",
     "f.reports.text": "Jak twoje statki i broń wypadają na tle innych w swojej klasie, ile towary kosztują i przynoszą, frakcje i sektory w skrócie oraz co zmieniła aktualizacja gry – i czy dotyczy to twojego moda.",
+    "f.faction.title": "Nowe frakcje",
+    "f.faction.text": "Własna frakcja ze stacjami, statkami, zleceniami i relacjami za jednym razem. Weź jedną z gry jako szablon i wybierz jej sektory macierzyste.",
     "f.clash.title": "Mody, które sobie przeszkadzają",
     "f.clash.text": "Dwa mody umieszczają klaster w tym samym miejscu? X4Kit powie ci o tym, zaznaczy go na mapie i usunie jeden z nich przez twój własny mod. Pozostałe zostają nietknięte.",
     "f.view3d.title": "Wszechświat w 3D",
@@ -292,6 +294,17 @@
         "Wybór statków według frakcji, rodzaju i rozmiaru",
         "Rozkazy i ich ustawienia",
         "Udział każdego statku"
+      ]
+    },
+    "factions": {
+      "label": "Nowa frakcja",
+      "head": "Załóż własną frakcję",
+      "text": "Nazwa, kolor, szablon i sektory macierzyste: X4Kit zapisuje wszystko, czego potrzebuje frakcja.",
+      "list": [
+        "Proponowane stacje w sektorach: przenieś, pomiń lub dodaj",
+        "Statki, fabryki i zlecenia według szablonu, ile chcesz",
+        "Relacje, licencje i własna logika",
+        "Usunięta zabiera wszystko ze sobą"
       ]
     },
     "faces": {

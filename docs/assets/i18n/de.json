@@ -47,6 +47,8 @@
     "f.sky.text": "Der Himmel jedes Clusters in 3D: Planeten, Ringe und Nebel verschieben, drehen und vergrößern, dazu die Farbe der Sonne. Füge Planeten aus eigenen Bildern oder 3D-Modelle hinzu und gib das Ergebnis jedem Cluster, den du willst.",
     "f.reports.title": "Auswertungen",
     "f.reports.text": "Wie deine Schiffe und Waffen neben anderen ihrer Klasse stehen, was Waren kosten und einbringen, Fraktionen und Sektoren im Überblick, und was ein Spiel-Update geändert hat – und ob es deine Mod betrifft.",
+    "f.faction.title": "Neue Fraktionen",
+    "f.faction.text": "Eine eigene Fraktion mit Stationen, Schiffen, Jobs und Beziehungen in einem Rutsch. Nimm eine des Spiels als Vorlage und wähl ihre Heimatsektoren.",
     "f.clash.title": "Mods, die sich in die Quere kommen",
     "f.clash.text": "Zwei Mods setzen einen Cluster an denselben Platz? X4Kit sagt es dir, markiert ihn auf der Karte und nimmt über deine eigene Mod einen davon heraus. Die anderen bleiben unberührt.",
     "f.view3d.title": "Das Universum in 3D",
@@ -292,6 +294,17 @@
         "Schiffsauswahl nach Fraktion, Art und Größe",
         "Befehle und ihre Einstellungen",
         "Der Anteil jedes Schiffs"
+      ]
+    },
+    "factions": {
+      "label": "Neue Fraktion",
+      "head": "Gründe deine eigene Fraktion",
+      "text": "Name, Farbe, Vorlage und Heimatsektoren: X4Kit schreibt alles, was eine Fraktion braucht.",
+      "list": [
+        "Stationen je Sektor als Vorschlag: umlegen, weglassen oder ergänzen",
+        "Schiffe, Fabriken und Jobs nach der Vorlage, so viele du willst",
+        "Beziehungen, Lizenzen und eine eigene Logik",
+        "Gelöscht nimmt sie alles wieder mit"
       ]
     },
     "faces": {

@@ -47,6 +47,8 @@
     "f.sky.text": "El cielo de cada cúmulo en 3D: mueve, gira y cambia el tamaño de planetas, anillos y nebulosas, y elige el color del sol. Añade planetas a partir de tus imágenes o modelos 3D y dale el resultado al cúmulo que quieras.",
     "f.reports.title": "Informes",
     "f.reports.text": "Cómo quedan tus naves y armas frente a otras de su clase, qué cuestan y qué rinden las mercancías, facciones y sectores de un vistazo, y qué cambió una actualización del juego – y si afecta a tu mod.",
+    "f.faction.title": "Nuevas facciones",
+    "f.faction.text": "Tu propia facción con estaciones, naves, trabajos y relaciones de una vez. Toma una del juego como plantilla y elige sus sectores natales.",
     "f.clash.title": "Mods que se estorban",
     "f.clash.text": "¿Dos mods ponen un cúmulo en el mismo lugar? X4Kit te lo dice, lo marca en el mapa y quita uno de ellos mediante tu propio mod. Los demás quedan intactos.",
     "f.view3d.title": "El universo en 3D",
@@ -292,6 +294,17 @@
         "Selección de naves por facción, clase y tamaño",
         "Órdenes y sus ajustes",
         "La proporción de cada nave"
+      ]
+    },
+    "factions": {
+      "label": "Nueva facción",
+      "head": "Funda tu propia facción",
+      "text": "Nombre, color, plantilla y sectores natales: X4Kit escribe todo lo que necesita una facción.",
+      "list": [
+        "Estaciones sugeridas por sector: muévelas, quítalas o añade más",
+        "Naves, fábricas y trabajos según la plantilla, tantos como quieras",
+        "Relaciones, licencias y una lógica propia",
+        "Al eliminarla, se lleva todo consigo"
       ]
     },
     "faces": {
